@@ -1,6 +1,7 @@
 [
   {
     "Vesti": {
+      "code": "vesti",
       "sr": "Vesti",
       "en": "News",
       "sr-Cyrl": "Вести",
@@ -15,6 +16,7 @@
       ],
       "fields": [
         {
+          "code": "naslov",
           "name": "naslov",
           "type": "text",
           "label": {
@@ -25,6 +27,7 @@
           "required": true
         },
         {
+          "code": "datum",
           "name": "datum",
           "type": "date",
           "label": {
@@ -36,8 +39,9 @@
           "property": "auto"
         },
         {
+          "code": "main_category",
           "name": "naziv",
-          "type": "categories",
+          "type": "options",
           "label": {
             "sr": "Kategorija vesti",
             "en": "News category",
@@ -50,9 +54,32 @@
             "Zdravlje",
             "Tehnologija"
           ],
+          "coded_options": [
+            {
+              "code": "kultura",
+              "translations": { "sr": "Kultura", "en": "Culture", "sr-Cyrl": "Култура" }
+            },
+            {
+              "code": "obrazovanje",
+              "translations": { "sr": "Obrazovanje", "en": "Education", "sr-Cyrl": "Образовање" }
+            },
+            {
+              "code": "inovacije",
+              "translations": { "sr": "Inovacije", "en": "Innovations", "sr-Cyrl": "Иновације" }
+            },
+            {
+              "code": "zdravlje",
+              "translations": { "sr": "Zdravlje", "en": "Health", "sr-Cyrl": "Здравље" }
+            },
+            {
+              "code": "tehnologija",
+              "translations": { "sr": "Tehnologija", "en": "Technology", "sr-Cyrl": "Технологија" }
+            }
+          ],
           "required": true
         },
         {
+          "code": "autor",
           "name": "autor",
           "type": "text",
           "label": {
@@ -62,6 +89,7 @@
           }
         },
         {
+          "code": "opis",
           "name": "opis",
           "type": "textarea",
           "label": {
@@ -71,6 +99,7 @@
           }
         },
         {
+          "code": "slika",
           "name": "slika",
           "type": "file",
           "label": {
@@ -80,6 +109,7 @@
           }
         },
         {
+          "code": "link",
           "name": "link",
           "type": "url",
           "label": {
@@ -91,6 +121,7 @@
       ]
     },
     "Repertoar": {
+      "code": "repertoar",
       "sr": "Repertoar",
       "en": "Library Program",
       "sr-Cyrl": "Репертоар",
@@ -98,6 +129,7 @@
       "categories": ["Knjige", "Časopisi", "Filmovi", "Muzika", "Događaji"],
       "fields": [
         {
+          "code": "naslov",
           "name": "naslov",
           "type": "text",
           "label": {
@@ -108,6 +140,7 @@
           "required": true
         },
         {
+          "code": "datum",
           "name": "datum",
           "type": "date",
           "label": {
@@ -119,17 +152,41 @@
           "property": "auto"
         },
         {
+          "code": "main_category",
           "name": "kategorija",
-          "type": "categories",
+          "type": "options",
           "label": {
             "sr": "Kategorija",
             "en": "Category",
             "sr-Cyrl": "Категорија"
           },
           "options": ["Knjige", "Časopisi", "Filmovi", "Muzika", "Događaji"],
+          "coded_options": [
+            {
+              "code": "knjige",
+              "translations": { "sr": "Knjige", "en": "Books", "sr-Cyrl": "Књиге" }
+            },
+            {
+              "code": "casopisi",
+              "translations": { "sr": "Časopisi", "en": "Magazines", "sr-Cyrl": "Часописи" }
+            },
+            {
+              "code": "filmovi",
+              "translations": { "sr": "Filmovi", "en": "Movies", "sr-Cyrl": "Филмови" }
+            },
+            {
+              "code": "muzika",
+              "translations": { "sr": "Muzika", "en": "Music", "sr-Cyrl": "Музика" }
+            },
+            {
+              "code": "dogadjaji",
+              "translations": { "sr": "Događaji", "en": "Events", "sr-Cyrl": "Догађаји" }
+            }
+          ],
           "required": true
         },
         {
+          "code": "autor",
           "name": "autor",
           "type": "text",
           "label": {
@@ -139,6 +196,7 @@
           }
         },
         {
+          "code": "opis",
           "name": "opis",
           "type": "textarea",
           "label": {
@@ -148,6 +206,7 @@
           }
         },
         {
+          "code": "slika",
           "name": "slika",
           "type": "file",
           "label": {
@@ -157,6 +216,7 @@
           }
         },
         {
+          "code": "link",
           "name": "link",
           "type": "url",
           "label": {
