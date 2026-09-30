@@ -48,32 +48,47 @@
             "sr-Cyrl": "Категорија вести"
           },
           "options": [
-            "Kultura",
-            "Obrazovanje",
-            "Inovacije",
-            "Zdravlje",
-            "Tehnologija"
+            "Obaveštenja",
+            "Književne večeri i promocije",
+            "Radionice i edukacije",
+            "Dečje aktivnosti",
+            "Izložbe i kulturni programi",
+            "Preporuke za čitanje",
+            "Projekti i saradnje",
+            "Najave događaja"
           ],
           "coded_options": [
             {
-              "code": "kultura",
-              "translations": { "sr": "Kultura", "en": "Culture", "sr-Cyrl": "Култура" }
+              "code": "obavestenja",
+              "translations": { "sr": "Obaveštenja", "en": "Announcements", "sr-Cyrl": "Обавештења" }
             },
             {
-              "code": "obrazovanje",
-              "translations": { "sr": "Obrazovanje", "en": "Education", "sr-Cyrl": "Образовање" }
+              "code": "knjizevne-veceri",
+              "translations": { "sr": "Književne večeri i promocije", "en": "Literature nights and promotions", "sr-Cyrl": "Књижевне вечери и промоције" }
             },
             {
-              "code": "inovacije",
-              "translations": { "sr": "Inovacije", "en": "Innovations", "sr-Cyrl": "Иновације" }
+              "code": "radionice-edukacije",
+              "translations": { "sr": "Radionice i edukacije", "en": "Workshops and education", "sr-Cyrl": "Радионице и едукације" }
             },
             {
-              "code": "zdravlje",
-              "translations": { "sr": "Zdravlje", "en": "Health", "sr-Cyrl": "Здравље" }
+              "code": "decje-aktivnosti",
+              "translations": { "sr": "Dečje aktivnosti", "en": "Child activities", "sr-Cyrl": "Дечје активности" }
             },
             {
-              "code": "tehnologija",
-              "translations": { "sr": "Tehnologija", "en": "Technology", "sr-Cyrl": "Технологија" }
+              "code": "izlozbe-kulturni-programi",
+              "translations": { "sr": "Izložbe i kulturni programi", "en": "Exhibitions and culture programs", "sr-Cyrl": "Изложбе и културни програми" }
+            },
+            {
+              "code": "preporuke-za-citanje",
+              "translations": { "sr": "Preporuke za čitanje", "en": "Literature recommendations", "sr-Cyrl": "Препоруке за читање" }
+            },
+            {
+              "code": "projekti-saradnje",
+              "translations": { "sr": "Projekti i saradnje", "en": "Projects and collaborations", "sr-Cyrl": "Пројекти и сарадње" }
+            },
+            {
+              "code": "najave-dogadjaja",
+              "translations": { "sr": "Najave događaja", "en": "Event announcements", "sr-Cyrl": "Најаве догађаја" }
             }
           ],
           "required": true
