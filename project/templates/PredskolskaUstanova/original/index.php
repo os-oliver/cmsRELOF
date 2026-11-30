@@ -1043,8 +1043,7 @@
                         <img
                             id="g-image"
                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                            src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=600&q=80"
-                            alt="Objekat">
+                            src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=600&q=80" alter="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=600&q=80">
                         <div class="absolute inset-0 bg-gradient-to-t from-primary_text/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                     </a>
                     <div class="p-5 w-3/4">
@@ -1063,7 +1062,7 @@
                         <img
                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                             src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=600&q=80"
-                            alt="Objekat">
+                            >
                         <div class="absolute inset-0 bg-gradient-to-t from-primary_text/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                     </a>
                     <div class="p-5 w-3/4">
@@ -1082,7 +1081,7 @@
                         <img
                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                             src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=600&q=80"
-                            alt="Objekat">
+                            >
                         <div class="absolute inset-0 bg-gradient-to-t from-primary_text/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                     </a>
                     <div class="p-5 w-3/4">
@@ -1101,7 +1100,7 @@
                         <img
                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                             src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=600&q=80"
-                            alt="Objekat">
+                            >
                         <div class="absolute inset-0 bg-gradient-to-t from-primary_text/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                     </a>
                     <div class="p-5 w-3/4">
