@@ -756,7 +756,7 @@ class PageExporter
             case 'posebne':
                 return new PosebneUslugePageBuilder('PosebneUsluge', $this->data);
             case 'organi-upravljanja':
-                return new OrganizacijaPageBuilder('OrganiUpravljanja');
+                return new OrganizacijaPageBuilder('OrganiUpravljanja', $this->data);
             case 'publikacije':
                 return new PublikacijePageBuilder('Publikacije');
             case 'koncerti':
@@ -836,7 +836,7 @@ class PageExporter
             return 'ansambl';
         } elseif (strpos($name, 'organizaciona-struktura') !== false) {
             return 'organizaciona-struktura';
-        } elseif (strpos($name, 'rukovodstvo') !== false) {
+        } elseif (strpos($name, 'organi-upravljanja') !== false) {
             return 'organi-upravljanja';
         } elseif (strpos($name, 'misija-i-vizija') !== false) {
             return 'misija-i-vizija';
@@ -876,8 +876,6 @@ class PageExporter
             return 'savetovaliste';
         } elseif (strpos($name, 'zaposleni') !== false) {
             return 'zaposleni';
-        } elseif (strpos($name, 'organi-upravljanja') !== false) {
-            return 'organi-upravljanja';
         } elseif (strpos($name, 'publikacije') !== false) {
             return 'publikacije';
         }elseif (strpos($name, 'koncerti') !== false) {
