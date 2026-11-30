@@ -7,44 +7,44 @@ use App\Controllers\LanguageMapperController;
 
 class JelovnikPageBuilder extends BasePageBuilder
 {
-  protected string $slug;
-  private LanguageMapperController $translator;
+    protected string $slug;
+    private LanguageMapperController $translator;
 
-  // Configurable variables
-  private int $itemsPerPage = 15;
-  private int $descriptionMaxLength = 160;
-  private int $paginationRange = 2;
+    // Configurable variables
+    private int $itemsPerPage = 15;
+    private int $descriptionMaxLength = 160;
+    private int $paginationRange = 2;
 
-  private array $texts = [];
+    private array $texts = [];
 
-  public function __construct(string $slug)
-  {
-    $this->slug = $slug;
-    $this->translator = new LanguageMapperController();
-    $this->initializeTexts();
-  }
-
-  private function initializeTexts(): void
-  {
-    if (session_status() === PHP_SESSION_NONE) {
-      session_start();
+    public function __construct(string $slug)
+    {
+        $this->slug = $slug;
+        $this->translator = new LanguageMapperController();
+        $this->initializeTexts();
     }
-    $locale = $_SESSION['locale'] ?? 'sr-Cyrl';
 
-    $latinTexts = [
-      'download_menu' => 'Preuzmi jelovnik',
-      'no_items_found' => 'Nema pronađenih jelovnika',
-      'event_details' => 'Detaljnije',
-    ];
+    private function initializeTexts(): void
+    {
+        if (session_status() === PHP_SESSION_NONE) {
+            session_start();
+        }
+        $locale = $_SESSION['locale'] ?? 'sr-Cyrl';
 
-    if ($locale === 'sr-Cyrl') {
-      $this->texts = $this->translator->latin_to_cyrillic_array($latinTexts);
-    } else {
-      $this->texts = $latinTexts;
+        $latinTexts = [
+            'download_menu' => 'Preuzmi jelovnik',
+            'no_items_found' => 'Nema pronađenih jelovnika',
+            'event_details' => 'Detaljnije',
+        ];
+
+        if ($locale === 'sr-Cyrl') {
+            $this->texts = $this->translator->latin_to_cyrillic_array($latinTexts);
+        } else {
+            $this->texts = $latinTexts;
+        }
     }
-  }
 
-  protected string $css = <<<CSS
+    protected string $css = <<<CSS
 main {
     padding-top: 50px;
 }
@@ -61,7 +61,7 @@ main {
 }
 CSS;
 
-  protected string $cardTemplate = <<<'HTML'
+    protected string $cardTemplate = <<<'HTML'
     $cardTemplate = <<<'PHP'
 <div class="glass-card rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300">
     <h3 class="text-xl font-heading text-primary_text mb-3">{{naslov}}</h3>
@@ -76,7 +76,7 @@ CSS;
 PHP;
 HTML;
 
-  protected string $cardRender = <<<'HTML'
+    protected string $cardRender = <<<'HTML'
 function cardRender(array $item, string $locale, array $texts = [], int $descMaxLength = 160, string $cardTemplate = ''): string
 {
     $item = HashMapTransformer::remapToOldItemStructure($item, $locale);
@@ -96,7 +96,7 @@ function cardRender(array $item, string $locale, array $texts = [], int $descMax
 }
 HTML;
 
-  protected string $pagination = <<<'PHP'
+    protected string $pagination = <<<'PHP'
 function renderPagination(int $currentPage, int $totalPages, int $range = 2): string
 {
     if ($totalPages <= 1) return '';
@@ -123,7 +123,7 @@ function renderPagination(int $currentPage, int $totalPages, int $range = 2): st
 }
 PHP;
 
-  protected string $html = <<<'HTML'
+    protected string $html = <<<'HTML'
 <main class="bg-gradient-to-br from-gray-50 to-gray-100 min-h-screen">
     <section class="container mx-auto px-4 py-12">
         <div class="mb-8 font-body text-secondary_text text-center">
@@ -131,27 +131,32 @@ PHP;
             <p class="font-heading2">Pregled dostupnih jelovnika.</p>
         </div>
 
-        <section class="glass-card max-w-4xl mx-auto rounded-2xl p-6 mb-8 font-body text-secondary_text">
-            <h2 class="text-2xl font-heading text-primary_text mb-4">Ciljevi i zadaci ishrane</h2>
-            <p class="leading-relaxed mb-4">
-                Pravilna ishrana je faktor koji uslovljava fizički i psihički razvoj dece, a sa tim i zdravlje dece, pa će zbog toga planiranje ishrane, odnos namirnica, biti pravilno raspoređeno, tako da se obezbede svi potrebni nutritivni elementi.
+        <section class="glass-card max-w-4xl mx-auto rounded-2xl p-6 md:p-8 mb-8 font-body text-secondary_text">
+            <p class="mb-4 leading-relaxed">
+                Pravilna i balansirana ishrana predstavlja ključni faktor koji direktno utiče na celokupan razvoj dece
+                (fizički, mentalni i kognitivni razvoj), a samim tim i dugoročno na očuvanje zdravlja i prevenciju bolesti.
+                Kroz sistemsko planiranje ishrane u ustanovi, primarni zadatak jeste obezbeđivanje optimalnog odnosa i
+                zastupljenosti svih grupa namirnica. Prilikom planiranja obroka, posebna pažnja se posvećuje poštovanju
+                energetskih potreba dece u skladu sa njihovim uzrastom i vremenom boravka u ustanovi, uz kontinuirano
+                obezbeđivanje svih za to potrebnih nutritivnih elemenata koji doprinose stabilnom izvoru energije za sve
+                svakodnevne aktivnosti. Na taj način se efikasno zadovoljavaju nutritivne potrebe neophodne za pravilan rast,
+                razvoj i jačanje odbrambenih kapaciteta dečjeg organizma.
             </p>
-            <p class="leading-relaxed mb-4">
-                Deca u poludnevnom boravku obuhvaćena su ishranom jednom dnevno. U celodnevnom boravku obezbeđuju se tri obroka: doručak 8:00 – 8:30, užina 11:00 – 11:30, ručak 13:00 – 13:45.
+
+            <p class="mb-3 leading-relaxed">
+                Deca u poludnevnom boravku obuhvaćena su ishranom jednom dnevno (užina). U objektima sa celodnevnim boravkom
+                obezbeđuju se tri redovna obroka prema sledećem rasporedu:
             </p>
-            <p class="leading-relaxed mb-2">
-                U ishrani se vodi računa da se ispoštuju energetske potrebe. Pri tome se posebna pažnja pridaje:
-            </p>
-            <ul class="list-disc list-inside space-y-1">
-                <li>Izboru jela i izradi jelovnika</li>
-                <li>Kvalitetu namirnica</li>
-                <li>Ispravnosti namirnica</li>
-                <li>Načinu u obradi namirnica</li>
-                <li>Ličnoj higijeni osoblja koje obrađuju namirnice</li>
-                <li>Higijeni prostorija u kojima se pripremaju obroci</li>
-                <li>Pravilnoj podeli i serviranju obroka</li>
-                <li>Nastojanju vaspitnog osoblja da dete konzumira hranu</li>
+
+            <ul class="list-disc pl-6 space-y-2 mb-4">
+                <li><strong>doručak</strong> &nbsp;od 8.00 do 8.30 časova,</li>
+                <li><strong>prepodnevna užina</strong> &nbsp;od 11.00 do 11.30 časova,</li>
+                <li><strong>ručak</strong> &nbsp;od 13.00 do 13.45 časova.</li>
             </ul>
+
+            <p class="leading-relaxed">
+                Za decu čiji je boravak u ustanovi do 16.30 časova, obezbeđena je i dodatna popodnevna užina.
+            </p>
         </section>
 
         <div class="menu-grid">
@@ -177,9 +182,9 @@ PHP;
 </main>
 HTML;
 
-  public function buildPage(): string
-  {
-    $additionalPHP = <<<'PHP'
+    public function buildPage(): string
+    {
+        $additionalPHP = <<<'PHP'
         use App\Models\Content;
         use App\Controllers\LanguageMapperController;
 
@@ -213,26 +218,26 @@ HTML;
             : $latinTexts;
     PHP;
 
-    $additionalPHP .= "\n" . $this->cardTemplate;
-    $additionalPHP .= "\n" . $this->cardRender;
-    $additionalPHP .= "\n" . $this->pagination;
+        $additionalPHP .= "\n" . $this->cardTemplate;
+        $additionalPHP .= "\n" . $this->cardRender;
+        $additionalPHP .= "\n" . $this->pagination;
 
-    $additionalPHP = str_replace('__SLUG__', addslashes($this->slug), $additionalPHP);
-    $additionalPHP = str_replace('__ITEMS_PER_PAGE__', $this->itemsPerPage, $additionalPHP);
-    $additionalPHP = str_replace('__DESC_MAX_LENGTH__', $this->descriptionMaxLength, $additionalPHP);
-    $additionalPHP = str_replace('__PAGINATION_RANGE__', $this->paginationRange, $additionalPHP);
+        $additionalPHP = str_replace('__SLUG__', addslashes($this->slug), $additionalPHP);
+        $additionalPHP = str_replace('__ITEMS_PER_PAGE__', $this->itemsPerPage, $additionalPHP);
+        $additionalPHP = str_replace('__DESC_MAX_LENGTH__', $this->descriptionMaxLength, $additionalPHP);
+        $additionalPHP = str_replace('__PAGINATION_RANGE__', $this->paginationRange, $additionalPHP);
 
-    $content = $this->getHeader($this->css, $additionalPHP);
-    $content .= $this->getCommonIncludes();
-    $content .= $this->getPerPageDropdown();
-    $content .= $this->html;
-    $content .= $this->getFooter();
+        $content = $this->getHeader($this->css, $additionalPHP);
+        $content .= $this->getCommonIncludes();
+        $content .= $this->getPerPageDropdown();
+        $content .= $this->html;
+        $content .= $this->getFooter();
 
-    return $content;
-  }
+        return $content;
+    }
 
-  public function render(): void
-  {
-    echo $this->buildPage();
-  }
+    public function render(): void
+    {
+        echo $this->buildPage();
+    }
 }
