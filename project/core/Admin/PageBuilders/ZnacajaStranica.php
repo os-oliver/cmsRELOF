@@ -4,13 +4,15 @@ namespace App\Admin\PageBuilders;
 
 class ZnacajaStranica extends BasePageBuilder
 {
-    protected string $css = <<<'CSS'
+  protected string $css = <<<'CSS'
         :root{
         --bg:#F7F2EA; --text:#5D4E4E; --text-strong:#1F1A1A;
         --accent:#8B1E3F; --accent-2:#2D3047; --accent-2-80:#2D3047CC;
         --card:#8B1E3F1A; --border:#e6e0d8; --white:#fff;
         }
-        html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+        html,body{margin:0;padding:0;min-height:100vh;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+        body{display:flex;flex-direction:column}
+        body>main.bg-background{flex:1 0 auto}
         a{color:var(--accent-2);text-decoration:none}
         a:hover{text-decoration:underline}
         .container{max-width:1150px;margin:0 auto;padding:0 16px}
@@ -46,7 +48,7 @@ class ZnacajaStranica extends BasePageBuilder
         .sticky{position:sticky;top:90px}
         .row{display:flex;gap:10px;align-items:center}
         .email-box{display:flex;justify-content:space-between;gap:10px;align-items:center;background:#fff;border:1px solid var(--border);padding:8px 10px;border-radius:10px}
-        footer{border-top:1px solid var(--border);margin-top:40px;padding:20px 0;color:#7a6f6f}
+        footer{border-top:1px solid var(--border);margin-top:0;padding:20px 0;color:#7a6f6f}
         /* Mobile menu (simple) */
         .mobile-toggle{display:none}
         @media (max-width: 820px){
@@ -57,8 +59,8 @@ class ZnacajaStranica extends BasePageBuilder
 
         CSS;
 
-    protected string $html = <<<'HTML'
-<main class="bg-background min-h-screen pt-24 flex-grow font-body text-secondary_text">
+  protected string $html = <<<'HTML'
+<main class="bg-background flex-1 pt-24 font-body text-secondary_text">
   <div class="container mx-auto px-4">
 
     <div class="grid md:grid-cols-2 gap-6 lg:gap-10">
@@ -82,8 +84,8 @@ class ZnacajaStranica extends BasePageBuilder
               koje informacije ili dokumente tražite, kao i period na koji se zahtev odnosi.</li>
             <li><strong>Pošaljite popunjen zahtev</strong>&nbsp;na adresu elektronske pošte:&nbsp;
               <a data-translate="off" class="text-accent hover:text-accent_hover underline-offset-2 hover:underline"
-                 href="mailto:mail@example.rs?subject=Zahtev%20za%20pristup%20informacijama%20od%20javnog%20zna%C4%8Daja">
-                 mail@example.rs
+                 href="mailto:aleksandar.stojanovic@decjaradost.cuprija.edu.rs?subject=Zahtev%20za%20pristup%20informacijama%20od%20javnog%20zna%C4%8Daja">
+                 aleksandar.stojanovic@decjaradost.cuprija.edu.rs
               </a>. Možete poslati i poštom ili lično, u pisarnici.</li>
             <li><strong>Odgovor</strong>: nakon obrade, dobićete e-poruku sa adresom ili linkom,
               sa koje možete preuzeti tražene informacije, ili obrazloženje ako zahtev nije moguće u celosti uvažiti.</li>
@@ -102,7 +104,10 @@ class ZnacajaStranica extends BasePageBuilder
         <section class="mt-4">
           <h2 class="font-heading2 text-2xl md:text-3xl text-primary_text mb-2">Ovlašćena lica / Kontakt</h2>
           <div class="bg-surface border border-secondary/20 rounded-2xl p-6">
-            <p><strong>Lice ovlašćeno za zaštitu podataka o ličnosti</strong><br>Ime Prezime — 021/123-123 i 021/123-123 — <a class="text-accent hover:text-accent_hover" data-translate="off" href="mailto:mail@example.rs">mail@example.rs</a></p>
+            <p><strong>Lice ovlašćeno za zaštitu podataka o ličnosti</strong><br>Olivera Paunović — direktor <a class="text-accent hover:text-accent_hover" data-translate="off" href="mailto:direktor@decjaradost.cuprija.edu.rs">direktor@decjaradost.cuprija.edu.rs</a></p>
+          </div>
+          <div class="bg-surface border border-secondary/20 rounded-2xl p-6">
+            <p>Aleksandar Stojanović  — sekretar <a class="text-accent hover:text-accent_hover" data-translate="off" href="mailto:aleksandar.stojanovic@decjaradost.cuprija.edu.rs">aleksandar.stojanovic@decjaradost.cuprija.edu.rs</a></p>
           </div>
         </section>
       </article>
@@ -126,15 +131,15 @@ class ZnacajaStranica extends BasePageBuilder
 
             <div class="mt-3">
               <div class="flex items-center justify-between gap-2 bg-white border border-secondary/30 rounded-xl px-3 py-2">
-                <span class="truncate text-primary_text" data-translate="off">mail@example.rs</span>
+                <span class="truncate text-primary_text" data-translate="off">aleksandar.stojanovic@decjaradost.cuprija.edu.rs</span>
                 <button class="inline-flex items-center gap-2 rounded-full px-3 py-2 bg-secondary hover:bg-secondary_hover text-white font-semibold"
-                        onclick="navigator.clipboard.writeText('mail@example.rs')">
+                        onclick="navigator.clipboard.writeText('aleksandar.stojanovic@decjaradost.cuprija.edu.rs')">
                   Kopiraj
                 </button>
               </div>
               <p class="mt-2">
                 <a class="inline-flex items-center gap-2 rounded-full px-4 py-2 bg-secondary hover:bg-secondary_hover text-white font-semibold"
-                   href="mailto:mail@example.rs?subject=Zahtev%20za%20pristup%20informacijama%20od%20javnog%20zna%C4%8Daja">
+                   href="mailto:aleksandar.stojanovic@decjaradost.cuprija.edu.rs?subject=Zahtev%20za%20pristup%20informacijama%20od%20javnog%20zna%C4%8Daja">
                   Otvori e-poštu
                 </a>
               </p>
@@ -151,12 +156,12 @@ class ZnacajaStranica extends BasePageBuilder
 </main>
 HTML;
 
-    public function buildPage(): string
-    {
-        $content = $this->getHeader($this->css);
-        $content .= $this->getCommonIncludes();
-        $content .= $this->html;
-        $content .= $this->getFooter();
-        return $content;
-    }
+  public function buildPage(): string
+  {
+    $content = $this->getHeader($this->css);
+    $content .= $this->getCommonIncludes();
+    $content .= $this->html;
+    $content .= $this->getFooter();
+    return $content;
+  }
 }
