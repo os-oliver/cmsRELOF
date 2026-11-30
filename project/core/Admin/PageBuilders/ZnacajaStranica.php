@@ -104,10 +104,10 @@ class ZnacajaStranica extends BasePageBuilder
         <section class="mt-4">
           <h2 class="font-heading2 text-2xl md:text-3xl text-primary_text mb-2">Ovlašćena lica / Kontakt</h2>
           <div class="bg-surface border border-secondary/20 rounded-2xl p-6">
-            <p><strong>Lice ovlašćeno za zaštitu podataka o ličnosti</strong><br>Olivera Paunović — direktor <a class="text-accent hover:text-accent_hover" data-translate="off" href="mailto:direktor@decjaradost.cuprija.edu.rs">direktor@decjaradost.cuprija.edu.rs</a></p>
+            <p><strong>Lice ovlašćeno za zaštitu podataka o ličnosti</strong><br>Olivera Paunović — direktor —&nbsp;<a class="text-accent hover:text-accent_hover" data-translate="off" href="mailto:direktor@decjaradost.cuprija.edu.rs">direktor@decjaradost.cuprija.edu.rs</a></p>
           </div>
           <div class="bg-surface border border-secondary/20 rounded-2xl p-6">
-            <p>Aleksandar Stojanović  — sekretar <a class="text-accent hover:text-accent_hover" data-translate="off" href="mailto:aleksandar.stojanovic@decjaradost.cuprija.edu.rs">aleksandar.stojanovic@decjaradost.cuprija.edu.rs</a></p>
+            <p>Aleksandar Stojanović  — sekretar —&nbsp;<a class="text-accent hover:text-accent_hover" data-translate="off" href="mailto:aleksandar.stojanovic@decjaradost.cuprija.edu.rs">aleksandar.stojanovic@decjaradost.cuprija.edu.rs</a></p>
           </div>
         </section>
       </article>
