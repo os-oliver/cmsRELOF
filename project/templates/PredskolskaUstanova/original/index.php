@@ -734,10 +734,10 @@
                     class="h-12 sm:h-14 md:h-16 w-auto block" />
             </a>
             <!-- Desktop Navigation -->
-            <nav id="navBarID" class="hidden lg:flex space-x-4 xl:space-x-8 font-heading2 text-secondary_text hover:text-primary_text">
+            <nav id="navBarID" class="hidden lg:flex space-x-4 xl:space-x-8 font-heading2 text-secondary_text">
                 <div class="dropdown relative group transition-colors">
                     <button
-                        class="nav-link transition-colors flex items-center whitespace-nowrap">
+                        class="nav-link transition-colors flex items-center whitespace-nowrap group-hover:text-primary_text">
                         <i class="fas fa-info-circle mr-2 text-primary"></i>
                         <span class="hidden xl:inline">O nama</span>
                         <i class="fas fa-chevron-down ml-1 text-xs"></i>
@@ -776,7 +776,7 @@
                 </div>
                 <div class="dropdown relative group transition-colors">
                     <button
-                        class="nav-link transition-colors flex items-center whitespace-nowrap">
+                        class="nav-link transition-colors flex items-center whitespace-nowrap group-hover:text-primary_text">
                         <i class="fas fa-users mr-2 text-primary"></i>
                         <span class="hidden xl:inline">Za roditelje</span>
                         <i class="fas fa-chevron-down ml-1 text-xs"></i>
@@ -802,29 +802,29 @@
                     </div>
                 </div>
                 <a href="#"
-                    class="nav-link transition-colors flex items-center whitespace-nowrap">
+                    class="nav-link transition-colors flex items-center whitespace-nowrap hover:text-primary_text">
                     <i
                         class="fas fa-calendar-alt mr-2 text-primary"></i>
                     <span class="hidden xl:inline">Vesti</span>
                 </a>
                 <a href="#"
-                    class="nav-link transition-colors flex items-center whitespace-nowrap">
+                    class="nav-link transition-colors flex items-center whitespace-nowrap hover:text-primary_text">
                     <i
                         class="fas fa-calendar-alt mr-2 text-primary"></i>
                     <span class="hidden xl:inline">Manifestacije</span>
                 </a>
                 <a href="#"
-                    class="nav-link transition-colors flex items-center whitespace-nowrap">
+                    class="nav-link transition-colors flex items-center whitespace-nowrap hover:text-primary_text">
                     <i class="fas fa-images mr-2 text-primary"></i>
                     <span class="hidden xl:inline">Galerija</span>
                 </a>
                 <a href="#"
-                    class="nav-link transition-colors group flex items-center whitespace-nowrap">
+                    class="nav-link transition-colors group flex items-center whitespace-nowrap hover:text-primary_text">
                     <i class="fas fa-folder-open mr-2 text-primary"></i>
                     <span class="hidden xl:inline">Dokumenti</span>
                 </a>
                 <a href="#"
-                    class="nav-link transition-colors flex items-center whitespace-nowrap">
+                    class="nav-link transition-colors flex items-center whitespace-nowrap hover:text-primary_text">
                     <i class="fas fa-address-book mr-2 text-primary"></i>
                     <span class="hidden xl:inline">Kontakt</span>
                 </a>
