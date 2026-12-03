@@ -32,7 +32,7 @@
             border: 1px solid #cbd5e1;
         }
 
-        .mobile-dropdown > div:last-child {
+        .mobile-dropdown>div:last-child {
             max-height: 0;
             overflow: hidden;
             transition: max-height 0.4s ease;
@@ -40,7 +40,7 @@
             margin-top: 0.5rem;
         }
 
-        .mobile-dropdown.active > div:last-child {
+        .mobile-dropdown.active>div:last-child {
             max-height: 500px;
         }
 
@@ -359,62 +359,58 @@
                 </div>
                 <nav id="navBarIDm" class="space-y-4">
                     <a data-page="Pocetna" href="#"
-                        class="flex items-center py-3 px-4 text-slate hover:text-red-600 hover:bg-slate-50 rounded-lg transition-all">
-                        <i class="fas fa-home mr-3 text-red-600"></i>Početna
+                        class="flex items-center py-3 px-4 hover:text-primary hover:bg-slate-50 rounded-lg transition-all">
+                        <i class="fas fa-home mr-3 text-primary"></i>Početna
                     </a>
-                    
+
                     <!-- O nama dropdown -->
                     <div class="mobile-dropdown">
                         <button
-                            class="flex items-center justify-between w-full py-3 px-4 text-slate hover:text-red-600 hover:bg-slate-50 rounded-lg transition-all">
+                            class="flex items-center justify-between w-full py-3 px-4 text-slate hover:text-primary hover:bg-slate-50 rounded-lg transition-all">
                             <div class="flex items-center">
-                                <i class="fas fa-info-circle mr-3 text-blue-600"></i>O nama
+                                <i class="fas fa-info-circle mr-3 text-primary hover:text-primary"></i>O nama
                             </div>
                             <i class="fas fa-chevron-down text-sm transition-transform duration-200 mobile-dropdown-chevron"></i>
                         </button>
                         <div>
-                            <a data-page="Cilj" href="#"
-                                class="flex items-center py-2 px-4 text-sm text-slate hover:text-red-600 transition-colors">
-                                <i class="fas fa-bullseye mr-2 text-green-600"></i>Cilj
-                            </a>
                             <a data-page="Sluzbe" href="#"
-                                class="flex items-center py-2 px-4 text-sm text-slate hover:text-red-600 transition-colors">
-                                <i class="fas fa-user-md mr-2 text-orange-600"></i>Službe
+                                class="flex items-center py-2 px-4 text-sm text-slate hover:text-primary transition-colors">
+                                <i class="fas fa-user-md mr-2 text-primary"></i>Službe
                             </a>
                             <a data-page="OrganiUpravljanja" href="#"
-                                class="flex items-center py-2 px-4 text-sm text-slate hover:text-red-600 transition-colors">
-                                <i class="fas fa-users-cog mr-2 text-blue-600"></i>Organi upravljanja
+                                class="flex items-center py-2 px-4 text-sm text-slate hover:text-primary transition-colors">
+                                <i class="fas fa-users-cog mr-2 text-primary"></i>Organi upravljanja
                             </a>
                             <a data-page="OrganizacionaStruktura" href="#"
-                                class="flex items-center py-2 px-4 text-sm text-slate hover:text-red-600 transition-colors">
-                                <i class="fas fa-sitemap mr-2 text-orange-600"></i>Organizaciona struktura
+                                class="flex items-center py-2 px-4 text-sm text-slate hover:text-primary transition-colors">
+                                <i class="fas fa-sitemap mr-2 text-primary"></i>Organizaciona struktura
                             </a>
                             <a data-page="Misija" href="#"
-                                class="flex items-center py-2 px-4 text-sm text-slate hover:text-red-600 transition-colors">
-                                <i class="fas fa-compass mr-2 text-blue-600"></i>Misija
+                                class="flex items-center py-2 px-4 text-sm text-slate hover:text-primary transition-colors">
+                                <i class="fas fa-compass mr-2 text-primary"></i>Misija
                             </a>
                             <a data-page="Istorijat" href="#"
-                                class="flex items-center py-2 px-4 text-sm text-slate hover:text-red-600 transition-colors">
-                                <i class="fas fa-history mr-2 text-brown"></i>Istorijat
+                                class="flex items-center py-2 px-4 text-sm text-slate hover:text-primary transition-colors">
+                                <i class="fas fa-history mr-2 text-primary"></i>Istorijat
                             </a>
                             <a data-page="Galerija" href="#"
-                                class="flex items-center py-2 px-4 text-sm text-slate hover:text-red-600 transition-colors">
-                                <i class="fas fa-images mr-2 text-velvet"></i>Galerija
+                                class="flex items-center py-2 px-4 text-sm text-slate hover:text-primary transition-colors">
+                                <i class="fas fa-images mr-2 text-primary"></i>Galerija
                             </a>
                             <a data-page="Pitanja" href="#"
-                                class="flex items-center py-2 px-4 text-sm text-slate hover:text-red-600 transition-colors">
-                                <i class="fas fa-circle-question mr-2 text-pink-600"></i>Pitanja
+                                class="flex items-center py-2 px-4 text-sm text-slate hover:text-primary transition-colors">
+                                <i class="fas fa-circle-question mr-2 text-primary"></i>Pitanja
                             </a>
                             <a data-page="Informacije" href="#"
-                                class="flex items-center py-2 px-4 text-sm text-slate hover:text-red-600 transition-colors">
-                                <i class="fas fa-bullhorn mr-2 text-red-600"></i>Informacije
+                                class="flex items-center py-2 px-4 text-sm text-slate hover:text-primary transition-colors">
+                                <i class="fas fa-bullhorn mr-2 text-primary"></i>Informacije
                             </a>
                         </div>
                     </div>
 
                     <a data-page="Vesti" href="#"
                         class="flex items-center py-3 px-4 text-slate hover:text-primary hover:bg-background rounded-lg transition-all">
-                        <i class="fas fa-newspaper mr-3 text-accent_indigo"></i>Vesti
+                        <i class="fas fa-newspaper mr-3 text-primary"></i>Vesti
                     </a>
 
                     <!-- Prava i usluge dropdown -->
@@ -422,55 +418,35 @@
                         <button
                             class="flex items-center justify-between w-full py-3 px-4 text-slate hover:text-primary hover:bg-background rounded-lg transition-all">
                             <div class="flex items-center">
-                                <i class="fas fa-hands-helping mr-3 text-success"></i>Prava i usluge
+                                <i class="fas fa-hands-helping mr-3 text-primary"></i>Prava i usluge
                             </div>
                             <i class="fas fa-chevron-down text-sm transition-transform duration-200 mobile-dropdown-chevron"></i>
                         </button>
                         <div>
                             <a data-page="Prava" href="#"
                                 class="flex items-center py-2 px-4 text-sm text-slate hover:text-primary transition-colors">
-                                <i class="fas fa-clipboard-list mr-2 text-info"></i>Prava
+                                <i class="fas fa-balance-scale mr-2 text-primary"></i>Prava
                             </a>
                             <a data-page="Usluge" href="#"
                                 class="flex items-center py-2 px-4 text-sm text-slate hover:text-primary transition-colors">
-                                <i class="fas fa-concierge-bell mr-2 text-success"></i>Usluge
-                            </a>
-                            <a data-page="ProgramiObuke" href="#"
-                                class="flex items-center py-2 px-4 text-sm text-slate hover:text-primary transition-colors">
-                                <i class="fas fa-graduation-cap mr-2 text-accent_orange"></i>Programi obuke
+                                <i class="fas fa-concierge-bell mr-2 text-primary"></i>Usluge
                             </a>
                         </div>
                     </div>
 
                     <a data-page="Dokumenti" href="#"
                         class="flex items-center py-3 px-4 text-slate hover:text-primary hover:bg-background rounded-lg transition-all">
-                        <i class="fas fa-folder-open mr-3 text-warning"></i>Dokumenti
+                        <i class="fas fa-folder-open mr-3 text-primary"></i>Dokumenti
                     </a>
 
-                    <!-- Za korisnike dropdown -->
-                    <div class="mobile-dropdown">
-                        <button
-                            class="flex items-center justify-between w-full py-3 px-4 text-slate hover:text-primary hover:bg-background rounded-lg transition-all">
-                            <div class="flex items-center">
-                                <i class="fas fa-user-friends mr-3 text-accent_purple"></i>Za korisnike
-                            </div>
-                            <i class="fas fa-chevron-down text-sm transition-transform duration-200 mobile-dropdown-chevron"></i>
-                        </button>
-                        <div>
-                            <a data-page="NasiKorisnici" static="true" href="#"
-                                class="flex items-center py-2 px-4 text-sm text-slate hover:text-primary transition-colors">
-                                <i class="fas fa-users mr-2 text-info"></i>Naši korisnici
-                            </a>
-                            <a data-page="Obrasci" href="#"
-                                class="flex items-center py-2 px-4 text-sm text-slate hover:text-primary transition-colors">
-                                <i class="fas fa-file-signature mr-2 text-success"></i>Obrasci za podnošenje zahteva
-                            </a>
-                        </div>
-                    </div>
+                    <a data-page="Obrasci" href="#"
+                        class="flex items-center py-3 px-4 text-slate hover:text-primary hover:bg-background rounded-lg transition-all">
+                        <i class="fas fa-file-signature mr-2 text-primary"></i>Obrasci
+                    </a>
 
                     <a data-page="Kontakt" href="#"
                         class="flex items-center py-3 px-4 text-slate hover:text-primary hover:bg-background rounded-lg transition-all">
-                        <i class="fas fa-address-book mr-3 text-accent_teal"></i>Kontakt
+                        <i class="fas fa-address-book mr-3 text-primary"></i>Kontakt
                     </a>
                 </nav>
             </div>
@@ -483,9 +459,8 @@
             A+
         </button>
     </div>
-    <header
-        class="fixed w-full z-50 transition-all duration-300 py-3 sm:py-4 backdrop-blur-md shadow-sm bg-background">
-        <div class="container mx-auto px-3 sm:px-4 lg:px-6 flex justify-between items-center">
+    <header class="fixed w-full z-50 transition-all duration-300 py-3 backdrop-blur-md shadow-sm bg-background">
+        <div class="container mx-auto flex justify-between items-center">
             <!-- Logo Section -->
             <a href="/" class="flex items-center space-x-2 sm:space-x-3 flex-shrink-0">
                 <div class="w-16 h-16 rounded-xl flex items-center justify-center text-white text-2xl mr-4">
@@ -497,26 +472,25 @@
                         CENTAR ZA SOCIJALNI RAD</h1>
                     <p
                         class="text-xs sm:text-xs lg:text-sm text-primary tracking-widest hidden md:block opacity-80 font-medium">
-                        PODRŠKA I BRIGA ZA ZAJEDNICU</p>
+                        „Ćuprija“</p>
                 </div>
                 <div class="block sm:hidden">
-                    <h1 class="text-base font-display text-slate font-bold tracking-wide">CSR</h1>
+                    <h1 class="text-base font-display text-slate font-bold tracking-wide">CSR Ćuprija</h1>
                 </div>
             </a>
 
             <!-- Desktop Navigation -->
             <nav id="navBarID" class="hidden lg:flex items-center space-x-0.5 xl:space-x-1">
                 <a href="#"
-                    class="nav-link text-slate font-semibold hover:text-terracotta transition-all duration-200 flex items-center px-3 py-2 rounded-lg hover:bg-background group">
-                    <i class="fas fa-home mr-2 text-terracotta group-hover:text-coral transition-colors text-sm"></i>
+                    class="nav-link text-slate font-semibold hover:text-primary_hover transition-all duration-200 flex items-center px-3 py-2 rounded-lg hover:bg-background group">
+                    <i class="fas fa-home mr-2 text-primary hover:text-primary_hover transition-colors text-sm"></i>
                     <span class="hidden xl:inline text-sm">Početna</span>
                 </a>
 
                 <div class="dropdown relative group">
                     <button
-                        class="nav-link text-slate font-semibold hover:text-terracotta transition-all duration-200 flex items-center px-3 py-2 rounded-lg hover:bg-background group">
-                        <i
-                            class="fas fa-info-circle mr-2 text-ochre group-hover:text-sage transition-colors text-sm"></i>
+                        class="nav-link text-slate font-semibold hover:text-primary_hover transition-all duration-200 flex items-center px-3 py-2 rounded-lg hover:bg-background group">
+                        <i class="fas fa-info-circle mr-2 text-primary hover:text-primary_hover transition-colors text-sm"></i>
                         <span class="hidden xl:inline text-sm">O nama</span>
                         <i
                             class="fas fa-chevron-down ml-1 text-xs group-hover:rotate-180 transition-transform duration-200"></i>
@@ -524,48 +498,43 @@
                     <div
                         class="dropdown-menu absolute top-full left-1/2 transform -translate-x-1/2 min-w-max max-w-xs w-auto bg-surface rounded-xl shadow-2xl border border-border_light transition-all duration-300 z-50 py-3 backdrop-blur-sm">
                         <a href="#"
-                            class="dropdown-item flex items-center px-5 py-3 hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-bullseye mr-3 text-success flex-shrink-0 w-4 text-sm"></i>
-                            <span class="font-medium">Cilj</span>
-                        </a>
-                        <a href="#"
-                            class="dropdown-item flex items-center px-5 py-3 hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-user-md mr-3 text-accent_orange flex-shrink-0 w-4 text-sm"></i>
+                            class="dropdown-item flex items-center px-5 py-3 hover:text-primary hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
+                            <i class="fas fa-user-md mr-3 text-primary hover:text-primary_hover flex-shrink-0 w-4 text-sm"></i>
                             <span class="font-medium">Službe</span>
                         </a>
                         <a href="#"
-                            class="dropdown-item flex items-center px-5 py-3 hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-users-cog mr-3 text-info flex-shrink-0 w-4 text-sm"></i>
+                            class="dropdown-item flex items-center px-5 py-3 hover:text-primary hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
+                            <i class="fas fa-users-cog mr-3 text-primary hover:text-primary_hover flex-shrink-0 w-4 text-sm"></i>
                             <span class="font-medium">Organi upravljanja</span>
                         </a>
                         <a href="#"
-                            class="dropdown-item flex items-center px-5 py-3 hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-sitemap mr-3 text-accent_orange flex-shrink-0 w-4 text-sm"></i>
+                            class="dropdown-item flex items-center px-5 py-3 hover:text-primary hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
+                            <i class="fas fa-sitemap mr-3 text-primary hover:text-primary_hover flex-shrink-0 w-4 text-sm"></i>
                             <span class="font-medium">Organizaciona struktura</span>
                         </a>
                         <a href="#"
-                            class="dropdown-item flex items-center px-5 py-3 hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-compass mr-3 text-info flex-shrink-0 w-4 text-sm"></i>
+                            class="dropdown-item flex items-center px-5 py-3 hover:text-primary hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
+                            <i class="fas fa-compass mr-3 text-primary hover:text-primary_hover flex-shrink-0 w-4 text-sm"></i>
                             <span class="font-medium">Misija</span>
                         </a>
                         <a href="#"
-                            class="dropdown-item flex items-center px-5 py-3 hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-history mr-3 text-brown flex-shrink-0 w-4 text-sm"></i>
+                            class="dropdown-item flex items-center px-5 py-3 hover:text-primary hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
+                            <i class="fas fa-history mr-3 text-primary hover:text-primary_hover flex-shrink-0 w-4 text-sm"></i>
                             <span class="font-medium">Istorijat</span>
                         </a>
                         <a href="#"
-                            class="dropdown-item flex items-center px-5 py-3 hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-images mr-3 text-velvet flex-shrink-0 w-4 text-sm"></i>
+                            class="dropdown-item flex items-center px-5 py-3 hover:text-primary hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
+                            <i class="fas fa-images mr-3 text-primary hover:text-primary_hover flex-shrink-0 w-4 text-sm"></i>
                             <span class="font-medium">Galerija</span>
                         </a>
                         <a href="#"
-                            class="dropdown-item flex items-center px-5 py-3 hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-circle-question mr-3 text-accent_pink flex-shrink-0 w-4 text-sm"></i>
+                            class="dropdown-item flex items-center px-5 py-3 hover:text-primary hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
+                            <i class="fas fa-circle-question mr-3 text-primary hover:text-primary_hover flex-shrink-0 w-4 text-sm"></i>
                             <span class="font-medium">Pitanja</span>
                         </a>
                         <a href="#"
-                            class="dropdown-item flex items-center px-5 py-3 hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-bullhorn mr-3 text-danger flex-shrink-0 w-4 text-sm"></i>
+                            class="dropdown-item flex items-center px-5 py-3 hover:text-primary hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
+                            <i class="fas fa-bullhorn mr-3 text-primary hover:text-primary_hover flex-shrink-0 w-4 text-sm"></i>
                             <span class="font-medium">Informacije</span>
                         </a>
                     </div>
@@ -574,15 +543,15 @@
                 <a href="#"
                     class="nav-link text-slate font-semibold hover:text-primary transition-all duration-200 flex items-center px-3 py-2 rounded-lg hover:bg-background group">
                     <i
-                        class="fas fa-newspaper mr-2 text-accent_indigo group-hover:text-accent_indigo_hover transition-colors text-sm"></i>
+                        class="fas fa-newspaper mr-2 text-primary hover:text-primary_hover transition-colors text-sm"></i>
                     <span class="hidden xl:inline text-sm">Vesti</span>
                 </a>
 
                 <div class="dropdown relative group">
                     <button
-                        class="nav-link text-slate font-semibold hover:text-terracotta transition-all duration-200 flex items-center px-3 py-2 rounded-lg hover:bg-background group">
+                        class="nav-link text-slate font-semibold hover:text-primary transition-all duration-200 flex items-center px-3 py-2 rounded-lg hover:bg-background group">
                         <i
-                            class="fas fa-hands-helping mr-2 text-success group-hover:text-success_hover transition-colors text-sm"></i>
+                            class="fas fa-hands-helping mr-2 text-primary group-hover:text-primary_hover transition-colors text-sm"></i>
                         <span class="hidden xl:inline text-sm">Prava i usluge</span>
                         <i
                             class="fas fa-chevron-down ml-1 text-xs group-hover:rotate-180 transition-transform duration-200"></i>
@@ -590,19 +559,14 @@
                     <div
                         class="dropdown-menu absolute top-full left-1/2 transform -translate-x-1/2 min-w-max max-w-xs w-auto bg-surface rounded-xl shadow-2xl border border-border_light transition-all duration-300 z-50 py-3 backdrop-blur-sm">
                         <a href="#"
-                            class="dropdown-item flex items-center px-5 py-3 hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-clipboard-list mr-3 text-info flex-shrink-0 w-4 text-sm"></i>
+                            class="dropdown-item flex items-center px-5 py-3 hover:text-primary hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
+                            <i class="fas fa-balance-scale mr-3 text-primary hover:text-primary_hover flex-shrink-0 w-4 text-sm"></i>
                             <span class="font-medium">Prava</span>
                         </a>
                         <a href="#"
-                            class="dropdown-item flex items-center px-5 py-3 hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-concierge-bell mr-3 text-success flex-shrink-0 w-4 text-sm"></i>
+                            class="dropdown-item flex items-center px-5 py-3 hover:text-primary hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
+                            <i class="fas fa-concierge-bell mr-3 text-primary hover:text-primary_hover flex-shrink-0 w-4 text-sm"></i>
                             <span class="font-medium">Usluge</span>
-                        </a>
-                        <a href="#"
-                            class="dropdown-item flex items-center px-5 py-3 hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-graduation-cap mr-3 text-accent_orange flex-shrink-0 w-4 text-sm"></i>
-                            <span class="font-medium">Programi obuke</span>
                         </a>
                     </div>
                 </div>
@@ -610,38 +574,20 @@
                 <a href="#"
                     class="nav-link text-slate font-semibold hover:text-primary transition-all duration-200 flex items-center px-3 py-2 rounded-lg hover:bg-background group">
                     <i
-                        class="fas fa-folder-open mr-2 text-warning group-hover:text-warning_hover transition-colors text-sm"></i>
+                        class="fas fa-folder-open mr-2 text-primary group-hover:text-primary_hover transition-colors text-sm"></i>
                     <span class="hidden xl:inline text-sm">Dokumenti</span>
                 </a>
 
-                <div class="dropdown relative group">
-                    <button
-                        class="nav-link text-slate font-semibold hover:text-terracotta transition-all duration-200 flex items-center px-3 py-2 rounded-lg hover:bg-background group">
-                        <i
-                            class="fas fa-user-friends mr-2 text-accent_purple group-hover:text-accent_purple_border transition-colors text-sm"></i>
-                        <span class="hidden xl:inline text-sm">Za korisnike</span>
-                        <i
-                            class="fas fa-chevron-down ml-1 text-xs group-hover:rotate-180 transition-transform duration-200"></i>
-                    </button>
-                    <div
-                        class="dropdown-menu absolute top-full left-1/2 transform -translate-x-1/2 min-w-max max-w-xs w-auto bg-surface rounded-xl shadow-2xl border border-border_light transition-all duration-300 z-50 py-3 backdrop-blur-sm">
-                        <a static="true" href="#"
-                            class="dropdown-item flex items-center px-5 py-3 hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-users mr-3 text-info flex-shrink-0 w-4 text-sm"></i>
-                            <span class="font-medium">Naši korisnici</span>
-                        </a>
-                        <a href="#"
-                            class="dropdown-item flex items-center px-5 py-3 hover:bg-gradient-to-r hover:from-background hover:to-background_gray text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-file-signature mr-3 text-success flex-shrink-0 w-4 text-sm"></i>
-                            <span class="font-medium">Obrasci za podnošenje zahteva</span>
-                        </a>
-                    </div>
-                </div>
+                <a href="#"
+                    class="nav-link text-slate font-semibold hover:text-primary transition-all duration-200 flex items-center px-3 py-2 rounded-lg hover:bg-background group">
+                    <i class="fas fa-file-signature mr-3 text-primary hover:text-primary_hover flex-shrink-0 w-4 text-sm"></i>
+                    <span class="font-medium">Obrasci</span>
+                </a>
 
                 <a href="#"
                     class="nav-link text-slate font-semibold hover:text-primary transition-all duration-200 flex items-center px-3 py-2 rounded-lg hover:bg-background group">
                     <i
-                        class="fas fa-address-book mr-2 text-accent_teal group-hover:text-accent_teal_hover transition-colors text-sm"></i>
+                        class="fas fa-address-book mr-2 text-primary group-hover:text-primary_hover transition-colors text-sm"></i>
                     <span class="hidden xl:inline text-sm">Kontakt</span>
                 </a>
 
@@ -732,41 +678,192 @@
 
 
     <!-- Hero Section -->
-    <section class="slider-item hero relative flex items-center z-10 w-full h-[600px] overflow-hidden">
-        <img id="g-slider-image-1" src="https://picsum.photos/1600/600" alt="Pozadinska slika za slider"
-            class="absolute inset-0 w-full h-full object-cover z-10">
+    <section class="relative min-h-[62rem] flex items-center overflow-visible bg-secondary_background">
 
-        <div class="overlay-blur absolute inset-0 z-20 backdrop-blur-sm bg-[rgba(42,157,143,0.35)]">
-        </div>
+        <!-- Background image - CMS editable -->
+        <img
+            id="g-slider-image-1"
+            src="https://picsum.photos/1920/1000"
+            alt="Centar za socijalni rad"
+            class="absolute inset-0 z-10 w-full h-full object-cover object-center">
 
-        <div class="max-w-6xl mx-auto px-4 py-20 text-center relative z-30 text-white w-full">
-            <div class="mb-8">
-                <span class="inline-block bg-white/20 backdrop-blur-md text-white px-4 py-1 rounded-full text-sm font-medium mb-6" style="text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">
-                    <i class="fas fa-heart mr-2"></i>Podrška za sve
-                </span>
-                <h1 class="text-4xl sm:text-5xl md:text-6xl font-display font-bold leading-tight mb-6" style="text-shadow: 3px 3px 6px rgba(0,0,0,0.6);">
-                    Dobro došli u Centar za socijalni rad
-                </h1>
-            </div>
+        <!-- Overlay -->
+        <div class="overlay-blur pointer-events-none absolute inset-0 z-20 backdrop-blur-sm bg-[rgba(11,53,88,0.5)]"></div>
 
-            <div class="mb-10">
-                <p class="text-xl text-white leading-relaxed max-w-3xl mx-auto mb-6" style="text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">
-                    Naš cilj je da pružimo podršku i pomoć pojedincima, porodicama i zajednici u rešavanju životnih poteškoća i unapređenju kvaliteta života.
-                </p>
-                <p class="text-white/90 italic text-lg max-w-2xl mx-auto" style="text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">
-                    "Centar za socijalni rad je tu da vas sasluša, posavetuje i podrži. Zajedno gradimo društvo solidarnosti."
-                </p>
+        <div class="relative z-30 w-full max-w-7xl mx-auto px-6 py-24">
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 xl:gap-24 items-center">
+
+                <!-- Left content -->
+                <div class="max-w-2xl text-white">
+
+                    <span class="block text-sm font-semibold tracking-[0.2em]
+                                 uppercase text-white/80 mb-8">
+                        Centar za socijalni rad "Ćuprija"
+                    </span>
+
+                    <h1 class="font-display font-bold text-5xl sm:text-6xl
+                               lg:text-7xl leading-tight tracking-tight">
+
+                        <span class="block">Svaka priča</span>
+
+                        <span class="relative inline-block text-secondary">
+                            zaslužuje
+                            <svg
+                                class="absolute pointer-events-none w-full h-16 -top-1 overflow-visible"
+                                viewBox="25 0 250 80"
+                                fill="none"
+                                preserveAspectRatio="none"
+                                aria-hidden="true">
+                                <path
+                                    d="M12 57 C5 20 75 5 150 9 C230 4 292 24 289 58 C285 91 210 105 139 99 C65 103 13 88 12 57Z"
+                                    stroke="#e01878"
+                                    stroke-width="3"
+                                    stroke-linecap="round"
+                                    transform="rotate(-3 150 55)" />
+                            </svg>
+                        </span>
+
+                        <span class="block">pažnju.</span>
+                    </h1>
+
+                    <p class="mt-8 max-w-lg text-lg md:text-xl
+                              leading-relaxed text-white/90">
+                        Tu smo da saslušamo, razumemo i pružimo
+                        podršku pojedincima i porodicama.
+                    </p>
+                </div>
+
+                <!-- Right content -->
+                <div class="w-full max-w-md justify-self-end
+                            lg:translate-y-24">
+
+                    <div class="mb-7 text-white">
+                        <span class="text-sm font-semibold tracking-[0.2em]
+                                     uppercase text-white/75">
+                            Informacije i podrška
+                        </span>
+
+                        <h2 class="mt-3 text-3xl md:text-4xl
+                                   font-display font-semibold leading-tight">
+                            Prvi korak ka podršci.
+                        </h2>
+
+                        <p class="mt-3 text-white/80 leading-relaxed">
+                            Pronađite informacije koje su vam potrebne.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-col gap-3">
+
+                        <a href="/prava-i-usluge/prava"
+                            class="group flex items-center gap-4 p-5
+                                  bg-surface hover:bg-white transition-colors">
+
+                            <span class="flex items-center justify-center
+                                         w-12 h-12 shrink-0
+                                         bg-primary/10 text-primary">
+                                <i class="fas fa-balance-scale text-xl"></i>
+                            </span>
+
+                            <span class="flex-1">
+                                <span class="block font-semibold text-primary_text">
+                                    Prava
+                                </span>
+                                <span class="block text-sm mt-1 text-secondary_text">
+                                    Informacije o socijalnoj zaštiti
+                                </span>
+                            </span>
+
+                            <i class="fas fa-arrow-right text-primary
+                                      group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+
+                        <a href="/prava-i-usluge/usluge"
+                            class="group flex items-center gap-4 p-5
+                                  bg-surface hover:bg-white transition-colors">
+
+                            <span class="flex items-center justify-center
+                                         w-12 h-12 shrink-0
+                                         bg-primary/10 text-primary">
+                                <i class="fas fa-concierge-bell text-xl"></i>
+                            </span>
+
+                            <span class="flex-1">
+                                <span class="block font-semibold text-primary_text">
+                                    Usluge
+                                </span>
+                                <span class="block text-sm mt-1 text-secondary_text">
+                                    Informacije o socijalnim uslugama
+                                </span>
+                            </span>
+
+                            <i class="fas fa-arrow-right text-primary
+                                      group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+
+                        <a href="/obrasci"
+                            class="group flex items-center gap-4 p-5
+                                  bg-surface hover:bg-white transition-colors">
+
+                            <span class="flex items-center justify-center
+                                         w-12 h-12 shrink-0
+                                         bg-primary/10 text-primary">
+                                <i class="fas fa-file-lines text-xl"></i>
+                            </span>
+
+                            <span class="flex-1">
+                                <span class="block font-semibold text-primary_text">
+                                    Obrasci
+                                </span>
+                                <span class="block text-sm mt-1 text-secondary_text">
+                                    Obrasci i potrebna dokumenta
+                                </span>
+                            </span>
+
+                            <i class="fas fa-arrow-right text-primary
+                                      group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
             </div>
         </div>
     </section>
 
+    <!-- Following section -->
+    <section class="relative bg-background pt-32 pb-20 px-6">
+
+        <div class="max-w-7xl mx-auto">
+            <div class="max-w-2xl">
+                <span class="text-sm font-semibold tracking-[0.2em]
+                             uppercase text-primary">
+                    Naš pristup
+                </span>
+
+                <h2 class="mt-4 text-3xl md:text-4xl font-display
+                           font-bold text-primary_text">
+                    Svako zaslužuje razumevanje i dostojanstvo.
+                </h2>
+
+                <p class="mt-5 text-lg leading-relaxed text-secondary_text">
+                    Posvećeni smo pružanju pomoći i podrške kroz
+                    individualni pristup, saradnju i razumevanje potreba
+                    svakog pojedinca.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+
     <!-- Featured News Section -->
-    <section id="vesti" class="py-20 bg-gradient-to-br from-success_lightest to-info_light">
+    <section id="vesti" class="py-20 bg-background">
         <div class="container mx-auto px-4">
             <div class="text-center mb-16">
                 <h2 class="text-4xl font-display font-bold text-slate mb-4 relative inline-block">
                     Najnovije vesti
-                    <span class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-primary_light to-info_bg"></span>
+                    <span class="absolute bottom-0 left-0 right-0 h-1 bg-secondary"></span>
                 </h2>
                 <p class="text-lg text-secondary_text max-w-2xl mx-auto mt-4">
                     Pratite najnovije vesti i obaveštenja iz našeg centra. Ostanite informisani o svim važnim dešavanjima.
@@ -775,11 +872,11 @@
 
             <div id="vestiCards" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- News 1 -->
-                <div class="event-card bg-surface rounded-xl overflow-hidden shadow-md hover:shadow-xl">
+                <div class="event-card bg-surface rounded-xl overflow-hidden shadow-md hover:shadow-xl flex flex-col">
                     <div class="h-48 relative">
                         <img id="g-slika" src="https://picsum.photos/600/300?random=10" class="w-full h-full object-cover">
                     </div>
-                    <div class="p-6">
+                    <div class="p-6 flex flex-col flex-1">
                         <div class="flex items-center mb-3">
                             <div class="w-10 h-10 rounded-full bg-info_bg flex items-center justify-center text-white mr-3">
                                 <i class="fas fa-newspaper"></i>
@@ -789,7 +886,7 @@
                         <h3 id="g-naslov" class="text-xl font-display font-bold text-slate mb-2">Nova usluga Centra za socijalni rad
                         </h3>
                         <p id="g-tekst" class="text-secondary_text mb-4 line-clamp-3 md:line-clamp-2">Centar za socijalni rad proširuje ponudu usluga novim programom podrške porodicama.</p>
-                        <div class="flex justify-between items-center">
+                        <div class="flex justify-between items-center mt-auto">
                             <div class="flex items-center text-sm text-secondary_text">
                                 <i class="fas fa-calendar-days mr-2"></i>
                                 <span id="g-datum">15. novembar 2024.</span>
@@ -804,11 +901,11 @@
                 </div>
 
                 <!-- News 2 -->
-                <div class="event-card bg-surface rounded-xl overflow-hidden shadow-md hover:shadow-xl">
+                <div class="event-card bg-surface rounded-xl overflow-hidden shadow-md hover:shadow-xl flex flex-col">
                     <div class="h-48 relative">
                         <img src="https://picsum.photos/600/300?random=11" class="w-full h-full object-cover">
                     </div>
-                    <div class="p-6">
+                    <div class="p-6 flex flex-col flex-1">
                         <div class="flex items-center mb-3">
                             <div class="w-10 h-10 rounded-full bg-success_bg flex items-center justify-center text-white mr-3">
                                 <i class="fas fa-check-circle"></i>
@@ -817,10 +914,10 @@
                         </div>
                         <h3 class="text-xl font-display font-bold text-slate mb-2">Uspešno završen projekat podrške mladima</h3>
                         <p class="text-secondary_text mb-4">Program podrške mladima u riziku uspešno je završen uz učešće preko 50 korisnika naših usluga.</p>
-                        <div class="flex justify-between items-center">
+                        <div class="flex justify-between items-center mt-auto">
                             <div class="flex items-center text-sm text-secondary_text">
                                 <i class="fas fa-calendar-days mr-2"></i>
-                                <span >15. novembar 2024.</span>
+                                <span>15. novembar 2024.</span>
                             </div>
                             <a href="#"
                                 class="inline-flex items-center text-primary font-semibold hover:gap-3 gap-2 transition-all group/link">
@@ -832,11 +929,11 @@
                 </div>
 
                 <!-- News 3 -->
-                <div class="event-card bg-surface rounded-xl overflow-hidden shadow-md hover:shadow-xl">
+                <div class="event-card bg-surface rounded-xl overflow-hidden shadow-md hover:shadow-xl flex flex-col">
                     <div class="h-48 relative">
                         <img src="https://picsum.photos/600/300?random=12" class="w-full h-full object-cover">
                     </div>
-                    <div class="p-6">
+                    <div class="p-6 flex flex-col flex-1">
                         <div class="flex items-center mb-3">
                             <div
                                 class="w-10 h-10 rounded-full bg-accent_orange_bg flex items-center justify-center text-white mr-3">
@@ -846,7 +943,7 @@
                         </div>
                         <h3 class="text-xl font-display font-bold text-slate mb-2">Nova saradnja sa lokalnim organizacijama</h3>
                         <p class="text-secondary_text mb-4">Potpisani su sporazumi o saradnji sa pet lokalnih nevladinih organizacija za unapređenje socijalne zaštite.</p>
-                        <div class="flex justify-between items-center">
+                        <div class="flex justify-between items-center mt-auto">
                             <div class="flex items-center text-sm text-secondary_text">
                                 <i class="fas fa-calendar-days mr-2"></i>
                                 <span>15. novembar 2024.</span>
@@ -863,7 +960,7 @@
 
             <div class="text-center mt-12">
                 <a href="/vesti" id="vestiView"
-                    class="bg-gradient-to-r from-info to-primary text-white px-8 py-4 rounded-full font-medium hover:opacity-90 transition-all inline-flex items-center shadow-lg">
+                    class="bg-primary text-white px-8 py-4 rounded-full font-medium hover:opacity-90 transition-all inline-flex items-center shadow-lg">
                     <i class="fas fa-newspaper mr-3"></i>
                     Pogledaj sve vesti
                 </a>
@@ -871,139 +968,13 @@
         </div>
     </section>
 
-    <!-- Training Programs Section -->
-    <section id="programiobuke" class="py-20 bg-surface">
-        <div class="container mx-auto px-4">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl font-display font-bold text-slate mb-4 relative inline-block">
-                    Programi obuke
-                    <span class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-success_bg to-info_bg"></span>
-                </h2>
-                <p class="text-lg text-secondary_text max-w-2xl mx-auto mt-4">
-                    Učestvujte u našim programima obuke i unapredite svoje veštine. Svi programi su besplatni i prilagođeni različitim grupama korisnika.
-                </p>
-            </div>
-
-            <div id="programiobukeCards" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
-                <!-- Training Program 1 -->
-                <div class="bg-surface rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow">
-                    <div class="h-48 relative">
-                        <img id="g-slika" src="https://picsum.photos/600/400?random=20" class="w-full h-full object-cover">
-                    </div>
-                    <div class="p-6">
-                        <div class="flex items-center mb-3">
-                            <div class="w-10 h-10 rounded-full bg-success_bg flex items-center justify-center text-white mr-3">
-                                <i class="fas fa-baby"></i>
-                            </div>
-                            <span id="g-naziv" class="text-success font-bold">RODITELJSTVO</span>
-                        </div>
-                        <h3 id="g-naslov" class="text-xl font-display font-bold text-slate mb-2">Program obuke „Roditeljske veštine"</h3>
-                        <p id="g-kratakOpis" class="text-secondary_text mb-4">Ovaj program namenjen je roditeljima koji žele da unaprede svoje veštine u odgajanju dece i rešavanju porodičnih problema.</p>
-                        <div class="flex justify-between items-center">
-                            <div class="text-sm text-secondary_text">
-                                <div class="flex items-center mb-1">
-                                    <i class="fas fa-calendar mr-2"></i>
-                                    <span id="g-ucestalost">Svake nedelje</span>
-                                </div>
-                                <div class="flex items-center">
-                                    <i class="fas fa-clock mr-2"></i>
-                                    <span id="g-vremePocetka">18:00</span> - <span id="g-vremeZavrsetka">20:00</span>
-                                </div>
-                            </div>
-                            <a id="g-ovise" href="#"
-                                class="inline-flex items-center text-primary font-semibold hover:gap-3 gap-2 transition-all group/link">
-                                Pročitaj više
-                                <i class="fas fa-arrow-right group-hover/link:translate-x-1 transition-transform"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Training Program 2 -->
-                <div class="bg-surface rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow">
-                    <div class="h-48 relative">
-                        <img id="g-obuka-image-2" src="https://picsum.photos/600/400?random=21" class="w-full h-full object-cover">
-                    </div>
-                    <div class="p-6">
-                        <div class="flex items-center mb-3">
-                            <div class="w-10 h-10 rounded-full bg-info_bg flex items-center justify-center text-white mr-3">
-                                <i class="fas fa-comments"></i>
-                            </div>
-                            <span class="text-info font-bold">KOMUNIKACIJA</span>
-                        </div>
-                        <h3 class="text-xl font-display font-bold text-slate mb-2">Efikasna komunikacija sa decom</h3>
-                        <p class="text-secondary_text mb-4">Naučite tehnike konstruktivnog razgovora sa decom različitih uzrasta i kako da rešavate konflikte u porodici.</p>
-                        <div class="flex justify-between items-center">
-                            <div class="text-sm text-secondary_text">
-                                <div class="flex items-center mb-1">
-                                    <i class="fas fa-calendar mr-2"></i>
-                                    <span>Mesečno</span>
-                                </div>
-                                <div class="flex items-center">
-                                    <i class="fas fa-clock mr-2"></i>
-                                    <span>16:00 - 18:00</span>
-                                </div>
-                            </div>
-                            <a href="#"
-                                class="inline-flex items-center text-primary font-semibold hover:gap-3 gap-2 transition-all group/link">
-                                Pročitaj više
-                                <i class="fas fa-arrow-right group-hover/link:translate-x-1 transition-transform"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Training Program 3 -->
-                <div class="bg-surface rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow">
-                    <div class="h-48 relative">
-                        <img id="g-obuka-image-3" src="https://picsum.photos/600/400?random=22" class="w-full h-full object-cover">
-                    </div>
-                    <div class="p-6">
-                        <div class="flex items-center mb-3">
-                            <div class="w-10 h-10 rounded-full bg-accent_orange_bg flex items-center justify-center text-white mr-3">
-                                <i class="fas fa-heart"></i>
-                            </div>
-                            <span class="text-accent_orange font-bold">STARIJI</span>
-                        </div>
-                        <h3 class="text-xl font-display font-bold text-slate mb-2">Nega i podrška starijih osoba</h3>
-                        <p class="text-secondary_text mb-4">Program obuke za članove porodice koji brinu o starijim osobama, sa fokusom na praktične veštine i emocionalnu podršku.</p>
-                        <div class="flex justify-between items-center">
-                            <div class="text-sm text-secondary_text">
-                                <div class="flex items-center mb-1">
-                                    <i class="fas fa-calendar mr-2"></i>
-                                    <span>Kvartalno</span>
-                                </div>
-                                <div class="flex items-center">
-                                    <i class="fas fa-clock mr-2"></i>
-                                    <span>14:00 - 17:00</span>
-                                </div>
-                            </div>
-                            <a href="#"
-                                class="inline-flex items-center text-primary font-semibold hover:gap-3 gap-2 transition-all group/link">
-                                Pročitaj više
-                                <i class="fas fa-arrow-right group-hover/link:translate-x-1 transition-transform"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="text-center">
-                <a href="/prava-i-usluge/programi-obuke" class="bg-gradient-to-r from-success to-info text-white px-8 py-4 rounded-full font-medium hover:opacity-90 transition-all inline-flex items-center shadow-lg">
-                    <i class="fas fa-graduation-cap mr-3"></i>
-                    Pogledaj sve programe obuke
-                </a>
-            </div>
-        </div>
-    </section>
-
     <!-- Services Section -->
-    <section id="sluzbe" class="py-20 bg-gradient-to-br from-success_lightest to-info_light">
+    <section id="sluzbe" class="py-20 bg-surface">
         <div class="container mx-auto px-4">
             <div class="text-center mb-16">
                 <h2 class="text-4xl font-display font-bold text-slate mb-4 relative inline-block">
                     Službe
-                    <span class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-info_bg to-success_bg"></span>
+                    <span class="absolute bottom-0 left-0 right-0 h-1 bg-secondary"></span>
                 </h2>
                 <p class="text-lg text-secondary_text max-w-2xl mx-auto mt-4">
                     Centar za socijalni rad pruža širok spektar usluga namenjenih različitim kategorijama građana koji se nalaze u stanju socijalne potrebe.
@@ -1035,12 +1006,12 @@
 
                 <!-- Service 3 -->
                 <div class="group">
-                    <button class="w-full bg-surface hover:bg-accent_orange_light border border-border_medium hover:border-accent_orange_border rounded-xl p-6 transition-all duration-300 hover:shadow-lg text-center">
-                        <div class="w-16 h-16 bg-accent_orange_light group-hover:bg-accent_orange_border rounded-full flex items-center justify-center mx-auto mb-4 transition-colors">
-                            <i class="fas fa-home text-accent_orange text-2xl"></i>
+                    <button class="w-full bg-surface hover:bg-warning_light border border-border_medium hover:border-warning rounded-xl p-6 transition-all duration-300 hover:shadow-lg text-center">
+                        <div class="w-16 h-16 bg-warning_light group-hover:bg-warning_hover rounded-full flex items-center justify-center mx-auto mb-4 transition-colors">
+                            <i class="fas fa-coins text-warning text-2xl"></i>
                         </div>
-                        <h3 class="text-lg font-semibold text-primary_text mb-2">Dnevni boravak za decu</h3>
-                        <p class="text-sm text-secondary_text">Dnevna briga i aktivnosti</p>
+                        <h3 class="text-lg font-semibold text-primary_text mb-2">Novčana socijalna pomoć</h3>
+                        <p class="text-sm text-secondary_text">Finansijska podrška porodicama</p>
                     </button>
                 </div>
 
@@ -1054,54 +1025,10 @@
                         <p class="text-sm text-secondary_text">Podrška za odrasle i starije</p>
                     </button>
                 </div>
-
-                <!-- Service 5 -->
-                <div class="group">
-                    <button class="w-full bg-surface hover:bg-warning_light border border-border_medium hover:border-warning rounded-xl p-6 transition-all duration-300 hover:shadow-lg text-center">
-                        <div class="w-16 h-16 bg-warning_light group-hover:bg-warning_hover rounded-full flex items-center justify-center mx-auto mb-4 transition-colors">
-                            <i class="fas fa-coins text-warning text-2xl"></i>
-                        </div>
-                        <h3 class="text-lg font-semibold text-primary_text mb-2">Novčana socijalna pomoć</h3>
-                        <p class="text-sm text-secondary_text">Finansijska podrška porodicama</p>
-                    </button>
-                </div>
-
-                <!-- Service 6 -->
-                <div class="group">
-                    <button class="w-full bg-surface hover:bg-accent_pink_light border border-border_medium hover:border-accent_pink_hover rounded-xl p-6 transition-all duration-300 hover:shadow-lg text-center">
-                        <div class="w-16 h-16 bg-accent_pink_light group-hover:bg-accent_pink_hover rounded-full flex items-center justify-center mx-auto mb-4 transition-colors">
-                            <i class="fas fa-heart text-accent_pink text-2xl"></i>
-                        </div>
-                        <h3 class="text-lg font-semibold text-primary_text mb-2">Sigurna ženska kuća</h3>
-                        <p class="text-sm text-secondary_text">Zaštićeno stanovanje za žene</p>
-                    </button>
-                </div>
-
-                <!-- Service 7 -->
-                <div class="group">
-                    <button class="w-full bg-surface hover:bg-accent_teal_light border border-border_medium hover:border-accent_teal_lightest rounded-xl p-6 transition-all duration-300 hover:shadow-lg text-center">
-                        <div class="w-16 h-16 bg-accent_teal_light group-hover:bg-accent_teal_lightest rounded-full flex items-center justify-center mx-auto mb-4 transition-colors">
-                            <i class="fas fa-comments text-accent_teal text-2xl"></i>
-                        </div>
-                        <h3 class="text-lg font-semibold text-primary_text mb-2">Savetovalište</h3>
-                        <p class="text-sm text-secondary_text">Stručno savetovanje i podrška</p>
-                    </button>
-                </div>
-
-                <!-- Service 8 -->
-                <div class="group">
-                    <button class="w-full bg-surface hover:bg-accent_indigo_light border border-border_medium hover:border-accent_indigo_hover rounded-xl p-6 transition-all duration-300 hover:shadow-lg text-center">
-                        <div class="w-16 h-16 bg-accent_indigo_light group-hover:bg-accent_indigo_hover rounded-full flex items-center justify-center mx-auto mb-4 transition-colors">
-                            <i class="fas fa-building text-accent_indigo text-2xl"></i>
-                        </div>
-                        <h3 class="text-lg font-semibold text-primary_text mb-2">Odeljenja</h3>
-                        <p class="text-sm text-secondary_text">Specijalizovana odeljenja</p>
-                    </button>
-                </div>
             </div>
 
             <div class="text-center">
-                <a data-page="Sluzbe" href="/o-nama/sluzbe" class="bg-gradient-to-r from-info to-success text-white px-8 py-4 rounded-full font-medium hover:opacity-90 transition-all inline-flex items-center shadow-lg">
+                <a data-page="Sluzbe" href="/o-nama/sluzbe" class="bg-primary text-white px-8 py-4 rounded-full font-medium hover:opacity-90 transition-all inline-flex items-center shadow-lg">
                     <i class="fas fa-hands-helping mr-3"></i>
                     Saznaj više o našim službama
                 </a>
@@ -1110,67 +1037,8 @@
     </section>
 
 
-    <!-- Gallery Section -->
-    <section id="gallery" class="py-20 bg-white">
-        <div class="container mx-auto px-4">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl font-display font-bold text-slate mb-4 relative inline-block">
-                    Upoznajte naš prostor
-                    <span class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-primary to-info"></span>
-                </h2>
-                <p class="text-lg text-slate-600 max-w-2xl mx-auto">
-                    Pogledajte fotografije našeg centra i aktivnosti koje organizujemo za korisnike naših usluga.
-                </p>
-            </div>
-
-            <div id="galleryCards" class="gallery-grid gap-6">
-                <div class="gallery-item rounded-xl overflow-hidden relative">
-                    <img id="g-image_file_path"
-                        src="https://picsum.photos/600/400?random=30"
-                        alt="Prijem građana" class="w-full h-full object-cover">
-                    <div class="overlay-content">
-                        <h3 id="g-description" class="font-bold text-lg">Prijem građana</h3>
-                        <p id="g-title" class="text-sm">Prostran i prijatan prijem</p>
-                    </div>
-                </div>
-                <div class="gallery-item rounded-xl overflow-hidden">
-                    <img src="https://picsum.photos/600/400?random=31"
-                        alt="Savetovalište" class="w-full h-full object-cover">
-                    <div class="overlay-content">
-                        <h3 class="font-bold text-white text-lg">Savetovalište</h3>
-                        <p class="text-sm text-white">Prostor za privatne razgovore</p>
-                    </div>
-                </div>
-                <div class="gallery-item rounded-xl overflow-hidden">
-                    <img src="https://picsum.photos/600/400?random=32"
-                        alt="Sala za obuke" class="w-full h-full object-cover">
-                    <div class="overlay-content">
-                        <h3 class="font-bold text-lg">Sala za obuke</h3>
-                        <p class="text-sm">Prostor za edukativne programe</p>
-                    </div>
-                </div>
-                <div class="gallery-item rounded-xl overflow-hidden">
-                    <img src="https://picsum.photos/600/400?random=33"
-                        alt="Dečji boravak" class="w-full h-full object-cover">
-                    <div class="overlay-content">
-                        <h3 class="font-bold text-lg">Dečji boravak</h3>
-                        <p class="text-sm">Sigurno mesto za decu</p>
-                    </div>
-                </div>
-                <div class="gallery-item rounded-xl overflow-hidden">
-                    <img src="https://picsum.photos/600/400?random=34"
-                        alt="Kancelarije službi" class="w-full h-full object-cover">
-                    <div class="overlay-content">
-                        <h3 class="font-bold text-lg">Kancelarije službi</h3>
-                        <p class="text-sm">Radno mesto stručnjaka</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- Footer -->
-    <footer class="bg-slate text-white pt-20 pb-10">
+    <footer class="bg-primary text-white pt-20 pb-10">
         <div class="container mx-auto px-4">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
                 <div>
@@ -1178,41 +1046,23 @@
                         <div class="w-16 h-16 rounded-xl flex items-center justify-center text-white text-2xl mr-4">
                             <img src="" alt="" style="width:75px;height:auto;" />
                         </div>
-                        <h3 class="text-xl font-display font-bold">CENTAR ZA SOCIJALNI RAD</h3>
+                        <h3 class="text-xl font-display font-bold">Centar za socijalni rad „Ćuprija“</h3>
                     </div>
-                    <p class="text-white/80 mb-4">
-                        Pružamo podršku i pomoć pojedincima, porodicama i zajednici u rešavanju životnih poteškoća.
+                    <p class="text-white mb-4">
+                        Zajedno gradimo sigurnije okruženje i pružamo podršku onima kojima je potrebna.
                     </p>
-                    <div class="flex space-x-3">
-                        <a href="#"
-                            class="w-10 h-10 rounded-full bg-primary/30 hover:bg-primary flex items-center justify-center text-white transition-colors">
-                            <i class="fab fa-facebook-f"></i>
-                        </a>
-                        <a href="#"
-                            class="w-10 h-10 rounded-full bg-primary/30 hover:bg-primary flex items-center justify-center text-white transition-colors">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                        <a href="#"
-                            class="w-10 h-10 rounded-full bg-primary/30 hover:bg-primary flex items-center justify-center text-white transition-colors">
-                            <i class="fab fa-youtube"></i>
-                        </a>
-                        <a href="#"
-                            class="w-10 h-10 rounded-full bg-primary/30 hover:bg-primary flex items-center justify-center text-white transition-colors">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                    </div>
                 </div>
 
                 <div>
                     <h4 class="text-lg font-display font-bold mb-6">Naše službe</h4>
                     <ul class="space-y-3">
-                        <li><a href="/ankete" class="text-white/80 hover:text-primary_lighter transition-colors">Ankete o zadovoljstvu korisnika</a></li>
-                        <li><a href="#" class="text-white/80 hover:text-primary_lighter transition-colors">Zaštita dece</a></li>
-                        <li><a href="#" class="text-white/80 hover:text-primary_lighter transition-colors">Porodično savetovanje</a></li>
-                        <li><a href="#" class="text-white/80 hover:text-primary_lighter transition-colors">Pomoć starima</a></li>
-                        <li><a href="#" class="text-white/80 hover:text-primary_lighter transition-colors">Novčana pomoć</a></li>
-                        <li><a href="#" class="text-white/80 hover:text-primary_lighter transition-colors">Programi obuke</a></li>
-                        <li><a href="#" class="text-white/80 hover:text-primary_lighter transition-colors">Sigurna kuća</a></li>
+                        <li><a href="/ankete" class="text-white hover:text-secondary transition-colors">Ankete o zadovoljstvu korisnika</a></li>
+                        <li><a href="https://www.minrzs.gov.rs/" class="text-white hover:text-secondary transition-colors">Ministarstvo za rad, zapošljavanjе, boračka i socijalna pitanja</a></li>
+                        <li><a href="https://www.zavodsz.gov.rs/" class="text-white hover:text-secondary transition-colors">Republički zavod za socijalnu zaštitu</a></li>
+                        <li><a href="https://www.komorasz.rs/" class="text-white hover:text-secondary transition-colors">Komora Socijalne Zaštite</a></li>
+                        <li><a href="/prava-i-usluge/prava" class="text-white hover:text-secondary transition-colors">Prava</a></li>
+                        <li><a href="/prava-i-usluge/usluge" class="text-white hover:text-secondary transition-colors">Usluge</a></li>
+                        <li><a href="/obrasci" class="text-white hover:text-secondary transition-colors">Obrasci</a></li>
                     </ul>
                 </div>
 
@@ -1220,22 +1070,25 @@
                     <h4 class="text-lg font-display font-bold mb-6">Kontakt informacije</h4>
                     <ul class="space-y-3">
                         <li class="flex items-start">
-                            <i class="fas fa-map-marker-alt text-primary_lighter mt-1 mr-3"></i>
-                            <span>Bulevar oslobođenja 26, 21000 Novi Sad</span>
+                            <i class="fas fa-map-marker-alt text-white mt-1 mr-3"></i>
+                            <span>Cara Lazara 89, 35230 Ćuprija</span>
                         </li>
                         <li class="flex items-start">
-                            <i class="fas fa-phone text-primary_lighter mt-1 mr-3"></i>
-                            <span>+381 21 123 456</span>
+                            <i class="fas fa-phone text-white mt-1 mr-3"></i>
+                            <span>035/847-0533</span>
                         </li>
                         <li class="flex items-start">
-                            <i class="fas fa-envelope text-primary_lighter mt-1 mr-3"></i>
-                            <span data-translate="off">info@csr-novisad.rs</span>
+                            <i class="fas fa-phone text-white mt-1 mr-3"></i>
+                            <span>035/847-6547</span>
                         </li>
                         <li class="flex items-start">
-                            <i class="fas fa-clock text-primary_lighter mt-1 mr-3"></i>
+                            <i class="fas fa-envelope text-white mt-1 mr-3"></i>
+                            <span data-translate="off">cuprija.csr@minrzs.gov.rs</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-clock text-white mt-1 mr-3"></i>
                             <span>
                                 Ponedeljak - Petak: 07:30 - 15:30<br>
-                                Hitni slučajevi: 24/7
                             </span>
                         </li>
                     </ul>
@@ -1243,9 +1096,9 @@
 
                 <div>
                     <h4 class="text-lg font-display font-bold mb-6">Lokacija</h4>
-                    <div class="bg-white/10 rounded-xl overflow-hidden aspect-w-16 aspect-h-9">
+                    <div class="bg-white/10 rounded-xl overflow-hidden" style="aspect-ratio: 16/9;">
                         <iframe
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2830.565652849707!2d19.8451920155352!3d45.25407657909868!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x475a7aa9e7a3e0f5%3A0x534b0b3d3a3b7d4c!2sBulevar%20oslobo%C4%91enja%2026%2C%20Novi%20Sad!5e0!3m2!1sen!2srs!4v1623426789043!5m2!1sen!2srs"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2873.1996937041176!2d21.378710299999998!3d43.93454070000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4756bf3e64d5417f%3A0xf34717ac6e904a10!2z0KbQtdC90YLQsNGAINC30LAg0YHQvtGG0LjRmNCw0LvQvdC4INGA0LDQtCwg0IvRg9C_0YDQuNGY0LA!5e0!3m2!1ssr!2srs!4v1795537865365!5m2!1ssr!2srs"
                             class="w-full h-full" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
                     </div>
                 </div>
@@ -1259,94 +1112,58 @@
             </div>
 
             <div class="pt-8 text-center text-white/80 text-sm">
-                <p>&copy; 2026 Centar za socijalni rad Novi Sad. Sva prava zadržana.</p>
+                <p>&copy; 2026 Centar za socijalni rad "Ćuprija". Sva prava zadržana.</p>
             </div>
         </div>
     </footer>
 
     <script>
-
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        'primary': '#dc2626',
-                        'primary_hover': '#b91c1c',
-                        'secondary': '#2563eb',
-                        'secondary_hover': '#1d4ed8',
-                        'accent': '#16a34a',
-                        'accent_hover': '#15803d',
+                        'primary': '#1a67ab',
+                        'primary_hover': '#14558f',
+                        'secondary': '#e01878',
+                        'secondary_hover': '#bd1263',
+                        'accent': '#ff99ce',
+                        'accent_hover': '#f578b9',
                         'primary_text': '#334155',
                         'secondary_text': '#64748b',
-                        'background': '#f8fafc',
-                        'secondary_background': '#f9fafb',
+                        'background': '#f0f8fd',
+                        'secondary_background': '#ffffff',
                         'surface': '#ffffff',
-                        'primary_light': '#ef4444',
-                        'primary_medium': '#dc2626',
-                        'primary_lighter': '#f87171',
-                        'primary_lightest': '#fef2f2',
-                        'primary_hover_light': '#fecaca',
-                        'primary_disabled': '#fca5a5',
                         'info': '#2563eb',
                         'info_bg': '#3b82f6',
                         'info_hover': '#1d4ed8',
-                        'info_hover_light': '#bfdbfe',
                         'info_light': '#eff6ff',
                         'info_ring': '#93c5fd',
-                        'info_disabled': '#93c5fd',
                         'success': '#16a34a',
                         'success_bg': '#22c55e',
-                        'success_hover': '#15803d',
-                        'success_hover_light': '#bbf7d0',
                         'success_light': '#dcfce7',
                         'success_lightest': '#f0fdf4',
-                        'success_text': '#166534',
                         'success_border': '#86efac',
                         'warning': '#ca8a04',
-                        'warning_bg': '#ca8a04',
                         'warning_light': '#fef9c3',
                         'warning_hover': '#a16207',
                         'accent_orange': '#ea580c',
                         'accent_orange_bg': '#f97316',
-                        'accent_orange_hover': '#fed7aa',
-                        'accent_orange_light': '#ffedd5',
-                        'accent_orange_border': '#fdba74',
                         'accent_purple': '#9333ea',
                         'accent_purple_light': '#f3e8ff',
                         'accent_purple_border': '#d8b4fe',
-                        'accent_pink': '#db2777',
-                        'accent_pink_light': '#fce7f3',
-                        'accent_pink_hover': '#fbcfe8',
-                        'accent_indigo': '#4338ca',
-                        'accent_indigo_light': '#e0e7ff',
-                        'accent_indigo_hover': '#c7d2fe',
-                        'accent_teal': '#0d9488',
-                        'accent_teal_hover': '#0f766e',
-                        'accent_teal_light': '#ccfbf1',
-                        'accent_teal_lightest': '#99f6e4',
-                        'text_primary': '#334155',
-                        'text_secondary': '#64748b',
-                        'text_tertiary': '#475569',
                         'text_gray_dark': '#374151',
                         'text_gray_medium': '#6b7280',
                         'background_gray': '#f9fafb',
                         'background_hover': '#f3f4f6',
                         'border_light': '#f3f4f6',
                         'border_medium': '#e5e7eb',
-                        'border_dark': '#334155',
                         'white': '#ffffff',
                         'black': '#000000',
                         'slate': '#2F4F4F',
-                        'clay': '#c97c5d',
-                        'ochre': '#d4a373',
-                        'sage': '#a3b18a',
                         'paper': '#f5ebe0',
                         'terracotta': '#bc6c25',
-                        'coral': '#e76f51',
                         'deep-teal': '#2a9d8f',
                         'crimson': '#8d1b3d',
-                        'royal-blue': '#1a4480',
-                        'velvet': '#4a154b',
                     },
                     fontFamily: {
                         'heading': ['Playfair Display', 'serif'],
@@ -1365,11 +1182,11 @@
 
         const btn = document.getElementById('increaseFontBtn');
 
-        let currentSize = 16;       // initial font size in px
-        let step = 2;               // px to increase or decrease per click
-        let maxSteps = 3;           // max increments before toggling direction
-        let count = 0;              // how many increments or decrements done
-        let increasing = true;      // track if currently increasing font size
+        let currentSize = 16; // initial font size in px
+        let step = 2; // px to increase or decrease per click
+        let maxSteps = 3; // max increments before toggling direction
+        let count = 0; // how many increments or decrements done
+        let increasing = true; // track if currently increasing font size
 
         btn.addEventListener('click', () => {
             if (increasing) {
@@ -1400,7 +1217,7 @@
                 dropdown.classList.toggle('active');
             });
         });
-        document.getElementById('searchButton').addEventListener('click', function () {
+        document.getElementById('searchButton').addEventListener('click', function() {
             const container = document.getElementById('searchInputContainer');
             const input = document.getElementById('searchInput');
 
@@ -1413,7 +1230,7 @@
             }
         });
 
-        document.getElementById('closeSearch').addEventListener('click', function () {
+        document.getElementById('closeSearch').addEventListener('click', function() {
             const container = document.getElementById('searchInputContainer');
             container.classList.add('opacity-0');
             setTimeout(() => {
@@ -1421,7 +1238,7 @@
             }, 300);
         });
 
-        document.addEventListener('click', function (e) {
+        document.addEventListener('click', function(e) {
             const searchContainer = document.getElementById('searchInputContainer');
             const searchButton = document.getElementById('searchButton');
 
@@ -1446,7 +1263,7 @@
             }, 300);
         });
         // Header scroll effect
-        window.addEventListener('scroll', function () {
+        window.addEventListener('scroll', function() {
             const header = document.querySelector('header');
             if (window.scrollY > 50) {
                 header.classList.add('bg-white/90', 'backdrop-blur-md', 'shadow-sm');
@@ -1502,7 +1319,7 @@
 
         // Event listeners
         if (hamburger) {
-            hamburger.addEventListener('click', function (e) {
+            hamburger.addEventListener('click', function(e) {
                 e.stopPropagation();
                 if (mobileMenu.classList.contains('hidden')) {
                     openMobileMenu();
@@ -1523,21 +1340,21 @@
         // Close menu when clicking on menu links (except dropdown buttons)
         const menuLinks = document.querySelectorAll('#mobileMenu nav a');
         menuLinks.forEach(link => {
-            link.addEventListener('click', function () {
+            link.addEventListener('click', function() {
                 // Close menu after a short delay to allow for navigation
                 setTimeout(closeMobileMenuFunc, 150);
             });
         });
 
         // Close menu on window resize if screen becomes large
-        window.addEventListener('resize', function () {
+        window.addEventListener('resize', function() {
             if (window.innerWidth >= 1024 && !mobileMenu.classList.contains('hidden')) {
                 closeMobileMenuFunc();
             }
         });
 
         // Handle escape key to close menu
-        document.addEventListener('keydown', function (e) {
+        document.addEventListener('keydown', function(e) {
             if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
                 closeMobileMenuFunc();
             }
@@ -1545,7 +1362,7 @@
 
         // Prevent menu panel clicks from closing the menu
         if (mobileMenuPanel) {
-            mobileMenuPanel.addEventListener('click', function (e) {
+            mobileMenuPanel.addEventListener('click', function(e) {
                 e.stopPropagation();
             });
         }
@@ -1557,7 +1374,9 @@
                     entry.target.classList.add('fade-in');
                 }
             });
-        }, { threshold: 0.1 });
+        }, {
+            threshold: 0.1
+        });
 
         document.querySelectorAll('.event-card, .gallery-item, .section-divider').forEach(el => {
             observer.observe(el);
