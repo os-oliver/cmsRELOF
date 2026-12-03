@@ -89,7 +89,7 @@ class ObrasciPageBuilder extends BasePageBuilder
 CSS;
 
     protected string $topBar = <<<'PHP'
-function renderTopbar(array $categories, string $searchValue = '', ?int $selectedCategoryId = null, array $texts = []): string
+function renderTopbar(array $categories, $locale, string $searchValue = '', int|string|null $selectedCategoryId = null, array $texts = []): string
 {
     $safeSearchValue = htmlspecialchars($searchValue, ENT_QUOTES, 'UTF-8');
 
@@ -111,10 +111,11 @@ function renderTopbar(array $categories, string $searchValue = '', ?int $selecte
             <option value=''>{$texts['all_categories']}</option>";
 
     foreach ($categories as $cat) {
-        $id = htmlspecialchars($cat['id'], ENT_QUOTES, 'UTF-8');
-        $name = htmlspecialchars($cat['name'], ENT_QUOTES, 'UTF-8');
+        $translations = $cat['translations'];
+        $code = $cat['option_value'];
+        $name = $translations[$locale] ?? $translations['sr'];
         $selected = ($selectedCategoryId == $cat['id']) ? 'selected' : '';
-        $html .= "<option value='{$id}' {$selected}>{$name}</option>";
+        $html .= "<option value='{$code}' {$selected}>{$name}</option>";
     }
 
     $html .= "</select></div></form>";
@@ -126,7 +127,7 @@ PHP;
     protected string $cardTemplate = <<<'HTML'
     $cardTemplate = <<<'PHP'
         <div class="glass-card rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden group transform hover:-translate-y-1">
-            <div class="p-6">
+            <div class="p-6 flex flex-col h-full">
                 <div class="flex items-start justify-between mb-4">
                     <div class="flex items-center gap-3">
                         <div class="w-12 h-12 flex items-center justify-center rounded-xl bg-primary text-white text-2xl shadow-sm">
@@ -143,10 +144,10 @@ PHP;
                 </h3>
 
                 <div class="mb-4 p-4 bg-gray-50 rounded-xl border border-gray-100">
-                    <p class="text-sm text-gray-700 leading-relaxed line-clamp-4">{{opis}}</p>
+                    <p class="text-sm text-gray-700 leading-relaxed line-clamp-2">{{opis}}</p>
                 </div>
 
-                <div class="flex gap-2">
+                <div class="flex gap-2 mt-auto">
                     {{downloadButton}}
                 </div>
             </div>
@@ -160,7 +161,7 @@ HTML;
     $item = HashMapTransformer::remapToOldItemStructure($item, $locale);
     $naziv = htmlspecialchars($item['fields']['naziv'][$locale] ?? '', ENT_QUOTES, 'UTF-8');
     $opis = htmlspecialchars(mb_substr($item['fields']['kratakOpis'][$locale] ?? '', 0, $descMaxLength), ENT_QUOTES, 'UTF-8');
-    $kategorija = htmlspecialchars($item['category']['content'] ?? '', ENT_QUOTES, 'UTF-8');
+    $kategorija = htmlspecialchars($item['fields']['main_category'][$locale] ?? '', ENT_QUOTES, 'UTF-8');
     $dokument = htmlspecialchars($item['image'] ?? '', ENT_QUOTES, 'UTF-8');
     $itemId = htmlspecialchars($item['id'] ?? '', ENT_QUOTES, 'UTF-8');
 
@@ -265,7 +266,7 @@ PHP;
             <p class="text-gray-600">Preuzmite potrebne obrasce za podnošenje zahteva</p>
         </div>
 
-        <?php echo renderTopbar($categories, $search, $categoryId, $texts); ?>
+        <?php echo renderTopbar($categories, $locale, $search, $categoryId, $texts); ?>
 
         <div class="forms-grid">
             <?php
@@ -296,7 +297,7 @@ HTML;
         $additionalPHP = <<<'PHP'
 use App\Models\Content;
 use App\Controllers\LanguageMapperController;
-use App\Models\GenericCategory;
+use App\Models\ContentType;
 use App\Utils\HashMapTransformer;
 
 if (session_status() === PHP_SESSION_NONE) {
@@ -324,7 +325,7 @@ $categoryId = isset($_GET['category']) && $_GET['category'] !== ''
     : null;
 $search = $_GET['search'] ?? '';
 
-$categories = GenericCategory::fetchAll($slug, $locale);
+$categories = ContentType::fetchMainCategoriesByContentTypeCode($slug, true);
 $itemsList = $slug
     ? (new Content())->fetchListData($slug, $search, $currentPage, $itemsPerPage, $categoryId, $locale)
     : ['success' => false, 'items' => []];
