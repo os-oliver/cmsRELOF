@@ -929,7 +929,7 @@
 
                 <!-- Dugmad -->
                 <div class="flex flex-wrap gap-4">
-                    <a href="/0-nama/misija"
+                    <a href="/o-nama/misija"
                         class="group inline-flex items-center gap-2 bg-primary text-background
                             px-8 py-4 rounded-full text-lg font-semibold shadow-lg shadow-primary/30
                             hover:bg-primary_hover hover:-translate-y-0.5 transition-all">
@@ -1047,10 +1047,10 @@
                         <div class="absolute inset-0 bg-gradient-to-t from-primary_text/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                     </a>
                     <div class="p-5 w-3/4">
-                        <h3 class="text-primary_text font-heading text-2xl group-hover:text-accent transition-colors">
-                            <p id="g-title" class="text-3xl">Lorem ipsum</p>
+                        <h3 class="font-heading text-2xl transition-colors">
+                            <p id="g-title" class="text-3xl text-primary_text">Lorem ipsum</p>
                         </h3>
-                        <p id="g-description" class="mt-3 mb-4">
+                        <p id="g-description" class="mt-3 mb-4 text-secondary_text">
                             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
                         </p>
                     </div>
@@ -1066,10 +1066,10 @@
                         <div class="absolute inset-0 bg-gradient-to-t from-primary_text/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                     </a>
                     <div class="p-5 w-3/4">
-                        <h3 class="text-primary_text font-heading text-2xl group-hover:text-accent transition-colors">
-                            <p class="text-3xl">Lorem ipsum</p>
+                        <h3 class="font-heading text-2xl group-hover:text-accent transition-colors">
+                            <p class="text-3xl text-primary_text">Lorem ipsum</p>
                         </h3>
-                        <p class="mt-3 mb-4">
+                        <p class="mt-3 mb-4 text-secondary_text">
                             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
                         </p>
                     </div>
@@ -1086,9 +1086,9 @@
                     </a>
                     <div class="p-5 w-3/4">
                         <h3 class="text-primary_text font-heading text-2xl group-hover:text-accent transition-colors">
-                            <p class="text-3xl">Lorem ipsum</p>
+                            <p class="text-3xl text-primary_text">Lorem ipsum</p>
                         </h3>
-                        <p class="mt-3 mb-4">
+                        <p class="mt-3 mb-4 text-secondary_text">
                             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
                         </p>
                     </div>
@@ -1105,9 +1105,9 @@
                     </a>
                     <div class="p-5 w-3/4">
                         <h3 class="text-primary_text font-heading text-2xl group-hover:text-accent transition-colors">
-                            <p class="text-3xl">Lorem ipsum</p>
+                            <p class="text-3xl text-primary_text">Lorem ipsum</p>
                         </h3>
-                        <p class="mt-3 mb-4">
+                        <p class="mt-3 mb-4 text-secondary_text">
                             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
                         </p>
                     </div>
