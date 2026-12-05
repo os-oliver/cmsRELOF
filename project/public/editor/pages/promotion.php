@@ -31,19 +31,19 @@ $colorKeys = [
 // Predefinisane color palete
 $colorPalettes = [
     'default' => [
-        'name' => 'Plava (Default)',
+        'name' => 'Zelena/Žuta (Default)',
         'colors' => [
-            'primary' => '#3B82F6',
-            'primary_hover' => '#2563EB',
-            'secondary' => '#64748B',
-            'secondary_hover' => '#475569',
-            'accent' => '#8B5CF6',
-            'accent_hover' => '#7C3AED',
-            'primary_text' => '#1E293B',
-            'secondary_text' => '#64748B',
-            'background' => '#FFFFFF',
-            'secondary_background' => '#F8FAFC',
-            'surface' => '#F1F5F9'
+            'primary'=> '#344B3A',
+            'primary_hover'=> '#263A2D',
+            'secondary'=> '#D69A27',
+            'secondary_hover'=> '#B9821E',
+            'accent'=> '#F2C94C',
+            'accent_hover'=> '#E5B832',
+            'primary_text'=> '#302D24',
+            'secondary_text'=> '#716B5D',
+            'background'=> '#F5F0E4',
+            'secondary_background'=> '#EAE2D1',
+            'surface'=> '#FFFCF5'
         ]
     ],
     'green' => [

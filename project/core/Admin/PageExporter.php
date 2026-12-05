@@ -38,6 +38,7 @@ use App\Admin\PageBuilders\GalleryPageBuilder;
 use App\Admin\PageBuilders\ContactPageBuilder;
 use App\Admin\PageBuilders\DocumentsPageBuilder;
 use App\Admin\PageBuilders\BasicPageBuilder;
+use App\Admin\PageBuilders\BibliotekaPageBuilder;
 use App\Admin\PageBuilders\CenovnikPageBuilder;
 use App\Admin\PageBuilders\EventsPageBuilder;
 use App\Admin\PageBuilders\IstorijatPageBuilder;
@@ -50,8 +51,10 @@ use App\Admin\PageBuilders\TimoviPageBuilder;
 use App\Admin\PageBuilders\UpisPageBuilder;
 use App\Admin\PageBuilders\RepertoarPageBuilder;
 use App\Admin\PageBuilders\FAQPageBuilder;
+use App\Admin\PageBuilders\ManifestacijePageBuilder;
 use App\Admin\PageBuilders\PublikacijePageBuilder;
 use App\Admin\PageBuilders\SeminarPageBuilder;
+use App\Admin\PageBuilders\ZiselPageBuilder;
 use App\Utils\Config;
 use DOMDocument;
 use DOMNode;
@@ -702,7 +705,7 @@ class PageExporter
             case 'destinacije':
                 return new DestinacijePageBuilder('Destinacije');
             case 'manifestacije':
-                return new DynamicPageBuilder('Manifestacije');
+                return new ManifestacijePageBuilder('Manifestacije');
             case 'smestaj':
                 return new DynamicPageBuilder('Smestaj');
             case 'aktivnosti':
@@ -763,6 +766,10 @@ class PageExporter
                 return new DynamicPageBuilder('Filmovi');
             case 'donacije-i-podrska':
                 return new DynamicPageBuilder('Donacije I Podrska');
+            case 'biblioteka':
+                    return new BibliotekaPageBuilder('Biblioteka', $this->data);
+            case 'zisel':
+                    return new ZiselPageBuilder('Zisel', $this->data);
             default:
                 return new BasicPageBuilder($name, $this->data);
         }
@@ -882,6 +889,10 @@ class PageExporter
             return 'koncerti';
         }elseif (strpos($name, 'filmovi') !== false) {
             return 'filmovi';
+        }elseif (strpos($name, 'biblioteka') !== false) {
+            return 'biblioteka';
+        }elseif (strpos($name, 'zisel') !== false) {
+            return 'zisel';
         }
 
         return 'basic';

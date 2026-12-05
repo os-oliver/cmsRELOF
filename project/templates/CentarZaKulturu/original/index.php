@@ -307,14 +307,9 @@
                     </button>
                 </div>
                 <nav id="navBarIDm" class="space-y-4">
-                    <a data-page="Pocetna" href="#"
-                        class="flex items-center py-3 px-4 text-primary_text hover:text-accent hover:bg-surface rounded-lg transition-all">
-                        <i class="fas fa-home mr-3 text-primary"></i>Početna
-                    </a>
-
                     <div class="mobile-dropdown">
                         <button
-                            class="flex items-center justify-between w-full py-3 px-4 text-primary_text hover:text-accent hover:bg-surface rounded-lg transition-all"
+                            class="flex items-center justify-between w-full py-3 px-4 text-primary_text hover:text-accent rounded-lg transition-all"
                             id="mobileAboutToggle">
                             <div class="flex items-center">
                                 <i class="fas fa-info-circle mr-3 text-secondary"></i>O nama
@@ -323,10 +318,6 @@
                                 id="mobileAboutIcon"></i>
                         </button>
                         <div class="ml-6 mt-2 space-y-2 hidden" id="mobileAboutMenu">
-                            <a data-page="Uvod" href="#"
-                                class="flex items-center py-2 px-4 text-sm text-primary_text hover:text-accent transition-colors">
-                                <i class="fas fa-book mr-2 text-primary"></i>Uvod
-                            </a>
                             <a data-page="Misija i vizija" href="#"
                                 class="flex items-center py-2 px-4 text-sm text-primary_text hover:text-accent transition-colors">
                                 <i class="fas fa-flag mr-2 text-secondary"></i>Misija i vizija
@@ -335,78 +326,55 @@
                                 class="flex items-center py-2 px-4 text-sm text-primary_text hover:text-accent transition-colors">
                                 <i class="fas fa-history mr-2 text-secondary"></i>Istorijat
                             </a>
-                            <a data-page="Rukovodstvo" href="#"
+                            <a data-page="Uvod" href="#"
                                 class="flex items-center py-2 px-4 text-sm text-primary_text hover:text-accent transition-colors">
-                                <i class="fas fa-users-cog mr-2 text-secondary"></i>Rukovodstvo
+                                <i class="fas fa-book mr-2 text-primary"></i>Biblioteka
                             </a>
-                            <a data-page="OrganizacionaStruktura" href="#"
+                            <a data-page="Uvod" href="#"
                                 class="flex items-center py-2 px-4 text-sm text-primary_text hover:text-accent transition-colors">
-                                <i class="fas fa-sitemap mr-2 text-secondary"></i>Organizaciona struktura
+                                <i class="fas fa-clapperboard mr-2 text-primary"></i>Žisel
                             </a>
-
-                            <a data-page="Objekat" href="#"
+                            <a href="#"
                                 class="flex items-center py-2 px-4 text-sm text-primary_text hover:text-accent transition-colors">
-                                <i class="fas fa-building mr-2 text-secondary"></i>Objekat
+                                <i class="fas fa-users-cog mr-2 text-velvet"></i>Organi upravljanja
                             </a>
-                            <a data-page="Donacije i podrška" href="#"
+                            <a href="#"
                                 class="flex items-center py-2 px-4 text-sm text-primary_text hover:text-accent transition-colors">
-                                <i class="fas fa-hand-holding-heart mr-2 text-secondary"></i>Donacije i podrška
+                                <i class="fas fa-sitemap mr-2 text-terracotta"></i>Organizaciona struktura
                             </a>
-                            <a data-page="Partneri" href="#"
+                            <a href="#"
                                 class="flex items-center py-2 px-4 text-sm text-primary_text hover:text-accent transition-colors">
-                                <i class="fas fa-handshake mr-2 text-secondary"></i>Partneri
+                                <i class="fas fa-bullhorn mr-2 text-tomato_red"></i>Informacije
                             </a>
                         </div>
                     </div>
 
-                    <a data-page="Ansambl" href="#"
-                        class="flex items-center py-3 px-4 text-primary_text hover:text-accent hover:bg-surface rounded-lg transition-all">
-                        <i class="fas fa-users mr-3 text-primary"></i>Ansambl
+                    <a data-page="Vesti" href="#"
+                        class="flex items-center py-3 px-4 text-primary_text hover:text-accent rounded-lg transition-all">
+                        <i class="fas fa-newspaper mr-2 text-primary"></i>Vesti
                     </a>
 
-                    <a data-page="Projekti" href="#"
-                        class="flex items-center py-3 px-4 text-primary_text hover:text-accent hover:bg-surface rounded-lg transition-all">
-                        <i class="fas fa-project-diagram mr-3 text-primary"></i>Projekti
+                    <a data-page="Dogadjaji" href="#"
+                        class="flex items-center py-3 px-4 text-primary_text hover:text-accent rounded-lg transition-all">
+                        <i class="fas fa-calendar-days mr-2 text-secondary"></i>Događaji
+                    </a>
+                    <a data-page="Manifestacije" href="#"
+                        class="flex items-center py-3 px-4 text-primary_text hover:text-accent rounded-lg transition-all">
+                        <i class="fas fa-champagne-glasses mr-2 text-secondary"></i>Manifestacije
                     </a>
 
                     <a data-page="Galerija" href="#"
-                        class="flex items-center py-3 px-4 text-primary_text hover:text-accent hover:bg-surface rounded-lg transition-all">
+                        class="flex items-center py-3 px-4 text-primary_text hover:text-accent rounded-lg transition-all">
                         <i class="fas fa-images mr-3 text-secondary"></i>Galerija
                     </a>
 
                     <a data-page="Dokumenti" href="#"
-                        class="flex items-center py-3 px-4 text-primary_text hover:text-accent hover:bg-surface rounded-lg transition-all">
+                        class="flex items-center py-3 px-4 text-primary_text hover:text-accent rounded-lg transition-all">
                         <i class="fas fa-folder-open mr-3 text-secondary"></i>Dokumenti
                     </a>
 
-                    <div class="mobile-dropdown">
-                        <button
-                            class="flex items-center justify-between w-full py-3 px-4 text-primary_text hover:text-accent hover:bg-surface rounded-lg transition-all"
-                            id="mobileActivitiesToggle">
-                            <div class="flex items-center">
-                                <i class="fas fa-bullhorn mr-3 text-primary"></i>Aktivnosti
-                            </div>
-                            <i class="fas fa-chevron-down text-sm transition-transform duration-200"
-                                id="mobileActivitiesIcon"></i>
-                        </button>
-                        <div class="ml-6 mt-2 space-y-2 hidden" id="mobileActivitiesMenu">
-                            <a data-page="Vesti" href="#"
-                                class="flex items-center py-2 px-4 text-sm text-primary_text hover:text-accent transition-colors">
-                                <i class="fas fa-newspaper mr-2 text-primary"></i>Vesti
-                            </a>
-                            <a data-page="Dogadjaji" href="#"
-                                class="flex items-center py-2 px-4 text-sm text-primary_text hover:text-accent transition-colors">
-                                <i class="fas fa-calendar-alt mr-2 text-secondary"></i>Događaji
-                            </a>
-                            <a data-page="Ankete" href="#"
-                                class="flex items-center py-2 px-4 text-sm text-primary_text hover:text-accent transition-colors">
-                                <i class="fas fa-poll mr-2 text-secondary"></i>Ankete
-                            </a>
-                        </div>
-                    </div>
-
                     <a data-page="Kontakt" href="#"
-                        class="flex items-center py-3 px-4 text-primary_text hover:text-accent hover:bg-surface rounded-lg transition-all">
+                        class="flex items-center py-3 px-4 text-primary_text hover:text-accent rounded-lg transition-all">
                         <i class="fas fa-address-book mr-3 text-secondary"></i>Kontakt
                     </a>
                 </nav>
@@ -422,45 +390,27 @@
         </button>
     </div>
 
-    <header
-        class="fixed w-full z-50 transition-all duration-300 py-2 sm:py-3 backdrop-blur-md shadow-lg bg-secondary_background/95 border-b border-surface">
-        <div class="px-3 sm:px-4 lg:px-6 flex justify-between items-center">
+    <header class="fixed w-full z-50 transition-all duration-300 py-3 backdrop-blur-md shadow-sm bg-background">
+        <div class="container mx-auto flex justify-between items-center">
             <!-- Logo Section -->
-            <div class="flex items-center space-x-3 flex-shrink-0">
-                <!-- Logo ikonica -->
-                <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white">
-                    <img class="img-logo" src="" />
+            <a href="/" class="flex items-center space-x-3 flex-shrink-0">
+                <div class="w-16 h-16 rounded-xl flex items-center justify-center text-white text-2xl mr-2">
+                    <img src="" alt="" style="width:75px;height:auto;" />
                 </div>
-
-                <!-- Tekst za desktop -->
                 <div class="hidden sm:block">
-                    <h1
-                        class="text-sm sm:text-base lg:text-lg font-heading text-primary_text font-bold tracking-wide leading-tight">
-                        KULTURNI CENTAR
-                    </h1>
-                    <p
-                        class="text-xs sm:text-xs lg:text-sm text-secondary tracking-widest hidden md:block opacity-80 font-medium">
-                        CENTAR ZA UMETNOST I BAŠTINU
-                    </p>
+                    <h1 class="text-xl font-heading text-primary font-bold tracking-wider">Dom kulture "Vuk Karadžić"</h1>
+                    <p class="text-xs text-barn_red tracking-widest hidden md:block">Omoljica</p>
                 </div>
-
-                <!-- Tekst za mobilni -->
                 <div class="block sm:hidden">
-                    <h1 class="text-xs sm:text-sm font-heading text-primary_text font-bold tracking-wide">NEXUS</h1>
+                    <h1 class="text-lg font-heading text-primary font-bold">Dom kulture Omoljica</h1>
                 </div>
-            </div>
+            </a>
 
             <!-- Desktop Navigation -->
             <nav id="navBarID" class="hidden lg:flex items-center space-x-1 xl:space-x-3">
-                <a href="#"
-                    class="nav-link text-primary_text font-semibold hover:text-accent transition-all duration-200 flex items-center px-3 py-2 rounded-lg hover:bg-surface group">
-                    <i class="fas fa-home mr-2 text-primary group-hover:text-accent transition-colors text-sm"></i>
-                    <span class="hidden xl:inline text-sm">Početna</span>
-                </a>
-
                 <div class="dropdown relative group">
                     <button
-                        class="nav-link text-primary_text font-semibold hover:text-accent transition-all duration-200 flex items-center px-3 py-2 rounded-lg hover:bg-surface group">
+                        class="nav-link text-primary_text font-semibold hover:text-accent transition-all duration-200 flex items-center px-3 py-2 rounded-lg group">
                         <i
                             class="fas fa-info-circle mr-2 text-secondary group-hover:text-accent transition-colors text-sm"></i>
                         <span class="hidden xl:inline text-sm">O nama</span>
@@ -471,11 +421,6 @@
                         class="dropdown-menu absolute top-full left-1/2 transform -translate-x-1/2 min-w-max max-w-xs w-auto bg-secondary_background rounded-xl shadow-2xl border border-surface opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50 py-3 backdrop-blur-sm">
                         <a href="#" static="true"
                             class="dropdown-item flex items-center px-5 py-3 hover:text-accent text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-book mr-3 text-accent flex-shrink-0 w-4 text-sm"></i>
-                            <span class="font-medium">Uvod</span>
-                        </a>
-                        <a href="#" static="true"
-                            class="dropdown-item flex items-center px-5 py-3 hover:text-accent text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
                             <i class="fas fa-flag mr-3 text-accent flex-shrink-0 w-4 text-sm"></i>
                             <span class="font-medium">Misija i vizija</span>
                         </a>
@@ -484,101 +429,72 @@
                             <i class="fas fa-history mr-3 text-accent flex-shrink-0 w-4 text-sm"></i>
                             <span class="font-medium">Istorijat</span>
                         </a>
+                        <a href="#" static="true"
+                            class="dropdown-item flex items-center px-5 py-3 hover:text-accent text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
+                            <i class="fas fa-book mr-3 text-accent flex-shrink-0 w-4 text-sm"></i>
+                            <span class="font-medium">Biblioteka</span>
+                        </a>
+                        <a href="#" static="true"
+                            class="dropdown-item flex items-center px-5 py-3 hover:text-accent text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
+                            <i class="fas fa-clapperboard mr-3 text-accent flex-shrink-0 w-4 text-sm"></i>
+                            <span class="font-medium">Žisel</span>
+                        </a>
                         <a href="#"
                             class="dropdown-item flex items-center px-5 py-3 hover:text-accent text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
                             <i class="fas fa-users-cog mr-3 text-accent flex-shrink-0 w-4 text-sm"></i>
-                            <span class="font-medium">Rukovodstvo</span>
+                            <span class="font-medium">Organi upravljanja</span>
                         </a>
                         <a href="#"
                             class="dropdown-item flex items-center px-5 py-3 hover:text-accent text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
                             <i class="fas fa-sitemap mr-3 text-accent flex-shrink-0 w-4 text-sm"></i>
                             <span class="font-medium">Organizaciona struktura</span>
                         </a>
-
-                        <a href="#" static="true"
+                        <a href="#"
                             class="dropdown-item flex items-center px-5 py-3 hover:text-accent text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-building mr-3 text-accent flex-shrink-0 w-4 text-sm"></i>
-                            <span class="font-medium">Objekat</span>
-                        </a>
-                        <a href="#" static="true"
-                            class="dropdown-item flex items-center px-5 py-3 hover:text-accent text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-hand-holding-heart mr-3 text-accent flex-shrink-0 w-4 text-sm"></i>
-                            <span class="font-medium">Donacije i podrška</span>
-                        </a>
-                        <a href="#" static="true"
-                            class="dropdown-item flex items-center px-5 py-3 hover:text-accent text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-handshake mr-3 text-accent flex-shrink-0 w-4 text-sm"></i>
-                            <span class="font-medium">Partneri</span>
+                            <i class="fas fa-bullhorn mr-3 text-accent flex-shrink-0 w-4 text-sm"></i>
+                            <span class="font-medium">Informacije</span>
                         </a>
                     </div>
                 </div>
-
-
-
                 <a href="#"
-                    class="nav-link text-primary_text font-semibold hover:text-accent transition-all duration-200 flex items-center px-3 py-2 rounded-lg hover:bg-surface group">
-                    <i
-                        class="fas fa-users mr-2 text-primary group-hover:text-accent transition-colors text-sm"></i>
-                    <span class="hidden xl:inline text-sm">Ansambl</span>
+                    class="nav-link text-primary_text font-semibold hover:text-accent transition-all duration-200 flex items-center px-3 py-2 rounded-lg group">
+                    <i class="fas fa-newspaper mr-2 text-secondary group-hover:text-accent transition-colors text-sm"></i>
+                    <span class="font-medium">Vesti</span>
                 </a>
 
                 <a href="#"
-                    class="nav-link text-primary_text font-semibold hover:text-accent transition-all duration-200 flex items-center px-3 py-2 rounded-lg hover:bg-surface group">
-                    <i
-                        class="fas fa-project-diagram mr-2 text-primary group-hover:text-accent transition-colors text-sm"></i>
-                    <span class="hidden xl:inline text-sm">Projekti</span>
+                    class="nav-link text-primary_text font-semibold hover:text-accent transition-all duration-200 flex items-center px-3 py-2 rounded-lg group">
+                    <i class="fas fa-calendar-days mr-2 text-secondary group-hover:text-accent transition-colors text-sm"></i>
+                    <span class="font-medium">Događaji</span>
                 </a>
+
                 <a href="#"
-                    class="nav-link text-primary_text font-semibold hover:text-accent transition-all duration-200 flex items-center px-3 py-2 rounded-lg hover:bg-surface group">
+                    class="nav-link text-primary_text font-semibold hover:text-accent transition-all duration-200 flex items-center px-3 py-2 rounded-lg group">
+                    <i class="fas fa-champagne-glasses mr-2 text-secondary group-hover:text-accent transition-colors text-sm"></i>
+                    <span class="font-medium">Manifestacije</span>
+                </a>
+
+                <a href="#"
+                    class="nav-link text-primary_text font-semibold hover:text-accent transition-all duration-200 flex items-center px-3 py-2 rounded-lg group">
                     <i
                         class="fas fa-images mr-2 text-secondary group-hover:text-accent transition-colors text-sm"></i>
                     <span class="hidden xl:inline text-sm">Galerija</span>
                 </a>
                 <a href="#"
-                    class="nav-link text-primary_text font-semibold hover:text-accent transition-all duration-200 group flex items-center px-3 py-2 rounded-lg hover:bg-surface">
+                    class="nav-link text-primary_text font-semibold hover:text-accent transition-all duration-200 flex items-center px-3 py-2 rounded-lg group">
                     <i
                         class="fas fa-folder-open mr-2 text-secondary group-hover:text-accent transition-colors text-sm"></i>
                     <span class="hidden xl:inline text-sm">Dokumenti</span>
                 </a>
-                <div class="dropdown relative group">
-                    <button
-                        class="nav-link text-primary_text font-semibold hover:text-accent transition-all duration-200 flex items-center px-3 py-2 rounded-lg hover:bg-surface group">
-                        <i
-                            class="fas fa-bullhorn mr-2 text-primary group-hover:text-accent transition-colors text-sm"></i>
-                        <span class="hidden xl:inline text-sm">Aktivnosti</span>
-                        <i
-                            class="fas fa-chevron-down ml-1 text-xs group-hover:rotate-180 transition-transform duration-200"></i>
-                    </button>
-
-                    <div
-                        class="dropdown-menu absolute top-full left-1/2 transform -translate-x-1/2 min-w-max max-w-xs w-auto bg-secondary_background rounded-xl shadow-2xl border border-surface opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50 py-3 backdrop-blur-sm">
-
-                        <a href="#"
-                            class="dropdown-item flex items-center px-5 py-3 hover:text-accent text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-newspaper mr-3 text-accent flex-shrink-0 w-4 text-sm"></i>
-                            <span class="font-medium">Vesti</span>
-                        </a>
-
-                        <a href="#"
-                            class="dropdown-item flex items-center px-5 py-3 hover:text-accent text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-calendar-alt mr-3 text-accent flex-shrink-0 w-4 text-sm"></i>
-                            <span class="font-medium">Događaji</span>
-                        </a>
-
-                        <a href="#"
-                            class="dropdown-item flex items-center px-5 py-3 hover:text-accent text-sm whitespace-nowrap transition-all duration-200 rounded-lg mx-2">
-                            <i class="fas fa-poll mr-3 text-accent flex-shrink-0 w-4 text-sm"></i>
-                            <span class="font-medium">Ankete</span>
-                        </a>
-                    </div>
-
-                </div>
 
                 <a href="#"
-                    class="nav-link text-primary_text font-semibold hover:text-accent transition-all duration-200 flex items-center px-3 py-2 rounded-lg hover:bg-surface group">
+                    class="nav-link text-primary_text font-semibold hover:text-accent transition-all duration-200 flex items-center px-3 py-2 rounded-lg group">
                     <i
                         class="fas fa-address-book mr-2 text-secondary group-hover:text-accent transition-colors text-sm"></i>
                     <span class="hidden xl:inline text-sm">Kontakt</span>
+                </a>
+                <a href="#" class="hidden">
+                    Ankete
                 </a>
 
                 <?php
@@ -661,127 +577,118 @@
     </header>
 
     <!-- Enhanced Hero Section -->
-    <section
-        class="relative min-h-screen flex items-center overflow-hidden pt-16 bg-gradient-to-br from-background to-secondary_background">
-        <!-- Decorative background elements -->
-        <div class="absolute inset-0 z-0">
-            <!-- Floating paint elements -->
-            <div
-                class="absolute top-20 left-10 w-80 h-40 bg-primary opacity-15 transform rotate-12 rounded-full animate-float">
-            </div>
-            <div class="absolute bottom-40 right-20 w-64 h-32 bg-secondary opacity-10 transform -rotate-6 rounded-full animate-float"
-                style="animation-delay: 1s;"></div>
-            <div class="absolute top-1/3 left-1/4 w-64 h-64 bg-accent opacity-10 animate-float"
-                style="animation-delay: 2s;"></div>
-            <div class="absolute top-1/2 right-1/3 w-32 h-32 bg-secondary opacity-10 rounded-full animate-float"
-                style="animation-delay: 3s;"></div>
 
-            <!-- Pattern overlay -->
-            <div class="absolute inset-0 opacity-10"
-                style="background-image: radial-gradient(#1f2937 1px, transparent 1px); background-size: 20px 20px;">
-            </div>
 
-            <!-- Paint splatters -->
-            <div class="absolute top-1/4 right-1/5 w-24 h-24 bg-secondary opacity-10 rounded-full"
-                style="clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);"></div>
-            <div class="absolute bottom-1/3 left-1/6 w-20 h-20 bg-primary opacity-10"
-                style="clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 18% 100%, 0% 38%);"></div>
-        </div>
+    <section class="relative overflow-hidden bg-background py-16 md:py-20 lg:py-24">
+        <div class="mx-auto max-w-7xl px-6 lg:px-8">
+            <div class="grid items-center gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-8">
 
-        <div class="container max-w-full mx-10 px-4 py-24 relative z-10">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                <div class="max-w-2xl">
-                    <div class="mb-8">
-                        <span
-                            class="inline-block bg-surface text-primary_text px-4 py-1 rounded-full text-sm font-medium mb-6">
-                            <i class="fas fa-star mr-2 text-accent"></i>Istaknuto ovog meseca
+                <!-- Left: Text -->
+                <div class="relative z-10 max-w-xl">
+                    <div class="mb-6 flex items-center gap-3">
+                        <span class="h-px w-10 bg-secondary"></span>
+                        <span class="text-sm font-semibold uppercase tracking-[0.18em] text-primary">
+                            Dom kulture „Vuk Karadžić“ · Omoljica
                         </span>
-                        <h1 class="text-5xl md:text-6xl font-heading font-bold leading-tight text-primary_text mb-6">
-                            <span class="block artistic-underline">Mesto gde se umetnost, film i</span>
-                            <span class="block text-primary mt-2">kultura susreću</span>
-                        </h1>
                     </div>
 
-                    <div class="mb-10 relative pl-6 border-l-4 border-secondary">
-                        <p class="text-xl text-primary_text leading-relaxed max-w-lg mb-6">
-                            Doživite živopisnu spoju vizuelnih umetnosti, nezavisnog filma, pozorišta i kulturne baštine
-                            u našem novom renoviranom prostoru.
-                        </p>
-                        <p class="text-secondary_text italic">
-                            "Kulturni centar je srce zajednice, gde različiti izrazi pronalaze zajednički jezik."
-                            <span class="block font-medium text-accent mt-2">— Elena Rodriguez, Umetnički
-                                direktor</span>
-                        </p>
-                    </div>
+                    <h1 class="text-4xl font-bold leading-tight tracking-tight text-primary_text sm:text-5xl xl:text-6xl">
+                        Mesto gde&nbsp;
+                        <span class="text-primary">kultura živi</span>
+                        &nbsp;i okuplja ljude.
+                    </h1>
 
-                    <!-- Quick links -->
-                    <div class="mt-10 flex flex-wrap gap-3">
-                        <a href="#" class="flex items-center text-secondary_text hover:text-accent transition-colors">
-                            <span class="w-3 h-3 bg-secondary rounded-full mr-2"></span>
-                            Trenutne izložbe
-                        </a>
-                        <a href="#" class="flex items-center text-secondary_text hover:text-accent transition-colors">
-                            <span class="w-3 h-3 bg-primary rounded-full mr-2"></span>
-                            Raspored filmova
-                        </a>
-                        <a href="#" class="flex items-center text-secondary_text hover:text-accent transition-colors">
-                            <span class="w-3 h-3 bg-secondary rounded-full mr-2"></span>
-                            Pozorišne predstave
-                        </a>
-                        <a href="#" class="flex items-center text-secondary_text hover:text-accent transition-colors">
-                            <span class="w-3 h-3 bg-accent rounded-full mr-2"></span>
-                            Muzički događaji
+                    <p class="mt-7 max-w-lg text-lg leading-relaxed text-secondary_text">
+                        Od pozorišnih predstava i muzičkih programa do folklora,
+                        filma i tradicionalnih manifestacija — stvaramo prostor
+                        za susrete, zajedništvo i kulturno stvaralaštvo.
+                    </p>
+
+                    <div class="mt-9">
+                        <a href="/manifestacije"
+                            class="inline-flex items-center gap-2 rounded-lg bg-primary px-6 py-3.5
+                  text-sm font-semibold text-white transition hover:opacity-90">
+                            Pogledajte manifestacije
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4"
+                                fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                                stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
                         </a>
                     </div>
                 </div>
 
-                <!-- Image Gallery -->
-                <div class="relative order-1 lg:order-2">
-                    <!-- Main Image Container -->
-                    <div class="relative w-full h-[500px] lg:h-[600px]">
-                        <!-- Large Featured Image -->
-                        <div
-                            class="slider-item absolute top-0 right-0 w-[70%] h-[65%] rounded-2xl overflow-hidden shadow-2xl transform hover:scale-105 transition-transform duration-500 border-4 border-surface">
-                            <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=800"
-                                alt="Kulturna aktivnost" class="w-full h-full object-cover" />
-                            <div class="absolute inset-0 bg-gradient-to-t from-primary_text/40 to-transparent"></div>
-                        </div>
 
-                        <!-- Small Image Top Left -->
-                        <div
-                            class="absolute top-10 left-0 w-[45%] h-[35%] rounded-2xl overflow-hidden shadow-xl transform hover:scale-105 transition-transform duration-500 border-4 border-surface z-10">
-                            <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=600"
-                                alt="Muzika i umetnost" class="w-full h-full object-cover" />
-                            <div class="absolute inset-0 bg-gradient-to-br from-accent/20 to-transparent"></div>
-                        </div>
+                <!-- Right: Artistic photo collage -->
+                <div class="relative mx-auto w-full max-w-2xl">
 
-                        <!-- Small Image Bottom Left -->
-                        <div
-                            class="absolute bottom-0 left-10 w-[50%] h-[40%] rounded-2xl overflow-hidden shadow-xl transform hover:scale-105 transition-transform duration-500 border-4 border-surface z-10">
-                            <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=600"
-                                alt="Ansambl nastup" class="w-full h-full object-cover" />
-                            <div class="absolute inset-0 bg-gradient-to-tl from-secondary/30 to-transparent"></div>
-                        </div>
+                    <!-- Decorative background shape -->
+                    <div class="absolute right-8 top-10 h-80 w-80 rounded-full bg-accent/40 blur-3xl"></div>
 
-                        <!-- Decorative Elements -->
-                        <div
-                            class="absolute -top-6 -right-6 w-32 h-32 bg-gradient-to-br from-primary to-accent rounded-full opacity-20 blur-2xl">
+                    <!-- Small top-left photo -->
+                    <div class="absolute left-[4%] top-[4%] z-20 w-[34%] rotate-[-7deg]">
+                        <div class="overflow-hidden rounded-[2rem_0.5rem_2rem_0.5rem] border-[6px] border-background shadow-xl">
+                            <img
+                                src="/images/hero-folklor.jpg"
+                                alt="Nastup folklorne sekcije"
+                                class="aspect-[4/5] w-full object-cover" />
                         </div>
-                        <div
-                            class="absolute -bottom-6 -left-6 w-40 h-40 bg-gradient-to-tr from-secondary to-accent rounded-full opacity-20 blur-2xl">
+                        <span class="mt-2 block text-center text-xs font-semibold uppercase tracking-widest text-primary_text">
+                            Porodični dani
+                        </span>
+                    </div>
+
+                    <!-- Main photo -->
+                    <div class="absolute right-[2%] top-[3%] z-10 w-[58%] rotate-[3deg]">
+                        <div class="overflow-hidden rounded-[1rem_3rem_1rem_3rem] border-[7px] border-background shadow-2xl">
+                            <img
+                                src="/images/hero-glavna.jpg"
+                                alt="Kulturni događaj u Domu kulture"
+                                class="aspect-[5/4] w-full object-cover" />
                         </div>
                     </div>
 
+                    <!-- Bottom-left photo -->
+                    <div class="absolute bottom-[5%] left-[1%] z-30 w-[43%] rotate-[4deg]">
+                        <div class="overflow-hidden rounded-[2.5rem_1rem_2.5rem_1rem] border-[6px] border-background shadow-2xl">
+                            <img
+                                src="/images/hero-zisel.jpg"
+                                alt="Foto kino klub Žisel"
+                                class="aspect-[5/4] w-full object-cover" />
+                        </div>
+                        <span class="mt-2 block text-center text-xs font-semibold uppercase tracking-widest text-primary_text">
+                            ŽISEL
+                        </span>
+                    </div>
+
+                    <!-- Bottom-right photo -->
+                    <div class="absolute bottom-[2%] right-[3%] z-20 w-[38%] rotate-[-5deg]">
+                        <div class="overflow-hidden rounded-[1rem_2.5rem_1rem_2.5rem] border-[6px] border-background shadow-xl">
+                            <img
+                                src="/images/hero-muzika.jpg"
+                                alt="Muzički program"
+                                class="aspect-[4/5] w-full object-cover" />
+                        </div>
+                        <span class="mt-2 block text-center text-xs font-semibold uppercase tracking-widest text-primary_text">
+                            Koncerti
+                        </span>
+                    </div>
+
+                    <!-- Small floating photo -->
+                    <div class="absolute right-[34%] top-[47%] z-40 w-[23%] rotate-[8deg]">
+                        <div class="overflow-hidden rounded-[1.5rem] border-[5px] border-background shadow-xl">
+                            <img
+                                src="/images/hero-manifestacije.jpg"
+                                alt="Manifestacija u Omoljici"
+                                class="aspect-square w-full object-cover" />
+                        </div>
+                    </div>
+
+                    <!-- Gives the absolute collage its height -->
+                    <div class="invisible aspect-[5/5.5] w-full"></div>
                 </div>
-            </div>
-        </div>
 
-
-
-        <!-- Scrolling indicator -->
-        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 z-20">
-            <div class="animate-bounce w-8 h-14 rounded-full border-2 border-primary flex justify-center p-1">
-                <div class="w-2 h-2 bg-primary rounded-full animate-pulse"></div>
             </div>
         </div>
     </section>
@@ -794,8 +701,9 @@
             <div class="text-center mb-16">
                 <h2 class="text-4xl font-heading font-bold text-primary_text mb-4 relative inline-block">
                     Predstojeći Događaji
-                    <span
-                        class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-primary to-secondary"></span>
+                    <div
+                        class="absolute -bottom-2 left-0 right-0 h-1 bg-accent rounded-full">
+                    </div>
                 </h2>
                 <p class="text-lg text-secondary_text max-w-2xl mx-auto mt-4">
                     Istražite našu bogatu ponudu kulturnih događaja koji će vas inspirisati i zabaviti
@@ -870,157 +778,6 @@
         </div>
     </section>
 
-
-    <!-- Featured Exhibition Section -->
-    <section id="promocija" class="py-20 bg-gradient-to-br from-background to-primary/10">
-        <div class="container mx-auto px-4">
-            <div class="flex flex-col lg:flex-row items-center gap-12">
-                <div class="lg:w-1/2 relative">
-                    <div class="artistic-frame">
-                        <img src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?auto=format&fit=crop&w=800&q=80"
-                            alt="Featured Exhibition" class="rounded-xl shadow-2xl">
-                    </div>
-                    <div
-                        class="absolute -bottom-6 -right-6 w-32 h-32 bg-accent rounded-full flex items-center justify-center text-white text-5xl font-heading font-bold shadow-xl">
-                        50%
-                    </div>
-                </div>
-                <div class="lg:w-1/2">
-                    <span
-                        class="inline-block bg-surface text-primary_text px-4 py-1 rounded-full text-sm font-medium mb-6">
-                        <i class="fas fa-fire mr-2 text-accent"></i>Specijalna ponuda
-                    </span>
-                    <h2 class="text-4xl font-heading font-bold text-primary_text mb-6">
-                        <span class="block">Retrospektiva</span>
-                        <span class="block text-accent">Miodraga Miće Popovića</span>
-                    </h2>
-                    <p class="text-lg text-primary_text mb-6 leading-relaxed">
-                        Ekskluzivna izložba koja obuhvata najznačajnija dela jednog od najuticajnijih srpskih umetnika
-                        20. veka. Ova retrospektiva predstavlja jedinstvenu priliku da se upoznate sa evolucijom
-                        Popovićevog stvaralaštva kroz pet decenija.
-                    </p>
-                    <div class="flex flex-wrap gap-4 mb-8">
-                        <div class="flex items-center">
-                            <i class="fas fa-calendar-day text-accent text-xl mr-3"></i>
-                            <div>
-                                <p class="text-sm text-secondary_text">Datum</p>
-                                <p class="font-medium">1. jun - 15. jul</p>
-                            </div>
-                        </div>
-                        <div class="flex items-center">
-                            <i class="fas fa-clock text-accent text-xl mr-3"></i>
-                            <div>
-                                <p class="text-sm text-secondary_text">Vreme</p>
-                                <p class="font-medium">10:00 - 20:00</p>
-                            </div>
-                        </div>
-                        <div class="flex items-center">
-                            <i class="fas fa-map-marker-alt text-accent text-xl mr-3"></i>
-                            <div>
-                                <p class="text-sm text-secondary_text">Lokacija</p>
-                                <p class="font-medium">Galerija Savremene Umetnosti</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="flex flex-wrap gap-4">
-                        <button
-                            class="bg-gradient-to-r from-accent to-accent_hover text-white px-8 py-4 rounded-full font-medium hover:opacity-90 transition-all flex items-center shadow-lg">
-                            <i class="fas fa-ticket-alt mr-3"></i>
-                            Rezerviši karte
-                        </button>
-                        <button
-                            class="border-2 border-accent text-accent px-8 py-4 rounded-full font-medium hover:bg-accent/10 transition-all flex items-center">
-                            <i class="fas fa-info-circle mr-3"></i>
-                            Saznaj više
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="Naučni klub" data-elements="Vesti" class="py-20 bg-secondary_background">
-        <div class="container mx-auto px-4">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl font-heading font-bold text-primary_text mb-4 relative inline-block">
-                    Predstojeći Seminari
-                    <span
-                        class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-primary to-secondary"></span>
-                </h2>
-                <p class="text-lg text-secondary_text max-w-2xl mx-auto mt-4">
-                    Ovde se nalaze najnoviji seminari nase institucije
-                </p>
-            </div>
-
-            <div id="Naučni klubCards" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <?php for ($i = 0; $i < 3; $i++): ?>
-                    <div
-                        class="Seminari-card bg-surface rounded-2xl shadow-lg hover:shadow-2xl transition-shadow duration-300 max-w-3xl mx-auto flex overflow-hidden h-64">
-                        <!-- Slika sa leve strane -->
-                        <div class="w-1/3 relative flex-shrink-0">
-                            <img id="g-image"
-                                src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=600&q=80"
-                                alt="Event image"
-                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
-                            <div id="g-naziv"
-                                class="absolute top-3 left-3 bg-primary text-white px-3 py-1 rounded-full text-sm font-bold shadow-md">
-                                Kultura
-                            </div>
-                        </div>
-
-                        <!-- Tekstualni deo -->
-                        <div class="w-2/3 p-6 flex flex-col">
-                            <!-- Naslov i opis -->
-                            <div class="flex-grow mb-4">
-                                <h3 id="g-title"
-                                    class="text-2xl font-heading font-bold text-primary hover:text-primary_hover transition-colors duration-300 mb-2">
-                                    Savremene Perspektive
-                                </h3>
-                                <p id="g-description" class="text-primary_text text-sm leading-relaxed line-clamp-2">
-                                    Radovi mladih umetnika koji istražuju identitet u digitalnom dobu. Inspiracija dolazi iz
-                                    savremenih trendova u umetnosti i tehnologiji.
-                                </p>
-                            </div>
-
-                            <!-- Datum, vreme, lokacija -->
-                            <div class="flex flex-wrap items-center gap-4 text-sm text-secondary_text mb-4">
-                                <div class="flex items-center gap-2">
-                                    <i class="fas fa-calendar-alt text-primary"></i>
-                                    <span id="g-datum" class="font-semibold text-primary_text">30.10.2025</span>
-                                </div>
-                                <div class="flex items-center gap-2">
-                                    <i class="fas fa-clock text-secondary"></i>
-                                    <span id="g-time" class="font-semibold text-primary_text">18:00 - 21:00</span>
-                                </div>
-                                <div class="flex items-center gap-2">
-                                    <i class="fas fa-map-marker-alt text-accent"></i>
-                                    <span id="g-location" class="font-semibold text-primary_text">Galerija Savremene
-                                        Umetnosti</span>
-                                </div>
-                            </div>
-
-                            <!-- CTA dugme -->
-                            <div>
-                                <a id="g-ovise"
-                                    class="bg-primary text-white font-bold py-2 px-6 rounded-lg hover:bg-primary_hover transition-colors duration-300 text-sm">
-                                    Više informacija
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                <?php endfor; ?>
-            </div>
-
-            <div class="text-center mt-12">
-                <a href="/aktivnosti/dogadjaji?category=Seminari" id="eventsView"
-                    class="bg-gradient-to-r from-primary to-primary_hover text-white px-8 py-4 rounded-full font-medium hover:opacity-90 transition-all flex items-center justify-center shadow-lg mx-auto max-w-xs w-auto">
-                    <i class="fas fa-calendar-alt mr-3"></i>
-                    Pogledaj sve Seminaree
-                </a>
-            </div>
-
-        </div>
-    </section>
     <!-- News Section -->
     <section id="vesti" class="py-20 bg-gradient-to-br from-surface to-background">
         <div class="container mx-auto px-4">
@@ -1028,11 +785,11 @@
                 <h2 class="text-4xl font-heading font-bold text-primary_text mb-4 relative inline-block">
                     Najnovije Vesti
                     <div
-                        class="absolute -bottom-2 left-0 right-0 h-1 bg-gradient-to-r from-accent via-primary to-secondary rounded-full">
+                        class="absolute -bottom-2 left-0 right-0 h-1 bg-accent rounded-full">
                     </div>
                 </h2>
                 <p class="text-lg text-secondary_text max-w-2xl mx-auto mt-6">
-                    Budite u toku sa najnovijim dešavanjima iz sveta kulture, obrazovanja i inovacija
+                    Budite u toku sa najnovijim vestima i događajima iz sveta kulture i umetnosti u našem Domu kulture
                 </p>
             </div>
 
@@ -1062,7 +819,7 @@
                             </div>
 
                             <h3 id="g-naslov"
-                                class="text-xl font-heading font-bold text-primary_text mb-3 group-hover:text-accent transition-colors line-clamp-2">
+                                class="text-xl font-heading font-bold text-primary_text mb-3 group-hover:text-primary_hover transition-colors line-clamp-2">
                                 Novi kulturni centar otvara vrata građanima
                             </h3>
 
@@ -1072,7 +829,7 @@
                             </p>
 
                             <a id="g-ovise" href="#"
-                                class="inline-flex items-center text-accent font-semibold hover:gap-3 gap-2 transition-all group/link">
+                                class="inline-flex items-center text-primary font-semibold hover:gap-3 gap-2 transition-all group/link">
                                 Pročitaj više
                                 <i class="fas fa-arrow-right group-hover/link:translate-x-1 transition-transform"></i>
                             </a>
@@ -1096,11 +853,14 @@
     <section id="gallery" class="py-20 bg-secondary_background">
         <div class="container mx-auto px-4">
             <div class="text-center mb-16">
-                <h2 class="text-4xl font-heading font-bold text-primary_text mb-4">
-                    Upoznajte Naš Prostor
+                <h2 class="text-4xl font-heading font-bold text-primary_text mb-4 relative inline-block">
+                    Galerija
+                    <div
+                        class="absolute -bottom-2 left-0 right-0 h-1 bg-accent rounded-full">
+                    </div>
                 </h2>
                 <p class="text-lg text-secondary_text max-w-2xl mx-auto">
-                    Moderni, inspirativni prostori dizajnirani za raznovrsne kulturne aktivnosti
+                    Kolekcija fotografija sa kulturnih događaja, izložbi i manifestacija koje su se održale u našem Domu kulture.
                 </p>
             </div>
 
@@ -1146,53 +906,36 @@
                         <p class="text-sm">Mesto za opuštanje</p>
                     </div>
                 </div>
-                <div class="gallery-item rounded-xl overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1589998059171-988d887df646?auto=format&fit=crop&w=600&q=80"
-                        alt="Library" class="w-full h-full object-cover">
-                    <div class="overlay-content">
-                        <h3 class="font-bold text-lg">Umetnička Biblioteka</h3>
-                        <p class="text-sm">Prostor za čitanje</p>
-                    </div>
-                </div>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="bg-secondary text-surface pt-20 pb-10">
+    <footer class="bg-primary text-surface pt-20 pb-10">
         <div class="container mx-auto px-4">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
                 <div>
                     <div class="flex items-center mb-6">
-                        <div
-                            class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center text-surface mr-3">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
-                                stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-                            </svg>
+                        <div class="w-16 h-16 rounded-xl flex items-center justify-center text-white text-2xl mr-4">
+                            <img src="" alt="" style="width:75px;height:auto;" />
                         </div>
-                        <h3 class="text-xl font-heading font-bold">KULTURNI NEXUS</h3>
+                        <h3 class="text-xl font-heading font-bold">Dom kulture "Vuk Karadžić" Omoljica</h3>
                     </div>
                     <p class="text-surface/80 mb-4">
-                        Centar za umetnost i kulturu koji okuplja kreativce i publiku u srcu Beograda.
+                        Afirmacija kulturnih vrednosti, negovanje tradicionalne kulture, podrška amaterskom stvaralaštvu, promocija savremenih umetnika i uključivanje mladih u aktivnosti Doma kulture.
                     </p>
                     <div class="flex space-x-3">
-                        <a href="#"
+                        <a href="https://www.facebook.com/profile.php?id=61587059536479"
                             class="w-10 h-10 rounded-full bg-secondary/30 hover:bg-secondary flex items-center justify-center text-surface transition-colors">
                             <i class="fab fa-facebook-f"></i>
                         </a>
-                        <a href="#"
+                        <a href="https://www.facebook.com/zisel.ifpf.omoljica/"
+                            class="w-10 h-10 rounded-full bg-secondary/30 hover:bg-secondary flex items-center justify-center text-surface transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/dkomoljica/"
                             class="w-10 h-10 rounded-full bg-secondary/30 hover:bg-secondary flex items-center justify-center text-surface transition-colors">
                             <i class="fab fa-instagram"></i>
-                        </a>
-                        <a href="#"
-                            class="w-10 h-10 rounded-full bg-secondary/30 hover:bg-secondary flex items-center justify-center text-surface transition-colors">
-                            <i class="fab fa-youtube"></i>
-                        </a>
-                        <a href="#"
-                            class="w-10 h-10 rounded-full bg-secondary/30 hover:bg-secondary flex items-center justify-center text-surface transition-colors">
-                            <i class="fab fa-spotify"></i>
                         </a>
                     </div>
                 </div>
@@ -1200,13 +943,10 @@
                 <div>
                     <h4 class="text-lg font-heading font-bold mb-6">Brzi linkovi</h4>
                     <ul class="space-y-3">
-                        <li><a href="asde" class="text-surface/80 hover:text-accent transition-colors">Izložbe</a></li>
-                        <li><a href="#" class="text-surface/80 hover:text-accent transition-colors">Bioskop</a></li>
-                        <li><a href="#" class="text-surface/80 hover:text-accent transition-colors">Pozorište</a></li>
-                        <li><a href="#" class="text-surface/80 hover:text-accent transition-colors">Koncerti</a></li>
-                        <li><a href="#" class="text-surface/80 hover:text-accent transition-colors">Radionice</a></li>
-                        <li><a href="#" class="text-surface/80 hover:text-accent transition-colors">Kalendar
-                                događaja</a></li>
+                        <li><a href="/ankete" class="text-surface/80 hover:text-accent transition-colors">Ankete o zadovoljstvu korisnika</a></li>
+                        <li><a href="/o-nama/zisel" class="text-surface/80 hover:text-accent transition-colors">Žisel</a></li>
+                        <li><a href="/dogadjaji" class="text-surface/80 hover:text-accent transition-colors">Događaji</a></li>
+                        <li><a href="/manifestacije" class="text-surface/80 hover:text-accent transition-colors">Manifestacije</a></li>
                     </ul>
                 </div>
 
@@ -1215,22 +955,21 @@
                     <ul class="space-y-3">
                         <li class="flex items-start">
                             <i class="fas fa-map-marker-alt text-accent mt-1 mr-3"></i>
-                            <span class="text-surface">Knez Mihailova 56, 11000 Beograd</span>
+                            <span class="text-surface">Trg Svetog Save 1, 26230 Omoljica</span>
                         </li>
                         <li class="flex items-start">
                             <i class="fas fa-phone text-accent mt-1 mr-3"></i>
-                            <span class="text-surface">+381 11 123 4567</span>
+                            <span class="text-surface">+381 013 617005</span>
                         </li>
                         <li class="flex items-start">
                             <i class="fas fa-envelope text-accent mt-1 mr-3"></i>
-                            <span class="text-surface">info@kulturninexus.rs</span>
+                            <span class="text-surface">dkomoljica@gmail.com</span>
 
                         </li>
                         <li class="flex items-start">
                             <i class="fas fa-clock text-accent mt-1 mr-3"></i>
                             <span class="text-surface">
-                                Utorak - Nedelja: 10:00 - 21:00<br>
-                                Ponedeljak: zatvoreno
+                                Ponedeljak - Petak: 07:00 - 15:00<br>
                             </span>
                         </li>
                     </ul>
@@ -1238,16 +977,16 @@
 
                 <div>
                     <h4 class="text-lg font-heading font-bold mb-6">Mapa lokacije</h4>
-                    <div class="bg-white/10 rounded-xl overflow-hidden aspect-w-16 aspect-h-9">
+                    <div class="bg-white/10 rounded-xl overflow-hidden" style="aspect-ratio: 16/9;">
                         <iframe
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2830.565652849707!2d20.4541920155352!3d44.81407657909868!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x475a7aa9e7a3e0f5%3A0x534b0b3d3a3b7d4c!2sKnez%20Mihailova%2C%20Beograd!5e0!3m2!1sen!2srs!4v1623426789043!5m2!1sen!2srs"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2833.1026018047355!2d20.7371341!3d44.758322199999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4750834e6c912433%3A0x39730aab5df7a448!2z0JTQvtC8INC60YPQu9GC0YPRgNC1IOKAntCS0YPQuiDQmtCw0YDQsNGf0LjRm-KAnQ!5e0!3m2!1ssr!2srs!4v1796391856287!5m2!1ssr!2srs"
                             class="w-full h-full" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
                     </div>
                 </div>
             </div>
 
             <div class="border-t border-surface/70 pt-8 text-center text-surface/60 text-sm">
-                <p>&copy; 2023 Kulturni Centar Nexus. Sva prava zadržana.</p>
+                <p>&copy; 2026 Dom kulture "Vuk Karadžić" Omoljica. Sva prava zadržana.</p>
             </div>
         </div>
     </footer>
@@ -1261,17 +1000,17 @@
                 extend: {
 
                     colors: {
-                        primary: '#2e3961',
-                        primary_hover: '#0a1647',
-                        secondary: '#3b4252',
-                        secondary_hover: '#2e3440',
-                        accent: '#d6aa7f',
-                        accent_hover: '#fbbf24',
-                        primary_text: '#332a21',
-                        secondary_text: '#7c5e3d',
-                        background: '#edf2fb',
-                        secondary_background: '#d7e1f7',
-                        surface: '#edf2fb'
+                        primary: '#344B3A',
+                        primary_hover: '#263A2D',
+                        secondary: '#D69A27',
+                        secondary_hover: '#B9821E',
+                        accent: '#F2C94C',
+                        accent_hover: '#E5B832',
+                        primary_text: '#302D24',
+                        secondary_text: '#716B5D',
+                        background: '#F5F0E4',
+                        secondary_background: '#EAE2D1',
+                        surface: '#FFFCF5'
                     },
                     fontFamily: {
                         heading: ['Playfair Display', 'serif'],
@@ -1524,57 +1263,57 @@
             });
         }
 
-            if (mobileParentsToggle) {
-                mobileParentsToggle.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    toggleMobileParents();
-                });
-            }
-
-            // Close menu when clicking on menu links (except dropdown toggle)
-            const menuLinks = document.querySelectorAll('#mobileMenu nav a:not(#mobileAboutToggle)');
-            menuLinks.forEach(link => {
-                link.addEventListener('click', function() {
-                    // Close menu after a short delay to allow for navigation
-                    setTimeout(closeMobileMenuFunc, 150);
-                });
+        if (mobileParentsToggle) {
+            mobileParentsToggle.addEventListener('click', function(e) {
+                e.preventDefault();
+                toggleMobileParents();
             });
+        }
 
-            // Close menu on window resize if screen becomes large
-            window.addEventListener('resize', function() {
-                if (window.innerWidth >= 1024 && !mobileMenu.classList.contains('hidden')) {
-                    closeMobileMenuFunc();
+        // Close menu when clicking on menu links (except dropdown toggle)
+        const menuLinks = document.querySelectorAll('#mobileMenu nav a:not(#mobileAboutToggle)');
+        menuLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                // Close menu after a short delay to allow for navigation
+                setTimeout(closeMobileMenuFunc, 150);
+            });
+        });
+
+        // Close menu on window resize if screen becomes large
+        window.addEventListener('resize', function() {
+            if (window.innerWidth >= 1024 && !mobileMenu.classList.contains('hidden')) {
+                closeMobileMenuFunc();
+            }
+        });
+
+        // Handle escape key to close menu
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+                closeMobileMenuFunc();
+            }
+        });
+
+        // Prevent menu panel clicks from closing the menu
+        if (mobileMenuPanel) {
+            mobileMenuPanel.addEventListener('click', function(e) {
+                e.stopPropagation();
+            });
+        }
+
+        // Initialize animations when elements come into view
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
                 }
             });
+        }, {
+            threshold: 0.1
+        });
 
-            // Handle escape key to close menu
-            document.addEventListener('keydown', function(e) {
-                if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
-                    closeMobileMenuFunc();
-                }
-            });
-
-            // Prevent menu panel clicks from closing the menu
-            if (mobileMenuPanel) {
-                mobileMenuPanel.addEventListener('click', function(e) {
-                    e.stopPropagation();
-                });
-            }
-
-            // Initialize animations when elements come into view
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('fade-in');
-                    }
-                });
-            }, {
-                threshold: 0.1
-            });
-
-            document.querySelectorAll('.event-card, .gallery-item, .section-divider').forEach(el => {
-                observer.observe(el);
-            });
+        document.querySelectorAll('.event-card, .gallery-item, .section-divider').forEach(el => {
+            observer.observe(el);
+        });
     </script>
 
 
