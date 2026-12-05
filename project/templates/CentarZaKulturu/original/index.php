@@ -10,55 +10,6 @@
         href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Raleway:ital,wght@0,300;0,400;0,700;1,400&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        primary: '#2e3961',
-                        primary_hover: '#0a1647',
-                        secondary: '#3b4252',
-                        secondary_hover: '#2e3440',
-                        accent: '#d6aa7f',
-                        accent_hover: '#fbbf24',
-                        primary_text: '#332a21',
-                        secondary_text: '#7c5e3d',
-                        background: '#edf2fb',
-                        secondary_background: '#d7e1f7',
-                        surface: '#edf2fb'
-                    },
-                    fontFamily: {
-                        heading: ['Playfair Display', 'serif'],
-                        heading2: ['Crimson Pro', 'serif'],
-                        body: ['Raleway', 'sans-serif']
-                    },
-                    animation: {
-                        float: 'float 6s ease-in-out infinite',
-                        'fade-in': 'fadeIn 1s ease-in',
-                        'bounce-slow': 'bounce 3s infinite'
-                    },
-                    keyframes: {
-                        float: {
-                            '0%, 100%': {
-                                transform: 'translateY(0)'
-                            },
-                            '50%': {
-                                transform: 'translateY(-15px)'
-                            }
-                        },
-                        fadeIn: {
-                            from: {
-                                opacity: '0'
-                            },
-                            to: {
-                                opacity: '1'
-                            }
-                        }
-                    }
-                }
-            }
-        };
-    </script>
     <style>
         .search-container {
             position: relative;
@@ -1305,6 +1256,54 @@
 
 
     <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+
+                    colors: {
+                        primary: '#2e3961',
+                        primary_hover: '#0a1647',
+                        secondary: '#3b4252',
+                        secondary_hover: '#2e3440',
+                        accent: '#d6aa7f',
+                        accent_hover: '#fbbf24',
+                        primary_text: '#332a21',
+                        secondary_text: '#7c5e3d',
+                        background: '#edf2fb',
+                        secondary_background: '#d7e1f7',
+                        surface: '#edf2fb'
+                    },
+                    fontFamily: {
+                        heading: ['Playfair Display', 'serif'],
+                        heading2: ['Crimson Pro', 'serif'],
+                        body: ['Raleway', 'sans-serif']
+                    },
+                    animation: {
+                        float: 'float 6s ease-in-out infinite',
+                        'fade-in': 'fadeIn 1s ease-in',
+                        'bounce-slow': 'bounce 3s infinite'
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': {
+                                transform: 'translateY(0)'
+                            },
+                            '50%': {
+                                transform: 'translateY(-15px)'
+                            }
+                        },
+                        fadeIn: {
+                            from: {
+                                opacity: '0'
+                            },
+                            to: {
+                                opacity: '1'
+                            }
+                        }
+                    }
+                }
+            }
+        };
         const btn = document.getElementById('increaseFontBtn');
 
         let currentSize = 16; // initial font size in px
