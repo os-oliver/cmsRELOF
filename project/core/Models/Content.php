@@ -229,7 +229,7 @@ class Content
         $joinText = "INNER JOIN custom_field_value cfv ON cfv.content_id = c.id";
 
         $searchJoinText = $joinText;
-        
+
         if ($q !== '') {
             $searchJoinText .= " AND cfv.content LIKE :q";
             $params[':q'] = '%' . $q . '%';
@@ -764,17 +764,11 @@ class Content
             if ($uploadedFilename) {
                 $publicPath = '/uploads/' . $uploadedFilename;
 
-                if (!$isMultiple && count($existingCFV) > 0) {
-                    $this->deletePhysicalFile($existingCFV[0]['filepath']);
-                    $this->updateImageCFV($existingCFV[0], $publicPath);
-                } else {
-                    self::insertImageCFV($contentId, $customField['id'], $publicPath, ($k + 1));
-                }
-
-
-                // if ($isMultiple) {
+                // if (!$isMultiple && count($existingCFV) > 0) {
+                //     $this->deletePhysicalFile($existingCFV[0]['filepath']);
+                //     $this->updateImageCFV($existingCFV[0], $publicPath);
                 // } else {
-                //     $this->replaceSingleImage($contentId, $publicPath, $isUpdate);
+                    self::insertImageCFV($contentId, $customField['id'], $publicPath, (count($existingCFV) + $k + 1));
                 // }
             }
         }
