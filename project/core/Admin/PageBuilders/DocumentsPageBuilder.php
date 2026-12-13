@@ -157,9 +157,10 @@ HTML;
     protected string $html = <<<'HTML'
 <main class="bg-gradient-to-br from-green-50 to-teal-50">
     <div class="text-center px-2 pt-32">
-        <h1 class="text-4xl md:text-5xl font-heading font-bold text-gray-800 mb-4">Dokumenti za preuzimanje</h1>
-        <a href="https://informator.poverenik.rs/informator?org=ioU49kgMFmdByvpCS&ch=aA3hyZrP3KDdkE2xQ&code=" class="mt-5 text-2xl text-gray-700 hover:text-primary_hover leading-relaxed font-body">Informator o radu</a>
-        <div class="mx-auto max-w-6xl mt-5">
+        <h1 class="text-4xl md:text-5xl font-bold font-heading text-primary_text mb-4">Dokumenti za preuzimanje</h1>
+        <p class="text-lg text-gray-600 max-w-3xl mx-auto mb-10 font-body">Preuzmi sva potrebna dokumenta, obrasce i publikacije. Slažemo ih po kategorijama radi lakšeg pronalaženja.</p>
+
+        <div class="mx-auto max-w-6xl">
             <form id="filter-form" method="GET" action="" class="bg-white rounded-2xl shadow p-6 mb-8 border border-gray-100">
                 <div class="space-y-6">
                     <div class="flex gap-4 items-center">
