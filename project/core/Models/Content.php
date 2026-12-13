@@ -109,7 +109,7 @@ class Content
         string $q = '',
         int $page = 1,
         int $per = 10,
-        int|string|null $categoryId = null, 
+        int|string|null $categoryId = null,
         string $lang = 'sr',
         int|null $fromYear = null,
         int|null $toYear = null
@@ -163,7 +163,7 @@ class Content
         if ($q !== '' || $fromYear !== null || $toYear !== null) {
             $joinText = "JOIN text t ON t.source_table = 'generic_element' AND t.source_id = ge.id AND t.content LIKE :q";
             $params[':q'] = '%' . $q . '%';
-            
+
             // Add year field join if year filtering is needed
             if ($fromYear !== null || $toYear !== null) {
                 $joinText .= " JOIN text t_year ON t_year.source_table = 'generic_element' AND t_year.source_id = ge.id AND t_year.field_name = 'godina'";
@@ -777,17 +777,11 @@ class Content
             if ($uploadedFilename) {
                 $publicPath = '/uploads/' . $uploadedFilename;
 
-                if (!$isMultiple && count($existingCFV) > 0) {
-                    $this->deletePhysicalFile($existingCFV[0]['filepath']);
-                    $this->updateImageCFV($existingCFV[0], $publicPath);
-                } else {
-                    self::insertImageCFV($contentId, $customField['id'], $publicPath, ($k + 1));
-                }
-
-
-                // if ($isMultiple) {
+                // if (!$isMultiple && count($existingCFV) > 0) {
+                //     $this->deletePhysicalFile($existingCFV[0]['filepath']);
+                //     $this->updateImageCFV($existingCFV[0], $publicPath);
                 // } else {
-                //     $this->replaceSingleImage($contentId, $publicPath, $isUpdate);
+                    self::insertImageCFV($contentId, $customField['id'], $publicPath, (count($existingCFV) + $k + 1));
                 // }
             }
         }
@@ -976,7 +970,7 @@ class Content
     {
         $sql = "SELECT DISTINCT ge.id FROM generic_element ge {$joinText} WHERE {$where} ORDER BY ge.id DESC LIMIT :lim OFFSET :off";
         $stmt = $this->pdo->prepare($sql);
-        
+
         foreach ($params as $k => $v) {
             $stmt->bindValue($k, $v, $k === ':q' ? PDO::PARAM_STR : (is_int($v) ? PDO::PARAM_INT : PDO::PARAM_STR));
         }
