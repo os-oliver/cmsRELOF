@@ -167,8 +167,7 @@ class MigrateController
             }
 
         } catch (\PDOException $e) {
-            die ("Magazine subcategory failed");
-        }
+            die ("Magazine subcategory failed");}
 
         echo '<h1>Nove kategorije ugradjene!</h1>';
     }
@@ -296,6 +295,37 @@ class MigrateController
         echo '<h3>Conversion done!</h3>';
     }
 
+    public function convertCustomFieldsZrenjanin(): void
+    {
+        $definitionsPath = dirname(__DIR__, 2) . '/public/assets/data/structure.json';
+        if (!is_file($definitionsPath)) {
+            die('ne postoji structure.json!');
+        }
+        $structure = json_decode(file_get_contents($definitionsPath), true);
+        if (empty($structure)) {
+            die('nema definicija u structure.json!');
+        }
+
+        $stmt = $this->pdo->prepare("SELECT count(*) AS total FROM generic_element ge WHERE ge.type = :cat");
+        $stmt->execute([
+            ':cat' => 'Novine',
+        ]);
+
+        $rows = $stmt->fetchAll(PDO::FETCH_ASSOC);
+        $total = $rows[0]['total'] ?? 0;
+
+        $oldSlug = 'Novine';
+        for ($i=0; $i < ceil($total/10); $i++) {
+            $items = (new Content())->fetchListDataOld($oldSlug, '', $i+1, 10);
+            if ($items['total'] > 0) {
+                $this->convertOldContent($items['items'], $oldSlug, $structure[0]['ListZrenjanin']);
+            }
+            echo '<p>'.$i.'</p>';
+        }
+
+        echo '<h3>Conversion for List Zrenjanin done!</h3>';
+    }
+
 
     /**** converting functions ****/
 
@@ -317,14 +347,35 @@ class MigrateController
             }
         }
 
+        $fieldMapZaListZrenjanin = [
+            'godina' => 'godinaIzdanja',
+            'naslov' => 'naslovIzdanja',
+            'opis' => 'kratakOpis',
+        ];
         foreach ($items as $item) {
             $content = [];
             $content['type'] = $contentType['code'];
             $content['typeBeforeConversion'] = $item['type'];
             foreach ($item['fields'] as $key => $field) {
                 if (!empty($field['sr'])) {
-                    $content[$key] = $field['sr'];
+                    if ($oldSlug == 'Novine') {
+                        $content[$fieldMapZaListZrenjanin[$key]] = $field['sr'];
+                    } else {
+                        $content[$key] = $field['sr'];
+                    }
                 }
+            }
+
+            $foundStmt = 'SELECT id FROM custom_field_value WHERE language = "sr" AND content = :naslov';
+            $stmt = $this->pdo->prepare($foundStmt);
+
+            $stmt->execute([
+                ':naslov' => $content['naslovIzdanja']
+            ]);
+
+            $r = $stmt->fetch(PDO::FETCH_ASSOC);
+            if (!empty($r)) {
+                continue;
             }
 
             if (!empty($mainCategories)) {
@@ -332,6 +383,9 @@ class MigrateController
                     $content['main_category'] = $mainCategories[0]['option_value'];
                 } else {
                     $content['main_category'] = $this->remapCategory($item['category'], $mainCategories);
+                    if ($oldSlug == 'Novine') {
+                        $content['main_category'] = $this->remapCategoryByYear($item, $mainCategories);
+                    }
                 }
             }
 
@@ -352,6 +406,21 @@ class MigrateController
             }
         }
 
+        return $mainCategories[0]['option_value'];
+    }
+
+    private function remapCategoryByYear(array $item, array $mainCategories): string
+    {
+        $year = $item['fields']['godina']['sr'] ?? 1959;
+        $year = intval($year);
+        foreach ($mainCategories as $mainCategory) {
+            foreach ($mainCategory['translations'] as $languageVariant) {
+                $loHi = explode('-', $languageVariant);
+                if ($year >= $loHi[0] && $year <= $loHi[1]) {
+                    return $mainCategory['option_value'];
+                }
+            }
+        }
         return $mainCategories[0]['option_value'];
     }
 

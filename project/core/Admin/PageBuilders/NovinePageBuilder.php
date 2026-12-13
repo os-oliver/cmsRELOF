@@ -420,30 +420,30 @@ CSS;
 function renderTopbar(array $categories, string $searchValue = '', int|string|null $selectedCategoryId = null, array $texts = []): string
 {
     $safeSearchValue = htmlspecialchars($searchValue, ENT_QUOTES, 'UTF-8');
-    
+
     $html = "<div class='filter-section'>";
-    
+
     $html .= "<form method='GET' action='' class='search-wrapper'>";
     $html .= "<input type='text' name='search' value='{$safeSearchValue}' placeholder='{$texts['search_placeholder']}' class='search-input'>";
     $html .= "<button type='submit' class='search-btn'>";
     $html .= "<i class='fas fa-search'></i> {$texts['apply_button']}";
     $html .= "</button>";
     $html .= "</form>";
-    
+
     $html .= "<div>";
     $html .= "<h3 class='decade-filter-title'><i class='fas fa-filter'></i> {$texts['categories_title']}</h3>";
     $html .= "<div class='decade-buttons'>";
-    
+
     $allCategoriesUrl = '?' . http_build_query(array_merge($_GET, ['page' => 1], ['category' => '']));
     $allActive = empty($selectedCategoryId) ? 'active' : '';
     $html .= "<a href='{$allCategoriesUrl}' class='decade-btn {$allActive}'>";
     $html .= "{$texts['all_decades']}";
     $html .= "</a>";
-    
+
     foreach ($categories as $cat) {
         $id = htmlspecialchars($cat['id'], ENT_QUOTES, 'UTF-8');
         $name = htmlspecialchars($cat['name'], ENT_QUOTES, 'UTF-8');
-        
+
         $isSelected = false;
         if ($selectedCategoryId !== null) {
             if (is_numeric($selectedCategoryId) && (int)$selectedCategoryId === (int)$cat['id']) {
@@ -452,19 +452,19 @@ function renderTopbar(array $categories, string $searchValue = '', int|string|nu
                 $isSelected = true;
             }
         }
-        
+
         $activeClass = $isSelected ? 'active' : '';
         $url = '?' . http_build_query(array_merge($_GET, ['page' => 1], ['category' => $id]));
-        
+
         $html .= "<a href='{$url}' class='decade-btn {$activeClass}'>";
         $html .= $name;
         $html .= "</a>";
     }
-    
+
     $html .= "</div>";
     $html .= "</div>";
     $html .= "</div>";
-    
+
     return $html;
 }
 PHP;
@@ -477,17 +477,17 @@ function renderNewspaperCard(array $item, array $fieldLabels, string $locale, ar
     $godina = htmlspecialchars($item['fields']['godina'][$locale] ?? '', ENT_QUOTES, 'UTF-8');
     $itemId = htmlspecialchars($item['id'] ?? '', ENT_QUOTES, 'UTF-8');
     $decenija = htmlspecialchars($item['category']['content'] ?? '', ENT_QUOTES, 'UTF-8');
-    
+
     $yearLabel = $texts['publication_year'] ?? 'Godina';
     $viewDetails = $texts['view_details'] ?? 'Pogledaj';
-    
+
     $html = "<div class='newspaper-card'>";
     $html .= "<div class='card-header'>";
     $html .= "<span class='card-decade'>📅 {$decenija}</span>";
     $html .= "<h3 class='card-title'>{$naslov}</h3>";
     $html .= "</div>";
     $html .= "<div class='card-body'>";
-    
+
     if ($godina) {
         $html .= "<div class='card-year'>";
         $html .= "<div class='card-year-icon'>";
@@ -496,11 +496,11 @@ function renderNewspaperCard(array $item, array $fieldLabels, string $locale, ar
         $html .= "<span>{$yearLabel}: <strong>{$godina}</strong></span>";
         $html .= "</div>";
     }
-    
+
     if ($opis) {
         $html .= "<div class='card-description'>{$opis}</div>";
     }
-    
+
     $html .= "<div class='card-footer'>";
     $html .= "<a href='/sadrzaj?id={$itemId}&tip=generic_element' class='view-btn'>";
     $html .= "<i class='fas fa-eye'></i> {$viewDetails} <i class='fas fa-arrow-right'></i>";
@@ -508,7 +508,7 @@ function renderNewspaperCard(array $item, array $fieldLabels, string $locale, ar
     $html .= "</div>";
     $html .= "</div>";
     $html .= "</div>";
-    
+
     return $html;
 }
 PHP;
@@ -517,40 +517,40 @@ PHP;
 function renderPagination(int $currentPage, int $totalPages, int $range = 2): string
 {
     if ($totalPages <= 1) return '';
-    
+
     $html = "<div class='pagination'>";
-    
+
     if ($currentPage > 1) {
         $prevUrl = '?' . http_build_query(array_merge($_GET, ['page' => $currentPage - 1]));
         $html .= "<a href='{$prevUrl}'><i class='fas fa-chevron-left'></i></a>";
     }
-    
+
     $start = max(1, $currentPage - $range);
     $end = min($totalPages, $currentPage + $range);
-    
+
     if ($start > 1) {
         $url = '?' . http_build_query(array_merge($_GET, ['page' => 1]));
         $html .= "<a href='{$url}'>1</a>";
         if ($start > 2) $html .= "<span class='dots'>...</span>";
     }
-    
+
     for ($i = $start; $i <= $end; $i++) {
         $url = '?' . http_build_query(array_merge($_GET, ['page' => $i]));
         $class = $i === $currentPage ? 'active' : '';
         $html .= "<a href='{$url}' class='{$class}'>{$i}</a>";
     }
-    
+
     if ($end < $totalPages) {
         if ($end < $totalPages - 1) $html .= "<span class='dots'>...</span>";
         $url = '?' . http_build_query(array_merge($_GET, ['page' => $totalPages]));
         $html .= "<a href='{$url}'>{$totalPages}</a>";
     }
-    
+
     if ($currentPage < $totalPages) {
         $nextUrl = '?' . http_build_query(array_merge($_GET, ['page' => $currentPage + 1]));
         $html .= "<a href='{$nextUrl}'><i class='fas fa-chevron-right'></i></a>";
     }
-    
+
     $html .= "</div>";
     return $html;
 }
@@ -596,6 +596,7 @@ HTML;
         $additionalPHP = <<<'PHP'
 use App\Models\Content;
 use App\Controllers\LanguageMapperController;
+use App\Models\ContentType;
 use App\Models\GenericCategory;
 
 if (session_status() === PHP_SESSION_NONE) {
@@ -612,14 +613,14 @@ $descriptionMaxLength = __DESC_MAX_LENGTH__;
 
 $currentPage = max(1, (int) ($_GET['page'] ?? 1));
 $categoryId = isset($_GET['category']) && $_GET['category'] !== ''
-    ? (is_numeric($_GET['category']) 
-        ? (int) $_GET['category'] 
+    ? (is_numeric($_GET['category'])
+        ? (int) $_GET['category']
         : trim((string) $_GET['category'])
       )
     : null;
 $search = $_GET['search'] ?? '';
 
-$categories = GenericCategory::fetchAll($slug, $locale);
+$categories = ContentType::fetchMainCategoriesByContentTypeCode($slug, true);
 $itemsList = $slug
     ? (new Content())->fetchListData($slug, $search, $currentPage, $itemsPerPage, $categoryId)
     : ['success' => false, 'items' => [], 'total' => 0];

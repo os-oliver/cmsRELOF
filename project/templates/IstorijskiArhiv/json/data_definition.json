@@ -153,7 +153,7 @@
       "code": "ZbirkaPoveljaIDiploma",
       "sr": "Zbirka povelja i diploma",
       "en": "Collection of Letters and Diplomas",
-      "sr-Cyrl": "Збирка пovelja и диплома",
+      "sr-Cyrl": "Збирка повеља и диплома",
       "icon": "fas fa-layer-group",
       "fields": [
         {
@@ -194,7 +194,7 @@
       "code": "ListZrenjanin",
       "sr": "List Zrenjanin",
       "en": "List Zrenjanin",
-      "sr-Cyrl": "Лист Зренјанин",
+      "sr-Cyrl": "Лист Зрењанин",
       "icon": "fas fa-newspaper",
       "fields": [
         {
@@ -320,7 +320,7 @@
           "type": "file",
           "label": {
             "sr": "Naslovna slika novina",
-            "en": "News image",
+            "en": "News front page",
             "sr-Cyrl": "Насловна слика новина"
           }
         }
@@ -436,7 +436,7 @@
         {
           "code": "kratakOpis",
           "name": "kratakOpis",
-          "type": "textarea",
+        "type": "textarea",
           "label": {
             "sr": "Kratak opis / Napomena",
             "en": "Short description / Note",
@@ -451,7 +451,8 @@
             "sr": "Fotografije",
             "en": "Images",
             "sr-Cyrl": "Фотографије"
-          }
+          },
+          "property": "multiple"
         }
       ]
     },
