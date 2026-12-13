@@ -62,6 +62,57 @@
         }
       ]
     },
+    "Manifestacije": {
+      "code": "Manifestacije",
+      "sr": "Manifestacije",
+      "en": "Events",
+      "sr-Cyrl": "Манифестације",
+      "icon": "fas fa-calendar-alt",
+      "fields": [
+        {
+          "code": "naslov",
+          "name": "naslov",
+          "type": "text",
+          "label": {
+            "sr": "Naslov manifestacije",
+            "en": "Event title",
+            "sr-Cyrl": "Наслов манифестације"
+          },
+          "required": true
+        },
+        {
+          "code": "opis",
+          "name": "opis",
+          "type": "textarea",
+          "label": {
+            "sr": "Kratak opis",
+            "en": "Short description",
+            "sr-Cyrl": "Кратак опис"
+          }
+        },
+        {
+          "code": "datum",
+          "name": "datum",
+          "type": "date",
+          "label": {
+            "sr": "Datum manifestacije",
+            "en": "Event date",
+            "sr-Cyrl": "Датум манифестације"
+          },
+          "required": true
+        },
+        {
+          "code": "slika",
+          "name": "slika",
+          "type": "file",
+          "label": {
+            "sr": "Naslovna slika manifestacije",
+            "en": "Event image",
+            "sr-Cyrl": "Насловна слика манифестације"
+          }
+        }
+      ]
+    },
     "Vrtici": {
       "code": "vrtici",
       "sr": "Vrtići",
@@ -128,8 +179,7 @@
             "sr": "Naslovna slika оbaveštenja",
             "en": "Notification image",
             "sr-Cyrl": "Насловна слика обавештења"
-          },
-          "required": true
+          }
         },
         {
           "code": "naziv",
@@ -202,6 +252,46 @@
             "sr": "PDF jelovnik",
             "en": "PDF Menu",
             "sr-Cyrl": "ПДФ јеловник"
+          }
+        }
+      ]
+    },
+    "Cenovnik": {
+      "code": "cenovnik",
+      "sr": "Cenovnik",
+      "en": "Pricelist",
+      "sr-Cyrl": "Ценовник",
+      "icon": "fas fa-newspaper",
+      "fields": [
+        {
+          "code": "naslov",
+          "name": "naslov",
+          "type": "text",
+          "label": {
+            "sr": "Naslov",
+            "en": "Title",
+            "sr-Cyrl": "Наслов"
+          },
+          "required": true
+        },
+        {
+          "code": "opis",
+          "name": "opis",
+          "type": "textarea",
+          "label": {
+            "sr": "Kratak opis",
+            "en": "Short description",
+            "sr-Cyrl": "Кратак опис"
+          }
+        },
+        {
+          "code": "fajl",
+          "name": "Fajl",
+          "type": "file",
+          "label": {
+            "sr": "PDF cenovnik",
+            "en": "PDF pricelist",
+            "sr-Cyrl": "ПДФ ценовник"
           }
         }
       ]
