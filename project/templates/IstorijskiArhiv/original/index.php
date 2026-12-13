@@ -859,28 +859,28 @@
                         bg-clip-text pb-[0.08em] text-transparent">
                         Zrenjanin
                     </span>
-                </h1>
-
-                <!-- Opis -->
-                <p class="max-w-3xl mb-10 text-lg md:text-2xl leading-relaxed text-white">
-                    Istorijski arhiv Zrenjanin je ustanova kulture od regionalnog značaja koja se bavi
-                    zaštitom, prikupljanjem, sređivanjem, obradom i čuvanjem arhivske građe.
-                    Arhiv, takođe, omogućuje dostupnost arhivskih dokumenata u naučno – istraživačke,
-                    privatnopravne i javnopravne svrhe.
-                </p>
-
-                <!-- Dugme -->
-                <a href="/arhivska-gradja/fondovi-i-zbirke"
-                    class="inline-flex items-center gap-3 px-8 py-4 rounded-full
-                      bg-primary hover:bg-primary_hover text-white text-base md:text-lg font-semibold
-                      shadow-lg shadow-primary/40 hover:shadow-xl hover:shadow-primary/50
-                      hover:-translate-y-0.5 transition-all duration-300">
-                    <i class="fas fa-book-open"></i>
-                    Istraži zbirke
-                </a>
-
             </div>
         </div>
+
+        <button id="prevButton" onclick="prevSlide()"
+            class="slider-control slider-next absolute left-6 top-1/2 transform -translate-y-1/2 w-10 h-10 md:w-14 md:h-14 rounded-full flex items-center justify-center z-10">
+            <i class="fas fa-chevron-left text-xl md:text-2xl text-primary_text"></i>
+        </button>
+
+        <button id="nextButton" onclick="nextSlide()"
+            class="slider-control absolute right-6 top-1/2 transform -translate-y-1/2 w-10 h-10 md:w-14 md:h-14 rounded-full flex items-center justify-center z-10">
+            <i class="fas fa-chevron-right text-xl md:text-2xl text-primary_text"></i>
+        </button>
+
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex space-x-3 z-10">
+            <button id="indicator0" onclick="goToSlide(0)"
+                class="slider-indicator w-3 h-3 rounded-full bg-white active"></button>
+            <button id="indicator1" onclick="goToSlide(1)"
+                class="slider-indicator w-3 h-3 rounded-full bg-white/30"></button>
+            <button id="indicator2" onclick="goToSlide(2)"
+                class="slider-indicator w-3 h-3 rounded-full bg-white/30"></button>
+        </div>
+
     </section>
 
     <section id="fondovi" class="py-16 md:py-24 bg-background">

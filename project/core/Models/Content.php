@@ -243,16 +243,19 @@ class Content
         }
 
         $joinText = "INNER JOIN custom_field_value cfv ON cfv.content_id = c.id";
+
+        $searchJoinText = $joinText;
+
         if ($q !== '') {
-            $joinText .= " AND cfv.content LIKE :q";
+            $searchJoinText .= " AND cfv.content LIKE :q";
             $params[':q'] = '%' . $q . '%';
         }
 
         $customField = CustomField::fetchByCode($type, $orderingFieldCode);
         $orderingColumn = CustomField::decideColumnBasedOnCFtype($customField['type'] ?? '');
 
-        $total = $this->fetchTotalCountNew($where, $joinText, $params);
-        $contentIds = $this->fetchContentIdsNew($where, $joinText, $params, $per, $offset, $orderingColumn, $sortingDirection);
+        $total = $this->fetchTotalCountNew($where, $searchJoinText, $params);
+        $contentIds = $this->fetchContentIdsNew($where, $searchJoinText, $params, $per, $offset, $orderingColumn, $sortingDirection);
         $cfvs = $this->fetchContentCFVsNew($contentIds, $whereForCFV, $joinText, $params, $locale);
 
         if (empty($cfvs)) {
@@ -966,7 +969,7 @@ class Content
         return (int) $stmt->fetchColumn();
     }
 
-    private function fetchContentIds(string $where, string $joinText, array $params, int $limit, int $offset, string $type=''): array
+    private function fetchContentIds(string $where, string $joinText, array $params, int $limit, int $offset): array
     {
         $sql = "SELECT DISTINCT ge.id FROM generic_element ge {$joinText} WHERE {$where} ORDER BY ge.id DESC LIMIT :lim OFFSET :off";
         $stmt = $this->pdo->prepare($sql);

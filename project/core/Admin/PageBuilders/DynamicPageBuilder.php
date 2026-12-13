@@ -7,12 +7,10 @@ use App\Controllers\ContentController;
 class DynamicPageBuilder extends BasePageBuilder
 {
     protected string $slug;
-    protected ?string $displayTitle;
 
-    public function __construct(string $slug, ?string $displayTitle = null)
+    public function __construct(string $slug)
     {
         $this->slug = $slug;
-        $this->displayTitle = $displayTitle;
     }
 
     protected string $css = <<<CSS
@@ -378,7 +376,7 @@ PHP;
 <main class="bg-gradient-to-br pt-20 from-gray-50 to-gray-100 min-h-screen">
     <section class="container mx-auto px-4 py-12">
         <div class="mb-8">
-            <h1 class="text-3xl font-bold text-gray-900 mb-2"><?php echo htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8'); ?></h1>
+            <h1 class="text-3xl font-bold text-primary_text mb-2"><?php echo htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8'); ?></h1>
             <p class="text-gray-600"><?php echo htmlspecialchars($pageDescription, ENT_QUOTES, 'UTF-8'); ?></p>
         </div>
 
@@ -425,10 +423,9 @@ HTML;
             $locale = $_SESSION['locale'] ?? 'sr-Cyrl';
             $slug = '__SLUG__';
 
-
             $pageTitle = ($locale === 'sr-Cyrl')
-                ? $translator->latin_to_cyrillic(ucfirst('__DISPLAY_TITLE__'))
-                : ucfirst('__DISPLAY_TITLE__');
+                ? $translator->latin_to_cyrillic(ucfirst($slug))
+                : ucfirst($slug);
 
             $pageDescription = ($locale === 'sr-Cyrl')
                 ? $translator->latin_to_cyrillic('Pregled svih stavki')
@@ -456,15 +453,7 @@ HTML;
             if ($slug && file_exists($structurePath = __DIR__ . '/../../assets/data/structure.json')) {
                 $parsed = json_decode(file_get_contents($structurePath), true);
                 $config = $parsed[0][$slug] ?? [];
-                $fieldLabels = [];
-                foreach ($config['fields'] ?? [] as $field) {
-                    if (isset($field['code'])) {
-                        $fieldLabels[$field['code']] = $field;
-                    }
-                    if (isset($field['name'])) {
-                        $fieldLabels[$field['name']] ??= $field;
-                    }
-                }
+                $fieldLabels = array_column($config['fields'] ?? [], null, 'name');
             }
 
 

@@ -167,7 +167,8 @@ class MigrateController
             }
 
         } catch (\PDOException $e) {
-            die ("Magazine subcategory failed");}
+            die ("Magazine subcategory failed");
+        }
 
         echo '<h1>Nove kategorije ugradjene!</h1>';
     }

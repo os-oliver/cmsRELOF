@@ -162,6 +162,7 @@ class PageExporter
         // Trim the text for checking
         $text = trim($text);
         if (stripos($text, "slov") !== false) {
+
         }        // Skip if empty or too short
         if (empty($text) || strlen($text) < 3) {
 
@@ -536,10 +537,11 @@ class PageExporter
                 file_put_contents($jsFilePath, $jsCode);
             }
         }
+
     }
 
     private function generateIndexHeader(): string
-    {        
+    {
         $phpString = '';
 
         $jsonDir = Config::getPublicRoot() . '/assets/data/structure.json';
@@ -626,6 +628,7 @@ class PageExporter
         $header = str_replace('{{dynamicLandigPageElements}}', $phpString, $header);
 
         return $header;
+
     }
 
     private function generateIndexBody(): string
@@ -675,7 +678,7 @@ class PageExporter
             case 'cilj':
                 return new GoalPageBuilder($name, $this->data);
             case 'predstave':
-                return new DynamicPageBuilder('predstave');
+                return new PredstavePageBuilder($name, $this->data);
             case 'vesti':
                 return new VestiPageBuilder('vesti');
             case 'vrtici':
@@ -712,8 +715,6 @@ class PageExporter
                 return new DynamicPageBuilder('Aktivnosti');
             case 'gastronomija':
                 return new DynamicPageBuilder('Gastronomija');
-            case 'ansambl':
-                return new DynamicPageBuilder('Ansambl');
             case 'ansambl':
                 return new AnsambalPageBuilder('Ansambl');
             case 'projekti':
@@ -1079,5 +1080,7 @@ CSS;
 
         $pagesJsonPath = "$dataDir/pages.json";
         file_put_contents($pagesJsonPath, json_encode($pagesData, JSON_PRETTY_PRINT));
+
     }
 }
+
