@@ -227,16 +227,19 @@ class Content
         }
 
         $joinText = "INNER JOIN custom_field_value cfv ON cfv.content_id = c.id";
+
+        $searchJoinText = $joinText;
+
         if ($q !== '') {
-            $joinText .= " AND cfv.content LIKE :q";
+            $searchJoinText .= " AND cfv.content LIKE :q";
             $params[':q'] = '%' . $q . '%';
         }
 
         $customField = CustomField::fetchByCode($type, $orderingFieldCode);
         $orderingColumn = CustomField::decideColumnBasedOnCFtype($customField['type'] ?? '');
 
-        $total = $this->fetchTotalCountNew($where, $joinText, $params);
-        $contentIds = $this->fetchContentIdsNew($where, $joinText, $params, $per, $offset, $orderingColumn, $sortingDirection);
+        $total = $this->fetchTotalCountNew($where, $searchJoinText, $params);
+        $contentIds = $this->fetchContentIdsNew($where, $searchJoinText, $params, $per, $offset, $orderingColumn, $sortingDirection);
         $cfvs = $this->fetchContentCFVsNew($contentIds, $whereForCFV, $joinText, $params, $locale);
 
         if (empty($cfvs)) {
@@ -494,7 +497,7 @@ class Content
             }
 
             if ($fieldType === 'date') {
-                $this->processDateField($contentId, $customField, $cfValueVariants, $post[$fieldCode] ?? null, 'Y-m-d');
+                $this->processDateField($contentId, $customField, $cfValueVariants, $post[$fieldCode] ?? null, 'Y-m-d'); // date from form should always be received in this format
                 continue;
             }
 
@@ -583,7 +586,7 @@ class Content
         }
     }
 
-    private function processDateField(int $contentId, array $customField, array | null $cfValueVariants, string | null $dateString, string $format = ''): void
+    private function processDateField(int $contentId, array $customField, array | null $cfValueVariants, string | null $dateString, string $format = 'Y-m-d'): void
     {
         if (empty($dateString)) {
             $date = null;
@@ -761,17 +764,11 @@ class Content
             if ($uploadedFilename) {
                 $publicPath = '/uploads/' . $uploadedFilename;
 
-                if (!$isMultiple && count($existingCFV) > 0) {
-                    $this->deletePhysicalFile($existingCFV[0]['filepath']);
-                    $this->updateImageCFV($existingCFV[0], $publicPath);
-                } else {
-                    self::insertImageCFV($contentId, $customField['id'], $publicPath, ($k + 1));
-                }
-
-
-                // if ($isMultiple) {
+                // if (!$isMultiple && count($existingCFV) > 0) {
+                //     $this->deletePhysicalFile($existingCFV[0]['filepath']);
+                //     $this->updateImageCFV($existingCFV[0], $publicPath);
                 // } else {
-                //     $this->replaceSingleImage($contentId, $publicPath, $isUpdate);
+                    self::insertImageCFV($contentId, $customField['id'], $publicPath, (count($existingCFV) + $k + 1));
                 // }
             }
         }
