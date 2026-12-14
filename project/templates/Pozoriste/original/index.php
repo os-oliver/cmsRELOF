@@ -594,8 +594,12 @@
                     KUĆA NA GRANICI
                 </h1>
 
-                <p class="text-base md:text-lg leading-relaxed text-white/85 mb-9 max-w-xl">
+                <p class="text-base md:text-lg leading-relaxed text-white/85 mb-4 max-w-xl">
                     Predstava se bavi aktuelnim temama i u pitanju je teatar apsurda koji govori o apsurdima današnje svetske politike i povlačenja granica kroz priču čoveka kome se to dešava u sopstvenoj kući
+                </p>
+
+                <p class="text-base md:text-lg leading-relaxed text-white/85 mb-9 max-w-xl">
+                    Predstava je vrlo aktuelna iako je tekst pisan još davne 1967. godine.
                 </p>
 
                 <div class="flex flex-wrap items-center gap-4">
@@ -1070,10 +1074,9 @@
                 <div>
                     <h4 class="text-lg font-heading font-bold mb-6">Brzi linkovi</h4>
                     <ul class="space-y-3">
-                        <li><a href="https://www.kcnovipazar.rs/" class="hover:text-primary_text transition-colors">Kulturni centar Novi Pazar</a></li>
+                        <li><a href="/o-nama/organizaciona-struktura" class="hover:text-primary_text transition-colors">Organizaciona struktura</a></li>
                         <li><a href="/predstave" class="hover:text-primary_text transition-colors">Predstave</a></li>
                         <li><a href="/repertoar" class="hover:text-primary_text transition-colors">Repertoar</a></li>
-
                     </ul>
                 </div>
                 <div>

@@ -31,19 +31,19 @@ $colorKeys = [
 // Predefinisane color palete
 $colorPalettes = [
     'default' => [
-        'name' => 'Plava (Default)',
+        'name' => 'Crvena (Default)',
         'colors' => [
-            'primary' => '#3B82F6',
-            'primary_hover' => '#2563EB',
-            'secondary' => '#64748B',
-            'secondary_hover' => '#475569',
-            'accent' => '#8B5CF6',
-            'accent_hover' => '#7C3AED',
-            'primary_text' => '#1E293B',
-            'secondary_text' => '#64748B',
-            'background' => '#FFFFFF',
-            'secondary_background' => '#F8FAFC',
-            'surface' => '#F1F5F9'
+            'primary' => '#8B1E3F',
+            'primary_hover' => '#701932',
+            'secondary' => '#292124',
+            'secondary_hover' => '#1E181B',
+            'accent' => '#C5A46D',
+            'accent_hover' => '#AD8B55',
+            'primary_text' => '#292124',
+            'secondary_text' => '#68595A',
+            'background' => '#F7F2EA',
+            'secondary_background' => '#EAE0D4',
+            'surface' => '#8B1E3F1A',
         ]
     ],
     'green' => [
