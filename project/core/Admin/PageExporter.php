@@ -42,6 +42,7 @@ use App\Admin\PageBuilders\CenovnikPageBuilder;
 use App\Admin\PageBuilders\EventsPageBuilder;
 use App\Admin\PageBuilders\IstorijatPageBuilder;
 use App\Admin\PageBuilders\VrticiPageBuilder;
+use App\Admin\PageBuilders\ProgramiVrticiPageBuilder;
 use App\Admin\PageBuilders\JelovnikPageBuilder;
 use App\Admin\PageBuilders\ObavestenjaZaRoditeljePageBuilder;
 use App\Admin\PageBuilders\PosebneUslugePageBuilder;
@@ -52,6 +53,8 @@ use App\Admin\PageBuilders\RepertoarPageBuilder;
 use App\Admin\PageBuilders\FAQPageBuilder;
 use App\Admin\PageBuilders\PublikacijePageBuilder;
 use App\Admin\PageBuilders\SeminarPageBuilder;
+use App\Admin\PageBuilders\AktivnostiPageBuilder;
+use App\Admin\PageBuilders\IzletiPageBuilder;
 use App\Utils\Config;
 use DOMDocument;
 use DOMNode;
@@ -689,6 +692,8 @@ class PageExporter
                 return new EmployeesPageBuilder($name, $this->data);
             case 'programi-obuke':
                 return new ProgramiObukePageBuilder('ProgramiObuke');
+            case 'programi':
+                return new ProgramiVrticiPageBuilder($name, $this->data);
             case 'usluge':
                 return new UslugePageBuilder('Usluge');
             case 'prava':
@@ -705,8 +710,6 @@ class PageExporter
                 return new DynamicPageBuilder('Manifestacije');
             case 'smestaj':
                 return new DynamicPageBuilder('Smestaj');
-            case 'aktivnosti':
-                return new DynamicPageBuilder('Aktivnosti');
             case 'gastronomija':
                 return new DynamicPageBuilder('Gastronomija');
             case 'ansambl':
@@ -763,6 +766,11 @@ class PageExporter
                 return new DynamicPageBuilder('Filmovi');
             case 'donacije-i-podrska':
                 return new DynamicPageBuilder('Donacije I Podrska');
+            case 'aktivnosti':
+                return new AktivnostiPageBuilder($name, $this->data);
+            case 'izleti':
+                return new IzletiPageBuilder($name, $this->data);
+            
             default:
                 return new BasicPageBuilder($name, $this->data);
         }
@@ -828,6 +836,8 @@ class PageExporter
             return 'raspored-aktivnosti';
         } elseif (strpos($name, 'aktivnosti') !== false) {
             return 'aktivnosti';
+        } elseif (strpos($name, 'izleti') !== false) {
+            return 'izleti';
         } elseif (strpos($name, 'gastronomija') !== false) {
             return 'gastronomija';
         } elseif (strpos($name, 'ansambl') !== false) {
@@ -882,8 +892,9 @@ class PageExporter
             return 'koncerti';
         }elseif (strpos($name, 'filmovi') !== false) {
             return 'filmovi';
+        } elseif (strpos($name, 'programi') !== false) {
+            return 'programi';
         }
-
         return 'basic';
     }
 

@@ -296,10 +296,115 @@ PHP;
     protected string $html = <<<'HTML'
 <main class="bg-gradient-to-br from-gray-50 to-gray-100 min-h-screen">
     <section class="container mx-auto px-4 py-12">
-        <div class="mb-8">
-            <h1 class="text-4xl font-bold font-heading text-primary_text mb-2">Vrtići</h1>
-            <p class="text-lg font-heading2 text-secondary_text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. </p>
-        </div>
+        <section class="mb-14">
+            <header class="mb-8">
+                <p class="mb-2 text-sm font-bold uppercase tracking-[0.22em] text-primary">Naše okruženje</p>
+                <h1 class="mb-4 text-4xl font-bold font-heading text-primary_text md:text-5xl">Naš prostor</h1>
+                <div class="w-full rounded-2xl border border-primary/10 bg-white/70 p-6 md:p-8">
+                    <p class="text-xl leading-9 text-secondary_text">
+                        Predškolska ustanova „Čuperak” raspolaže prostranim i funkcionalno uređenim prostorom koji je osmišljen tako da deci pruži bezbedno, prijatno i podsticajno okruženje za igru, učenje i odmor. Sve prostorije su klimatizovane, opremljene kvalitetnim nameštajem prilagođenim dečjem uzrastu i materijalima koji razvijaju kreativnost, motoriku i radoznalost.
+                    </p>
+                </div>
+            </header>
+
+            <article class="mb-8 overflow-hidden rounded-3xl border border-primary/10 bg-white shadow-lg md:grid md:grid-cols-2">
+            <div class="relative aspect-[4/3] md:aspect-auto md:min-h-[20rem]">
+                <img
+                    src="/assets/img/prostor-prijemni.jpg"
+                    alt="Prijemni deo sa ormarićima i ofingerima za decu"
+                    class="absolute inset-0 h-full w-full object-cover"
+                    loading="lazy"
+                >
+            </div>
+
+            <div class="flex flex-col justify-center p-6 md:p-10">
+                <h2 class="mb-3 text-2xl font-bold font-heading text-primary_text">Ulaz i prijemni deo</h2>
+                <p class="leading-7 text-secondary_text">
+                    Na ulazu se nalazi kancelarijski prostor gde roditelji mogu obaviti razmenu informacija, dogovore o upisu i administrativne aktivnosti. Nakon kancelarije ulazi se u prijemni deo — toplo i veselo mesto gde mališani ostavljaju garderobu i obuću na svom ofingeru i u svom ormariću.
+                </p>
+            </div>
+        </article>
+
+            <h2 class="mb-6 text-3xl font-bold font-heading text-primary_text">Prostorije za rad sa decom</h2>
+            <div class="mb-10 grid grid-cols-1 gap-6 md:grid-cols-2">
+                <article class="overflow-hidden rounded-3xl border border-primary/10 bg-white shadow-md">
+                    <img
+                        src="/assets/img/prostor-jaslena.jpg"
+                        alt="Prostor za jaslenu grupu sa mekanim strunjačama i igračkama"
+                        class="aspect-[4/3] w-full object-cover"
+                        loading="lazy"
+                    >
+
+                    <div class="p-6">
+                        <h3 class="mb-3 text-xl font-bold font-heading text-primary_text">Prostor za jaslenu grupu</h3>
+                        <p class="leading-7 text-secondary_text">
+                            Posebno je prilagođen našim najmlađim članovima. Opremljen je mekanim anatomskim strunjačama, a nameštaj, igračke i materijali pažljivo su odabrani da podstiču razvoj motorike, koordinacije i senzorne stimulacije. Klima uređaj obezbeđuje prijatnu temperaturu tokom cele godine, dok je prostor organizovan za slobodnu igru i miran odmor.
+                        </p>
+                    </div>
+                </article>
+                <article class="overflow-hidden rounded-3xl border border-primary/10 bg-white shadow-md">
+                    <img
+                        src="/assets/img/prostor-vaspitna.jpg"
+                        alt="Prostor za vaspitnu grupu sa kreativnim materijalima"
+                        class="aspect-[4/3] w-full object-cover"
+                        loading="lazy"
+                    >
+                    <div class="p-6">
+                        <h3 class="mb-3 text-xl font-bold font-heading text-primary_text">Prostor za vaspitnu grupu</h3>
+                        <p class="leading-7 text-secondary_text">
+                            Centar je kreativnih radionica, otkrivanja i zajedničkog rada. Sadrži digitalni sto, bojice, tempere, papire, kreativne setove i prirodne materijale. Poseban kutak za odmor obuhvata bogatu zbirku knjiga, a prostor je podeljen na deo za grupni rad i „kreativni kutak”. Stolovi i stolice dizajnirani su za udobnost i pravilno držanje.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="overflow-hidden rounded-3xl border border-primary/10 bg-white shadow-md">
+                    <img
+                        src="/assets/img/prostor-predskolci.jpg"
+                        alt="Prostor za decu u godini pred polazak u školu"
+                        class="aspect-[4/3] w-full object-cover"
+                        loading="lazy"
+                    >
+                    <div class="p-6">
+                        <h3 class="mb-3 text-xl font-bold font-heading text-primary_text">Prostor za decu u godini pred polazak u školu</h3>
+                        <p class="leading-7 text-secondary_text">
+                            Ova prostorija je centar priprema za polazak u školu — mesto za učenje, stvaranje i razvoj samostalnosti. Opremljena je ergonomskim stolovima i stolicama, bogatom bibliotekom i raznovrsnim edukativnim materijalima. Postoje setovi za radionice i eksperimente, kao i posebni delovi za izlaganje dečjih radova.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="overflow-hidden rounded-3xl border border-primary/10 bg-white shadow-md">
+                    <img
+                        src="/assets/img/prostor-fizicke.jpg"
+                        alt="Prostor za fizičke aktivnosti, igru i gimnastiku"
+                        class="aspect-[4/3] w-full object-cover"
+                        loading="lazy"
+                    >
+                    <div class="p-6">
+                        <h3 class="mb-3 text-xl font-bold font-heading text-primary_text">Prostor za fizičke aktivnosti</h3>
+                        <p class="leading-7 text-secondary_text">
+                            Deca mogu da koriste savremene tramboline, bazen sa anatomskim sunđerima i zip line, kao i sportski teren za gimnastiku, timske igre i vannastavne fizičke aktivnosti.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+            <h2 class="mb-6 text-3xl font-bold font-heading text-primary_text">Dvorišta</h2>
+            <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+                <article class="rounded-3xl bg-amber-50 p-6 shadow-md md:p-8">
+                    <h3 class="mb-3 text-xl font-bold font-heading text-primary_text">Malo dvorište</h3>
+                    <p class="leading-7 text-secondary_text">
+                        Ograđeno je i obloženo ekološki ispravnom veštačkom travom koja mališanima omogućava bezbednu igru tokom toplih dana. Tenda pruža zaštitu od sunca, a dvorište se koristi za radionice i aktivnosti na otvorenom.
+                    </p>
+                </article>
+
+                <article class="rounded-3xl bg-emerald-50 p-6 shadow-md md:p-8">
+                    <h3 class="mb-3 text-xl font-bold font-heading text-primary_text">Veliko dvorište</h3>
+                    <p class="leading-7 text-secondary_text">
+                        Prostrano dvorište pruža bezbedan prostor za trčanje, druženje i kreativne igre na otvorenom. U njemu su veliki LEGO kocke, bazen sa šarenim lopticama, drvena kućica, vozići i automobili-igračke. Velika mreža štiti mališane od sunca tokom celog dana.
+                    </p>
+                </article>
+            </div>
+        </section>
 
 
 

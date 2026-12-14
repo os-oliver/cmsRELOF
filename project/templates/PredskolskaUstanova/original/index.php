@@ -683,6 +683,10 @@
                             </a>
                             <a href="#"
                                 class="flex items-center py-2 px-4 transition-colors">
+                                <i class="fas fa-file-alt mr-2 text-primary"></i>Programi
+                            </a>
+                            <a href="#"
+                                class="flex items-center py-2 px-4 transition-colors">
                                 <i class="fas fa-info-circle mr-2 text-primary"></i>Obaveštenja
                             </a>
                             <a href="#"
@@ -692,6 +696,14 @@
                             <a href="#"
                                 class="flex items-center py-2 px-4 transition-colors">
                                 <i class="fas fa-file-alt mr-2 text-primary"></i>Upis
+                            </a>
+                            <a href="#"
+                                class="flex items-center py-2 px-4 transition-colors">
+                                <i class="fas fa-palette mr-2 text-primary"></i>Aktivnosti
+                            </a>
+                            <a href="#" static="true"
+                                class="flex items-center py-2 px-4 transition-colors">
+                                <i class="fas fa-bus mr-2 text-primary"></i>Izleti
                             </a>
                         </div>
                     </div>
@@ -787,6 +799,10 @@
                             class="transition-colors dropdown-item flex items-center px-4 py-2 rounded-md text-sm">
                             <i class="fas fa-utensils mr-2 text-primary"></i>Jelovnik
                         </a>
+                        <a href="#" static="true"
+                            class="transition-colors dropdown-item flex items-center px-4 py-2 rounded-md text-sm">
+                            <i class="fas fa-file-alt mr-2 text-primary"></i>Programi
+                        </a>
                         <a href="#"
                             class="transition-colors dropdown-item flex items-center px-4 py-2 rounded-md text-sm">
                             <i class="fas fa-info-circle mr-2 text-primary"></i>Obaveštenja
@@ -798,6 +814,14 @@
                         <a href="#" static="true"
                             class="transition-colors dropdown-item flex items-center px-4 py-2 rounded-md text-sm">
                             <i class="fas fa-file-alt mr-2 text-primary"></i>Upis
+                        </a>
+                        <a href="#" static="true"
+                            class="transition-colors dropdown-item flex items-center px-4 py-2 rounded-md text-sm">
+                            <i class="fas fa-palette mr-2 text-primary"></i>Aktivnosti
+                        </a>
+                        <a href="#" static="true"
+                            class="transition-colors dropdown-item flex items-center px-4 py-2 rounded-md text-sm">
+                            <i class="fas fa-bus mr-2 text-primary"></i>Izleti
                         </a>
                     </div>
                 </div>
@@ -1242,6 +1266,7 @@
                         <li><a href="/vrtici" class="text-logocolor2/90 hover:text-primary_text transition-colors">Vrtići</a></li>
                         <li><a href="/obavestenja" class="text-logocolor2/90 hover:text-primary_text transition-colors">Obaveštenja</a></li>
                         <li><a href="/jelovnik" class="text-logocolor2/90 hover:text-primary_text transition-colors">Jelovnik</a></li>
+                        <li><a href="/izleti" class="text-logocolor2/90 hover:text-primary_text transition-colors">Izleti</a></li>
                     </ul>
                 </div>
                 <div>
