@@ -299,7 +299,7 @@ PHP;
         <section class="mb-14">
             <header class="mb-8">
                 <p class="mb-2 text-sm font-bold uppercase tracking-[0.22em] text-primary">Naše okruženje</p>
-                <h1 class="mb-4 text-4xl font-bold font-heading text-primary_text md:text-5xl">Naš prostor</h1>
+                <h1 class="text-4xl font-bold font-heading text-primary_text mb-2 text-center">Naš prostor</h1>
                 <div class="w-full rounded-2xl border border-primary/10 bg-white/70 p-6 md:p-8">
                     <p class="text-xl leading-9 text-secondary_text">
                         Predškolska ustanova „Čuperak” raspolaže prostranim i funkcionalno uređenim prostorom koji je osmišljen tako da deci pruži bezbedno, prijatno i podsticajno okruženje za igru, učenje i odmor. Sve prostorije su klimatizovane, opremljene kvalitetnim nameštajem prilagođenim dečjem uzrastu i materijalima koji razvijaju kreativnost, motoriku i radoznalost.

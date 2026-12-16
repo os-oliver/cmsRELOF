@@ -120,7 +120,7 @@ CSS;
     <section id="kampovi">
         <div class="container">
             <header class="mb-10 w-full">
-                <h1 class="text-4xl font-heading text-primary_text mb-2 mt-16">Kampovi</h1>
+                <h1 class="text-4xl font-bold font-heading text-primary_text mb-2 mt-16 text-center">Kampovi</h1>
             </header>
             <div class="card-grid">
                 <div class="kamp-card">

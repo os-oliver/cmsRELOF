@@ -395,7 +395,7 @@ PHP;
 <main class="bg-background min-h-screen font-body">
     <section class="container mx-auto px-4 py-12">
         <div class="mb-10 text-center md:text-left">
-            <h1 class="text-3xl md:text-4xl font-bold text-primary_text font-heading mb-2">Repertoar</h1>
+            <h1 class="text-4xl font-bold font-heading text-primary_text mb-2 text-center">Repertoar</h1>
             <p class="text-secondary_text max-w-2xl">Pregled naših predstava i izvođenja</p>
         </div>
 

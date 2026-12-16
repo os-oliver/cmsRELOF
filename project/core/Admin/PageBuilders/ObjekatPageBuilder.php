@@ -11,10 +11,10 @@ class ObjekatPageBuilder extends BasePageBuilder
     <div class="container mx-auto px-6 max-w-5xl">
 
       <!-- Naslov sekcije sa linijom -->
-      <h2 class="text-4xl font-extrabold text-primary_text mb-6 relative inline-block">
+      <h1 class="text-4xl font-bold font-heading text-primary_text mb-2 text-center">
         Naš Objekat
-        <span class="block w-24 h-1 bg-primary mt-2 rounded-full"></span>
-      </h2>
+        <span class="block w-24 h-1 bg-primary mx-auto mt-2 rounded-full"></span>
+      </h1>
 
       <!-- Glavni sadržaj -->
       <div class="flex flex-col md:flex-row md:gap-12 mt-10">

@@ -9,7 +9,7 @@ class AktivnostiPageBuilder extends BasePageBuilder
     <section class="container mx-auto px-4 py-12 md:py-16">
         <header class="mb-10 w-full">
             <p class="mb-3 text-sm font-bold uppercase tracking-[0.22em] text-primary">Tokom školske godine</p>
-            <h1 class="mb-5 font-heading text-4xl font-bold text-primary_text md:text-5xl">Dodatne aktivnosti</h1>
+            <h1 class="text-4xl font-bold font-heading text-primary_text mb-2 text-center">Dodatne aktivnosti</h1>
             <div class="rounded-3xl border border-primary/10 bg-white p-6 shadow-lg md:p-8">
                 <p class="text-xl leading-9 text-secondary_text">
                     Pored redovnog programa, deci u „Čuperku” nudimo niz dodatnih aktivnosti koje obogaćuju iskustvo, razvijaju nove veštine i pružaju nezaboravne trenutke. Aktivnosti se realizuju redovno tokom školske godine, nisu uključene u redovnu cenu vrtića i ostvaruju se u saradnji sa stručnjacima i partnerima naše ustanove.

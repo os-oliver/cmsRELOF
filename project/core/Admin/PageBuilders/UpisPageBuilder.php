@@ -13,11 +13,11 @@ class UpisPageBuilder extends BasePageBuilder
     </button>
   </div>
 
-  <section class="relative min-h-screen flex items-center overflow-hidden pt-16 hero-gradient">
+  <section class="relative flex items-center overflow-hidden pt-16 hero-gradient">
     <div class="absolute inset-0 z-0"></div>
 
     <div class="relative z-10 w-full max-w-4xl mx-auto px-6 text-center font-body text-secondary_text">
-      <h1 class="text-5xl font-heading text-primary_text mb-4">Upis</h1>
+      <h1 class="text-4xl font-bold font-heading text-primary_text mb-2 mt-16 text-center">Upis</h1>
 
       <p class="leading-relaxed mb-6 text-center">
         Dobrodošli! Ovde možete pronaći sve informacije o upisu u našu predškolsku ustanovu. 
@@ -30,7 +30,7 @@ class UpisPageBuilder extends BasePageBuilder
         Dokumentacija za upis
       </a>
 
-      <p class="text-sm mt-4 text-gray-600">
+      <p class="text-sm mt-4 text-gray-600 mb-5">
         Klikom na link bićete preusmereni na stranicu koja sadrži sve potrebne informacije za upis.
       </p>
     </div>

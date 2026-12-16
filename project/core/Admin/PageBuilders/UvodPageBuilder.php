@@ -11,10 +11,10 @@ class UvodPageBuilder extends BasePageBuilder
   <div class="container mx-auto px-6 max-w-4xl">
     
     <!-- Naslov -->
-    <h2 class="text-5xl font-extrabold text-primary_text tracking-tight mb-6 relative inline-block">
+    <h1 class="text-4xl font-bold font-heading text-primary_text mb-2 text-center">
       Održivost
       <span class="block w-24 h-1 bg-primary mx-auto mt-3 rounded-full"></span>
-    </h2>
+    </h1>
 
     <!-- Tekst -->
     <p class="text-lg md:text-xl text-secondary_text leading-relaxed font-light italic">

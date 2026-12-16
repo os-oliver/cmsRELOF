@@ -298,7 +298,7 @@ PHP;
 <main class="bg-background min-h-screen">
     <section class="container mx-auto px-4 py-12">
         <div class="mb-8">
-            <h1 class="text-3xl font-heading font-bold text-primary mb-2">Publikacije</h1>
+            <h1 class="text-4xl font-bold font-heading text-primary_text mb-2 text-center">Publikacije</h1>
             <p class="text-secondary_text">Publikacije obrazovnog centra posvećene unapređenju znanja i stručnog razvoja.</p>
         </div>
 

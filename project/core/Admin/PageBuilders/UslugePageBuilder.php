@@ -299,7 +299,7 @@ PHP;
 <main class="bg-background min-h-screen">
     <section class="container mx-auto px-4 py-12">
         <div class="mb-8">
-            <h1 class="text-4xl font-bold font-heading text-gray-900 mb-2">Usluge</h1>
+            <h1 class="text-4xl font-bold font-heading text-primary_text mb-2 text-center">Usluge</h1>
             <p class="text-gray-600">Prava i usluge koje pruža naša ustanova</p>
         </div>
 

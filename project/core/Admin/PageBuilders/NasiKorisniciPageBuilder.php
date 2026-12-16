@@ -8,7 +8,7 @@ class NasiKorisniciPageBuilder extends BasePageBuilder
 <main class="min-h-screen pt-24 flex-grow bg-background">
     <div class="max-w-6xl mx-auto py-12 px-6">
         <div class="bg-primary/70 text-white py-16 px-8 text-center rounded-2xl mb-12 shadow-lg">
-            <h1 class="text-4xl font-bold font-heading mb-4">Naši korisnici</h1>
+            <h1 class="text-4xl font-bold font-heading text-primary_text mb-2 text-center">Naši korisnici</h1>
             <p class="text-xl opacity-90 font-body">Podrška i briga za našu zajednicu</p>
         </div>
 

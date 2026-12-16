@@ -15,11 +15,11 @@ class CenovnikPageBuilder extends BasePageBuilder
     </button>
   </div>
 
-  <section class="relative min-h-screen flex items-center overflow-hidden pt-16 hero-gradient">
+  <section class="relative flex items-center overflow-hidden pt-16 hero-gradient">
     <div class="absolute inset-0 z-0"></div>
 
     <div class="relative z-10 w-full max-w-4xl mx-auto px-6 text-center font-body text-secondary_text">
-      <h1 class="text-5xl font-heading mb-4 text-primary_text">Cenovnik predškolske ustanove</h1>
+      <h1 class="text-4xl font-bold font-heading text-primary_text mb-2 mt-16 text-center">Cenovnik predškolske ustanove</h1>
 
       <p class="leading-relaxed mb-4 text-justify">
         Naša predškolska ustanova teži da pruži najviši kvalitet vaspitno–obrazovnog rada, uz transparentne i pristupačne cene. 
@@ -38,7 +38,7 @@ class CenovnikPageBuilder extends BasePageBuilder
         <li class="mb-2">&nbsp;<strong>Dodatne aktivnosti:&nbsp;</strong> engleski jezik, ritmika, kreativne radionice, sportske sekcije i logoped.</li>
       </ul>
 
-      <div class="flex items-center justify-center gap-4">
+      <div class="flex items-center justify-center gap-4 mb-5">
         <a id="downloadMenuBtn" href="/dokumenti?search=&amp;sort=date_desc&amp;categories%5B%5D=8" target="_blank" rel="noopener noreferrer"
            class="inline-flex items-center gap-2 bm-2 bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-5 rounded-lg shadow-md focus:outline-none focus:ring-4 focus:ring-green-300"
            aria-label="Pogledajte cenovnik">
@@ -49,7 +49,7 @@ class CenovnikPageBuilder extends BasePageBuilder
           Pogledajte cenovnik
         </a>
 
-        <a href="/kontakt" class="inline-block underline">Kontaktirajte nas za više informacija</a>
+        <a href="/kontakt" class="inline-block underline mb-5">Kontaktirajte nas za više informacija</a>
       </div>
 
     </div>

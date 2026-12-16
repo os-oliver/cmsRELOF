@@ -138,7 +138,7 @@ HTML;
         <div class="max-w-6xl mx-auto">
             <!-- Header -->
             <div class="text-center mb-16">
-                <h1 class="text-5xl font-heading font-bold text-primary_text">
+                <h1 class="text-4xl font-bold font-heading text-primary_text mb-2 text-center">
                     Kontaktirajte nas
                 </h1>
                 <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed font-body">

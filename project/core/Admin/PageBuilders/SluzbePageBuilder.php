@@ -275,7 +275,7 @@ PHP;
 <main class="bg-background min-h-screen">
     <section class="container mx-auto px-4 py-12">
         <div class="mb-8">
-            <h1 class="text-4xl font-bold font-heading text-gray-900 mb-2">Službe</h1>
+            <h1 class="text-4xl font-bold font-heading text-primary_text mb-2 text-center">Službe</h1>
             <p class="text-gray-600">Upoznajte naše službe i njihove nadležnosti</p>
         </div>
 

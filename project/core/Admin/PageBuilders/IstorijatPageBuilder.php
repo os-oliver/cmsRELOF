@@ -20,12 +20,12 @@ class IstorijatPageBuilder extends BasePageBuilder
     <div class="absolute bottom-0 left-0 h-52 w-52 -translate-x-1/3 translate-y-1/3 rounded-full bg-primary/5"></div>
 
     <div class="relative z-10 mx-auto w-full max-w-6xl px-5 sm:px-8">
-      <header class="mb-10 max-w-3xl md:mb-14">
+      <header class="mx-auto mb-10 max-w-3xl text-center md:mb-14">
         <p class="mb-3 text-sm font-bold uppercase tracking-[0.24em] text-primary">O našoj ustanovi</p>
-        <h1 class="font-heading text-4xl font-bold leading-tight text-primary_text md:text-5xl">
+        <h1 class="text-4xl font-bold font-heading text-primary_text mb-2 text-center">
           Istorijat
         </h1>
-        <div class="mt-5 h-1 w-20 rounded-full bg-primary"></div>
+        <div class="mt-5 h-1 w-200 rounded-full bg-primary"></div>
       </header>
 
       <article class="overflow-hidden rounded-3xl border border-primary/10 bg-white/70 shadow-xl shadow-primary/5 backdrop-blur-sm">

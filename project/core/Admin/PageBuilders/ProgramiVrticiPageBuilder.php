@@ -9,7 +9,7 @@ class ProgramiVrticiPageBuilder extends BasePageBuilder
     <section class="container mx-auto px-4 py-12 md:py-16">
         <header class="mb-10 w-full">
             <p class="mb-3 text-sm font-bold uppercase tracking-[0.22em] text-primary">Predškolsko obrazovanje</p>
-            <h1 class="mb-5 font-heading text-4xl font-bold text-primary_text md:text-5xl">Program i grupe</h1>
+            <h1 class="text-4xl font-bold font-heading text-primary_text mb-2 text-center">Program i grupe</h1>
             <div class="rounded-3xl border border-primary/10 bg-white p-6 shadow-lg md:p-8">
                 <p class="mb-4 text-xl leading-9 text-secondary_text">
                     U „Čuperku” radimo po novim Osnovama programa predškolskog vaspitanja „Godine uzleta”, koje dete stavljaju u centar procesa učenja i razvoja.

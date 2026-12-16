@@ -9,7 +9,7 @@ class IzletiPageBuilder extends BasePageBuilder
     <section class="container mx-auto w-full px-4 py-12 md:py-16">
         <header class="mb-12 w-full">
             <p class="mb-3 text-sm font-bold uppercase tracking-[0.22em] text-primary">Upoznavanje i druženje</p>
-            <h1 class="mb-5 font-heading text-4xl font-bold text-primary_text md:text-5xl">Jednodnevni izleti</h1>
+            <h1 class="text-4xl font-bold font-heading text-primary_text mb-2 text-center">Jednodnevni izleti</h1>
             <div class="w-full rounded-3xl border border-primary/10 bg-white p-6 shadow-lg md:p-8">
                 <p class="text-xl leading-9 text-secondary_text">
                     Pored redovnih dodatnih aktivnosti, u „Čuperku” organizujemo i posebne povremene događaje koji obogaćuju iskustvo naših mališana. Jednodnevni izleti kombinuju igru, učenje, druženje i upoznavanje novih prostora uz organizovan prevoz i odgovorno praćenje od strane vaspitača.

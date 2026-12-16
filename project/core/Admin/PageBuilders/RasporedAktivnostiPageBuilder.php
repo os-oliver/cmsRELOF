@@ -19,7 +19,7 @@ class RasporedAktivnostiPageBuilder extends BasePageBuilder
     <div class="absolute inset-0 z-0"></div>
 
     <div class="relative z-10 w-full max-w-4xl mx-auto px-6 text-center font-body text-secondary_text">
-      <h1 class="text-primary_text text-5xl font-heading mb-6">Raspored aktivnosti u vrtiću</h1>
+      <h1 class="text-4xl font-bold font-heading text-primary_text mb-2 text-center">Raspored aktivnosti u vrtiću</h1>
 
       <p class="leading-relaxed mb-4 text-justify">
         Naš dnevni raspored osmišljen je tako da deci pruži balans između igre, učenja, odmora i kreativnog izražavanja. 
