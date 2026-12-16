@@ -33,7 +33,6 @@ class VestiPageBuilder extends BasePageBuilder
         $latinTexts = [
             'search_placeholder' => 'Pretraži...',
             'apply_button' => 'Primeni',
-            'all_categories' => 'Sve kategorije',
             'date_and_time' => 'Datum i vreme',
             'location' => 'Lokacija',
             'event_details' => 'Detalji događaja',
@@ -83,23 +82,6 @@ class VestiPageBuilder extends BasePageBuilder
     backdrop-filter: blur(15px) saturate(180%);
     -webkit-backdrop-filter: blur(15px) saturate(180%);
     border: 1px solid rgba(255, 255, 255, 0.3);
-}
-
-/* ============================================
-   KATEGORIJA CHIP
-   ============================================ */
-.category-chip {
-    display: inline-flex;
-    align-items: center;
-    padding: 0.375rem 0.875rem;
-    background: rgba(107, 114, 128, 0.9);
-    backdrop-filter: blur(10px);
-    color: #ffffff;
-    border-radius: 9999px;
-    font-size: 0.75rem;
-    font-weight: 600;
-    letter-spacing: 0.025em;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
 }
 
 /* ============================================
@@ -262,25 +244,6 @@ class VestiPageBuilder extends BasePageBuilder
     pointer-events: none;
 }
 
-/* Kategorijska traka */
-.news-category-ribbon {
-    position: absolute;
-    top: 24px;
-    left: -8px;
-    padding: 12px 24px 12px 16px;
-    font-weight: 700;
-    font-size: 0.85rem;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-    color: #ffffff;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
-    z-index: 10;
-    clip-path: polygon(0 0, 100% 0, 95% 50%, 100% 100%, 0 100%);
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
 /* Sadržaj kartice */
 .news-content-area {
     position: absolute;
@@ -413,7 +376,7 @@ class VestiPageBuilder extends BasePageBuilder
 CSS;
 
     protected string $topBar = <<<'PHP'
-function renderTopbar(array $categories, string $locale, string $searchValue = '', int|string|null $selectedCategoryId = null, array $texts = []): string
+function renderTopbar(string $locale, string $searchValue = '', array $texts = []): string
 {
     $safeSearchValue = htmlspecialchars($searchValue, ENT_QUOTES, 'UTF-8');
     $html = "<form method='GET' action='' class='glass-search flex flex-col sm:flex-row items-center justify-between p-6 rounded-2xl shadow-md mb-8 gap-4'>";
@@ -423,19 +386,7 @@ function renderTopbar(array $categories, string $locale, string $searchValue = '
             {$texts['apply_button']}
         </button>
     </div>";
-    $html .= "<div class='flex items-center w-full sm:w-auto'>
-        <select name='category' class='w-full sm:w-64 rounded-xl px-5 py-3 focus:outline-none focus:ring-2 transition-all shadow-sm bg-white/80 backdrop-blur-sm appearance-none cursor-pointer'>
-            <option value=''>{$texts['all_categories']}</option>";
-
-    foreach ($categories as $cat) {
-        $translations = $cat['translations'];
-        $code = $cat['option_value'];
-        $name = $translations[$locale] ?? $translations['sr'];
-        $selected = ($selectedCategoryId == $cat['option_value']) ? 'selected' : '';
-        $html .= "<option value='{$code}' {$selected}>{$name}</option>";
-    }
-
-    $html .= "</select></div></form>";
+    $html .= "</form>";
     return $html;
 }
 
@@ -458,39 +409,6 @@ function cardRender(array $item, array $fieldLabels, string $locale): string
     $autor = htmlspecialchars($item['fields']['autor'][$locale] ?? '', ENT_QUOTES, 'UTF-8');
     $imageUrl = !empty($item['image']) ? htmlspecialchars($item['image'], ENT_QUOTES, 'UTF-8') : null;
     $itemId = htmlspecialchars($item['id'] ?? '', ENT_QUOTES, 'UTF-8');
-    $kategorija = htmlspecialchars($item['fields']['main_category'][$locale] ?? '', ENT_QUOTES, 'UTF-8');
-
-    // Kategorijske ikone
-    $categoryIcons = [
-        'Kultura' => 'fas fa-theater-masks',
-        'Obrazovanje' => 'fas fa-graduation-cap',
-        'Inovacije' => 'fas fa-lightbulb',
-        'Zdravlje' => 'fas fa-heartbeat',
-        'Tehnologija' => 'fas fa-microchip',
-        'Култура' => 'fas fa-theater-masks',
-        'Образовање' => 'fas fa-graduation-cap',
-        'Иновације' => 'fas fa-lightbulb',
-        'Здравље' => 'fas fa-heartbeat',
-        'Технологија' => 'fas fa-microchip'
-    ];
-
-    // Kategorijske boje - koristi sekundarnu i akcent boju
-    $categoryColors = [
-        'Kultura' => ['from' => '#9333ea', 'to' => '#6b21a8'],      // secondary
-        'Obrazovanje' => ['from' => '#2563eb', 'to' => '#1e40af'],  // primary
-        'Inovacije' => ['from' => '#f59e0b', 'to' => '#d97706'],    // narandžasta
-        'Zdravlje' => ['from' => '#14b8a6', 'to' => '#0d9488'],     // accent (tirkiz)
-        'Tehnologija' => ['from' => '#8b5cf6', 'to' => '#7c3aed'],  // ljubičasta
-        'Култура' => ['from' => '#9333ea', 'to' => '#6b21a8'],
-        'Образовање' => ['from' => '#2563eb', 'to' => '#1e40af'],
-        'Иновације' => ['from' => '#f59e0b', 'to' => '#d97706'],
-        'Здравље' => ['from' => '#14b8a6', 'to' => '#0d9488'],
-        'Технологија' => ['from' => '#8b5cf6', 'to' => '#7c3aed']
-    ];
-
-    $categoryIcon = $categoryIcons[$kategorija] ?? 'fas fa-newspaper';
-    $categoryColor = $categoryColors[$kategorija] ?? ['from' => '#6b7280', 'to' => '#4b5563'];
-
     // Skraćivanje opisa
     $shortDescription = $opis;
     if (mb_strlen($opis) > 150) {
@@ -507,16 +425,6 @@ function cardRender(array $item, array $fieldLabels, string $locale): string
         <div class='news-hero-image'>
             <img src='{$imageUrl}' alt='{$naslov}'>
             <div class='news-gradient-overlay'></div>";
-
-        // Kategorijska traka
-        if ($kategorija) {
-            $gradientStyle = "background: linear-gradient(135deg, {$categoryColor['from']} 0%, {$categoryColor['to']} 100%);";
-            $html .= "
-            <div class='news-category-ribbon' style='{$gradientStyle}'>
-                <i class='{$categoryIcon}'></i>
-                <span>{$kategorija}</span>
-            </div>";
-        }
 
         // Sadržaj preko slike
         $html .= "
@@ -613,10 +521,9 @@ PHP;
     <section class="container mx-auto px-4 py-12">
         <div class="mb-8">
             <h1 class="text-4xl font-bold font-heading text-primary_text mb-2 text-center">Vesti</h1>
-            <p class="text-lg text-secondary_text text-center">Istražite našu bogatu ponudu kulturnih događaja</p>
         </div>
 
-        <?php echo renderTopbar($categories, $locale, $search, $categoryId, $texts); ?>
+        <?php echo renderTopbar($locale, $search, $texts); ?>
 
         <div class="performances-grid">
             <?php
@@ -646,8 +553,6 @@ HTML;
         $additionalPHP = <<<'PHP'
 use App\Models\Content;
 use App\Controllers\LanguageMapperController;
-use App\Models\ContentType;
-use App\Models\GenericCategory;
 use App\Utils\HashMapTransformer;
 
 if (session_status() === PHP_SESSION_NONE) {
@@ -667,17 +572,9 @@ $descriptionMaxLength = __DESC_MAX_LENGTH__;
 $paginationRange = __PAGINATION_RANGE__;
 
 $currentPage = max(1, (int) ($_GET['page'] ?? 1));
-$categoryId = isset($_GET['category']) && $_GET['category'] !== ''
-    ? (is_numeric($_GET['category'])
-        ? (int) $_GET['category']
-        : trim((string) $_GET['category'])
-      )
-    : null;
-$search = $_GET['search'] ?? '';
-
-$categories = ContentType::fetchMainCategoriesByContentTypeCode($slug, true);
+$search = is_string($_GET['search'] ?? null) ? trim($_GET['search']) : '';
 $itemsList = $slug
-    ? (new Content())->fetchListData($slug, $search, $currentPage, $itemsPerPage, $categoryId, $locale, 'datum', 'DESC')
+    ? (new Content())->fetchListData($slug, $search, $currentPage, $itemsPerPage, $locale, 'datum', 'DESC')
     : ['success' => false, 'items' => [], 'total' => 0];
 
 $config = $fieldLabels = [];
@@ -691,7 +588,6 @@ $translator = new LanguageMapperController();
 $latinTexts = [
     'search_placeholder' => 'Pretraži...',
     'apply_button' => 'Primeni',
-    'all_categories' => 'Sve kategorije',
     'date_and_time' => 'Datum i vreme',
     'location' => 'Lokacija',
     'event_details' => 'Detalji događaja',

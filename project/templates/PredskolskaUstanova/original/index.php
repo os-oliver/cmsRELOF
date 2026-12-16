@@ -743,12 +743,19 @@
         </button>
     </div>
     <header class="fixed w-full z-50 transition-all duration-300 py-3 backdrop-blur-md shadow-sm bg-background/95">
-        <div class="container mx-auto px-4 flex justify-between items-center">
-            <!-- Logo Section -->
-            <a href="/" class="flex items-center flex-shrink-0 rounded-xl overflow-hidden shadow-md hover:shadow-lg transition-all duration-300 hover:scale-105">
-                <img src="/assets/img/logo-slika.jpg" alt="Naziv institucije"
-                    class="h-12 sm:h-14 md:h-16 w-auto block" />
-            </a>
+    <div class="container mx-auto px-4 flex justify-between items-center">
+
+        <!-- Logo Section -->
+        <a href="/" class="flex items-center gap-3 flex-shrink-0 rounded-xl transition-all duration-300 hover:scale-105">
+
+            <img src="/assets/img/logo-slika.jpg" alt="Čuperak logo"
+                class="h-12 sm:h-14 md:h-16 w-auto block" />
+
+            <span class="text-2xl sm:text-3xl font-bold text-primary font-heading">
+                Čuperak
+            </span>
+
+        </a>
             <!-- Desktop Navigation -->
             <nav id="navBarID" class="hidden lg:flex space-x-4 xl:space-x-8 font-heading2 text-secondary_text hover:text-primary_text">
                 <div class="dropdown relative group transition-colors">
@@ -1287,7 +1294,7 @@
                         </li>
                         <li class="flex items-start">
                             <i class="fas fa-envelope text-logocolor2 mt-1 mr-3"></i>
-                            <span data-translate="off">mejl@gmail.com</span>
+                            <span data-translate="off">pucuperak.kv@gmail.com</span>
                         </li>
                         <li class="flex items-start">
                             <i class="fas fa-clock text-logocolor2 mt-1 mr-3"></i>

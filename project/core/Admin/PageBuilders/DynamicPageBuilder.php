@@ -7,10 +7,12 @@ use App\Controllers\ContentController;
 class DynamicPageBuilder extends BasePageBuilder
 {
     protected string $slug;
+    private bool $showCategories;
 
-    public function __construct(string $slug)
+    public function __construct(string $slug, bool $showCategories = true)
     {
         $this->slug = $slug;
+        $this->showCategories = $showCategories;
     }
 
     protected string $css = <<<CSS
@@ -178,7 +180,7 @@ class DynamicPageBuilder extends BasePageBuilder
 CSS;
 
     protected string $functions = <<<'PHP'
-function renderTopbar(array $categories, string $searchValue = '', int|string|null $selectedCategoryId = null, array $texts = []): string
+function renderTopbar(array $categories, string $searchValue = '', int|string|null $selectedCategoryId = null, array $texts = [], bool $showCategories = true): string
 {
     $safeSearchValue = htmlspecialchars($searchValue, ENT_QUOTES, 'UTF-8');
     $html = "<form method='GET' action='' class='glass-search flex flex-col sm:flex-row items-center justify-between p-6 rounded-2xl shadow-md mb-8 gap-4'>";
@@ -188,41 +190,45 @@ function renderTopbar(array $categories, string $searchValue = '', int|string|nu
             {$texts['apply_button']}
         </button>
     </div>";
-    $html .= "<div class='flex items-center w-full sm:w-auto'>
+    if ($showCategories) {
+        $html .= "<div class='flex items-center w-full sm:w-auto'>
         <select name='category' class='w-full sm:w-64 rounded-xl px-5 py-3 focus:outline-none focus:ring-2 transition-all shadow-sm bg-white/80 backdrop-blur-sm appearance-none cursor-pointer'>
             <option value=''>{$texts['all_categories']}</option>";
 
-    foreach ($categories as $cat) {
-        $id = htmlspecialchars($cat['id'], ENT_QUOTES, 'UTF-8');
-        $name = htmlspecialchars($cat['name'], ENT_QUOTES, 'UTF-8');
+        foreach ($categories as $cat) {
+            $id = htmlspecialchars($cat['id'], ENT_QUOTES, 'UTF-8');
+            $name = htmlspecialchars($cat['name'], ENT_QUOTES, 'UTF-8');
 
-        $isSelected = false;
+            $isSelected = false;
 
-        if ($selectedCategoryId !== null) {
-            if (is_numeric($selectedCategoryId) && (int)$selectedCategoryId === (int)$cat['id']) {
-                $isSelected = true;
-            } elseif (is_string($selectedCategoryId) && strtolower($selectedCategoryId) === strtolower($cat['name'])) {
-                $isSelected = true;
+            if ($selectedCategoryId !== null) {
+                if (is_numeric($selectedCategoryId) && (int)$selectedCategoryId === (int)$cat['id']) {
+                    $isSelected = true;
+                } elseif (is_string($selectedCategoryId) && strtolower($selectedCategoryId) === strtolower($cat['name'])) {
+                    $isSelected = true;
+                }
             }
+
+            $selected = $isSelected ? 'selected' : '';
+            $html .= "<option value='{$id}' {$selected}>{$name}</option>";
         }
 
-        $selected = $isSelected ? 'selected' : '';
-        $html .= "<option value='{$id}' {$selected}>{$name}</option>";
+        $html .= "</select></div>";
     }
 
-    $html .= "</select></div></form>";
+    $html .= "</form>";
     return $html;
 }
 
 
-function cardRender(array $item, array $fieldLabels, string $locale): string
+function cardRender(array $item, array $fieldLabels, string $locale, bool $showCategory = true): string
 {
     $item = HashMapTransformer::remapToOldItemStructure($item, $locale);
     $fields = [];
 
     // Add category as a chip if exists
     $categoryHtml = '';
-    if (!empty($item['category'])) {
+    if ($showCategory && !empty($item['category'])) {
         $catValue = htmlspecialchars($item['category']['content'] ?? '', ENT_QUOTES, 'UTF-8');
         if ($catValue) {
             $categoryHtml = "<div class='absolute top-3 right-3 z-10'>
@@ -380,14 +386,14 @@ PHP;
             <p class="text-gray-600 text-center"><?php echo htmlspecialchars($pageDescription, ENT_QUOTES, 'UTF-8'); ?></p>
         </div>
 
-        <?php echo renderTopbar($categories, $search, $categoryId, $texts); ?>
+        <?php echo renderTopbar($categories, $search, $categoryId, $texts, $showCategories); ?>
 
         <div class="performances-grid">
             <?php
             if ($itemsList['success'] && !empty($itemsList['items'])) {
                 echo '<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">';
                 foreach ($itemsList['items'] as $item) {
-                    echo cardRender($item, $fieldLabels, $locale);
+                    echo cardRender($item, $fieldLabels, $locale, $showCategories);
                 }
                 echo '</div>';
 
@@ -422,6 +428,7 @@ HTML;
 
             $locale = $_SESSION['locale'] ?? 'sr-Cyrl';
             $slug = '__SLUG__';
+            $showCategories = __SHOW_CATEGORIES__;
 
             $pageTitle = ($locale === 'sr-Cyrl')
                 ? $translator->latin_to_cyrillic(ucfirst($slug))
@@ -437,7 +444,7 @@ HTML;
                 $itemsPerPage = (int)$_GET['per_page'];
             }
             $currentPage = max(1, (int) ($_GET['page'] ?? 1));
-            $categoryId = isset($_GET['category']) && $_GET['category'] !== ''
+            $categoryId = $showCategories && isset($_GET['category']) && $_GET['category'] !== ''
         ? (is_numeric($_GET['category'])
             ? (int) $_GET['category']
             : trim((string) $_GET['category'])
@@ -445,7 +452,7 @@ HTML;
         : null;
             $search = $_GET['search'] ?? '';
 
-            $categories = GenericCategory::fetchAll($slug, $locale);
+            $categories = $showCategories ? GenericCategory::fetchAll($slug, $locale) : [];
             $itemsList = $slug ? (new Content())->fetchListData($slug, $search, $currentPage, $itemsPerPage, $categoryId)
                             : ['success' => false, 'items' => []];
 
@@ -460,13 +467,16 @@ HTML;
             $latinTexts = [
                 'search_placeholder' => 'Pretraži...',
                 'apply_button' => 'Primeni',
-                'all_categories' => 'Sve kategorije',
                 'date_and_time' => 'Datum i vreme',
                 'location' => 'Lokacija',
                 'event_details' => 'Detalji događaja',
                 'no_items_found' => 'Nema pronađenih stavki',
                 'months' => ['jan', 'feb', 'mar', 'apr', 'maj', 'jun', 'jul', 'avg', 'sep', 'okt', 'nov', 'dec']
             ];
+
+            if ($showCategories) {
+                $latinTexts['all_categories'] = 'Sve kategorije';
+            }
 
             $texts = ($locale === 'sr-Cyrl')
                 ? $translator->latin_to_cyrillic_array($latinTexts)
@@ -476,6 +486,7 @@ HTML;
         $additionalPHP .= "\n" . $this->functions;
         $additionalPHP = str_replace('{{SLUG}}', $this->slug, $additionalPHP);
         $additionalPHP = str_replace('__SLUG__', addslashes($this->slug), $additionalPHP);
+        $additionalPHP = str_replace('__SHOW_CATEGORIES__', $this->showCategories ? 'true' : 'false', $additionalPHP);
 
         $content = $this->getHeader($this->css, $additionalPHP);
         $content .= $this->getCommonIncludes();

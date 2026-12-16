@@ -286,7 +286,7 @@ PHP;
 <main class="bg-gradient-to-br from-secondary_background to-background min-h-screen">
     <section class="container mx-auto px-4 py-12">
         <div class="mb-8">
-            <h1 class="text-4xl font-bold font-heading text-primary_text mb-2 text-center">Događaji</h1>
+            <h1 class="text-3xl font-bold text-primary_text mb-2">Događaji</h1>
             <p class="text-secondary_text">Istražite našu bogatu ponudu kulturnih događaja</p>
         </div>
 

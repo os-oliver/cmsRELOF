@@ -708,7 +708,7 @@ class PageExporter
             case 'destinacije':
                 return new DestinacijePageBuilder('Destinacije');
             case 'manifestacije':
-                return new DynamicPageBuilder('Manifestacije');
+                return new DynamicPageBuilder('Manifestacije', false);
             case 'smestaj':
                 return new DynamicPageBuilder('Smestaj');
             case 'gastronomija':
