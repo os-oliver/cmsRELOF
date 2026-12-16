@@ -55,6 +55,7 @@ use App\Admin\PageBuilders\PublikacijePageBuilder;
 use App\Admin\PageBuilders\SeminarPageBuilder;
 use App\Admin\PageBuilders\AktivnostiPageBuilder;
 use App\Admin\PageBuilders\IzletiPageBuilder;
+use App\Admin\PageBuilders\KampoviPageBuilder;
 use App\Utils\Config;
 use DOMDocument;
 use DOMNode;
@@ -770,6 +771,8 @@ class PageExporter
                 return new AktivnostiPageBuilder($name, $this->data);
             case 'izleti':
                 return new IzletiPageBuilder($name, $this->data);
+            case 'kampovi':
+                return new KampoviPageBuilder('Kampovi', $this->data);
             
             default:
                 return new BasicPageBuilder($name, $this->data);
@@ -838,6 +841,8 @@ class PageExporter
             return 'aktivnosti';
         } elseif (strpos($name, 'izleti') !== false) {
             return 'izleti';
+        } elseif (strpos($name, 'kampovi') !== false) {
+            return 'kampovi';
         } elseif (strpos($name, 'gastronomija') !== false) {
             return 'gastronomija';
         } elseif (strpos($name, 'ansambl') !== false) {

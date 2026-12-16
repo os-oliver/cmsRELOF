@@ -705,6 +705,10 @@
                                 class="flex items-center py-2 px-4 transition-colors">
                                 <i class="fas fa-bus mr-2 text-primary"></i>Izleti
                             </a>
+                            <a href="/kampovi" static="true"
+                                class="flex items-center py-2 px-4 transition-colors">
+                                <i class="fas fa-campground mr-2 text-primary"></i>Kampovi
+                            </a>
                         </div>
                     </div>
                     <a href="#"
@@ -822,6 +826,10 @@
                         <a href="#" static="true"
                             class="transition-colors dropdown-item flex items-center px-4 py-2 rounded-md text-sm">
                             <i class="fas fa-bus mr-2 text-primary"></i>Izleti
+                        </a>
+                        <a href="/kampovi" static="true"
+                            class="transition-colors dropdown-item flex items-center px-4 py-2 rounded-md text-sm">
+                            <i class="fas fa-campground mr-2 text-primary"></i>Kampovi
                         </a>
                     </div>
                 </div>
