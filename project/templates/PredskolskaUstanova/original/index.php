@@ -983,7 +983,7 @@
 
                 <!-- Dugmad -->
                 <div class="flex flex-wrap gap-4">
-                    <a href="/0-nama/misija"
+                    <a href="/o-nama/misija"
                         class="group inline-flex items-center gap-2 bg-primary text-background
                             px-8 py-4 rounded-full text-lg font-semibold shadow-lg shadow-primary/30
                             hover:bg-primary_hover hover:-translate-y-0.5 transition-all">
@@ -1216,6 +1216,15 @@
                 </p>
             </div>
             <div id="galleryCards" class="gallery-grid gap-6">
+                <div class="gallery-item rounded-xl overflow-hidden relative">
+                    <img id="g-image_file_path"
+                        src="https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?auto=format&fit=crop&w=600&q=80"
+                        alt="Gallery Space" class="w-full h-full object-cover">
+                    <div class="overlay-content text-background">
+                        <h3 id="g-description">Lorem ipsum</h3>
+                        <p id="g-title">Lorem ipsum</p>
+                    </div>
+                </div>
                 <div class="gallery-item rounded-xl overflow-hidden relative">
                     <img id="g-image_file_path"
                         src="https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?auto=format&fit=crop&w=600&q=80"
