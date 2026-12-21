@@ -419,10 +419,6 @@
             <!-- Desktop Navigation -->
             <nav id="navBarID"
                 class="hidden lg:flex space-x-4 xl:space-x-8 font-body text-secondary_text hover:text-primary_text">
-                <a href="#" class="hover:text-primary_hover transition-colors flex items-center whitespace-nowrap">
-                    <i class="fas fa-home mr-2 text-primary transition-colors"></i>
-                    <span class="hidden xl:inline">Početna</span>
-                </a>
                 <div class="dropdown relative group transition-colors">
                     <button class="nav-link transition-colors flex items-center px-3 py-2 whitespace-nowrap">
                         <i class="fas fa-info-circle mr-2 text-primary"></i>
