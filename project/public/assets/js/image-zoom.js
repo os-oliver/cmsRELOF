@@ -84,6 +84,9 @@
     const image = modal.querySelector("#modalImage, #lightboxImage");
     if (!image) return;
     attachedLightboxes.add(modal);
+    image.style.transition = "none";
+    image.style.touchAction = "none";
+    image.draggable = false;
 
     const toolbar = document.createElement("div");
     toolbar.className = "image-zoom-toolbar";
@@ -101,11 +104,34 @@
 
     const level = toolbar.querySelector(".image-zoom-level");
     let modalScale = 1;
-    const setModalScale = (value) => {
-      modalScale = Math.min(5, Math.max(1, value));
+    let modalOffsetX = 0;
+    let modalOffsetY = 0;
+    let modalDragStart = null;
+    const updateModalZoom = () => {
       image.style.transformOrigin = "center";
-      image.style.transform = `scale(${modalScale})`;
+      image.style.transform = `translate3d(${modalOffsetX}px,${modalOffsetY}px,0) scale(${modalScale})`;
+      image.style.cursor = modalScale > 1 ? (modalDragStart ? "grabbing" : "grab") : "default";
       level.textContent = `${Math.round(modalScale * 100)}%`;
+    };
+    const clampModalOffset = () => {
+      const maxX = Math.max(0, (image.offsetWidth * modalScale - modal.clientWidth) / 2);
+      const maxY = Math.max(0, (image.offsetHeight * modalScale - modal.clientHeight) / 2);
+      modalOffsetX = Math.min(maxX, Math.max(-maxX, modalOffsetX));
+      modalOffsetY = Math.min(maxY, Math.max(-maxY, modalOffsetY));
+    };
+    const setModalScale = (value, focusX, focusY) => {
+      const nextScale = Math.min(5, Math.max(1, value));
+      if (focusX !== undefined && focusY !== undefined) {
+        const bounds = image.getBoundingClientRect();
+        const centerX = bounds.left + bounds.width / 2 - modalOffsetX;
+        const centerY = bounds.top + bounds.height / 2 - modalOffsetY;
+        modalOffsetX = focusX - centerX - ((focusX - centerX - modalOffsetX) / modalScale) * nextScale;
+        modalOffsetY = focusY - centerY - ((focusY - centerY - modalOffsetY) / modalScale) * nextScale;
+      }
+      modalScale = nextScale;
+      if (modalScale === 1) modalOffsetX = modalOffsetY = 0;
+      clampModalOffset();
+      updateModalZoom();
     };
     const resetModalScale = () => setModalScale(1);
 
@@ -122,6 +148,31 @@
       resetModalScale();
     });
     image.addEventListener("load", resetModalScale);
+    image.addEventListener("wheel", (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      setModalScale(modalScale + (event.deltaY < 0 ? 0.25 : -0.25), event.clientX, event.clientY);
+    }, { passive: false });
+    image.addEventListener("pointerdown", (event) => {
+      if (modalScale <= 1 || event.button !== 0) return;
+      event.preventDefault();
+      modalDragStart = { x: event.clientX - modalOffsetX, y: event.clientY - modalOffsetY };
+      image.setPointerCapture(event.pointerId);
+      updateModalZoom();
+    });
+    image.addEventListener("pointermove", (event) => {
+      if (!modalDragStart) return;
+      modalOffsetX = event.clientX - modalDragStart.x;
+      modalOffsetY = event.clientY - modalDragStart.y;
+      clampModalOffset();
+      updateModalZoom();
+    });
+    const stopModalDragging = () => {
+      modalDragStart = null;
+      updateModalZoom();
+    };
+    image.addEventListener("pointerup", stopModalDragging);
+    image.addEventListener("pointercancel", stopModalDragging);
     new MutationObserver(resetModalScale).observe(modal, {
       attributes: true,
       attributeFilter: ["class"],
