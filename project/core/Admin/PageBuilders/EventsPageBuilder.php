@@ -93,14 +93,14 @@ PHP;
 
     protected string $cardTemplate = <<<'HTML'
     $cardTemplate = <<<'PHP'
-        <div class="glass-card rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden group transform hover:-translate-y-1">
-            <div class="relative w-full h-56 overflow-hidden bg-gradient-to-br from-white to-white/60">
+        <div class="glass-card h-full flex flex-col rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden group transform hover:-translate-y-1">
+            <div class="relative w-full h-56 shrink-0 overflow-hidden bg-gradient-to-br from-white to-white/60">
                 {{imageSection}}
                 <div class="absolute top-4 left-4">
                     <span class="category-chip bg-secondary text-white">{{kategorija}}</span>
                 </div>
             </div>
-            <div class="p-6">
+            <div class="p-6 flex flex-col flex-1">
                 <h3 class="text-xl font-bold text-primary_text mb-4 line-clamp-2 group-hover:text-primary transition-colors">
                     {{naslov}}
                 </h3>
@@ -111,7 +111,7 @@ PHP;
                 <div class="mb-5 p-4 bg-surface rounded-xl border border-white/30">
                     <p class="text-sm text-secondary_text leading-relaxed">{{opis}}</p>
                 </div>
-                <a href="/sadrzaj?id={{itemId}}&tip=generic_element" class="block w-full text-center bg-gradient-to-r from-primary to-secondary hover:from-primary_hover hover:to-secondary_hover text-white text-sm font-bold py-3.5 px-4 rounded-xl transition-all duration-300 shadow-md hover:shadow-xl">
+                <a href="/sadrzaj?id={{itemId}}&tip=generic_element" class="block w-full mt-auto text-center bg-primary hover:primary_hover text-white text-sm font-bold py-3.5 px-4 rounded-xl transition-all duration-300 shadow-md hover:shadow-xl">
                     <span class="flex items-center justify-center gap-2">
                         <i class="fas fa-ticket-alt"></i>
                         <span>{{eventDetails}}</span>
@@ -293,7 +293,7 @@ $search = $_GET['search'] ?? '';
 
 $categories = ContentType::fetchMainCategoriesByContentTypeCode($slug, true);
 $itemsList = $slug
-    ? (new Content())->fetchListData($slug, $search, $currentPage, $itemsPerPage, $categoryId)
+    ? (new Content())->fetchListData($slug, $search, $currentPage, $itemsPerPage, $categoryId, $locale, 'datum', 'DESC')
     : ['success' => false, 'items' => [], 'total' => 0];
 
 $config = $fieldLabels = [];
